@@ -39,6 +39,11 @@ Console.WriteLine(total);     // 3
 - Buat variable sedekat mungkin dengan tempat memakainya.
 - Kalau hasilnya dibutuhkan setelah `{ }`, buat variable-nya di luar.
 
+## Definisi (untuk interview)
+
+- **Scope** adalah bagian kode tempat sebuah nama, misalnya variable, bisa dipakai.
+- **Local variable** adalah variable yang dideklarasikan di dalam method atau blok, dan hanya bisa dipakai di sana.
+
 ---
 
 [Sebelumnya](03-return.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-ref-dan-out.md)

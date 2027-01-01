@@ -33,6 +33,11 @@ Saat diklik, sistem operasi membaca header, menyalin isinya ke memori, menyiapka
 - Linking = menyambungkan kode dari banyak tempat.
 - Loader = yang memasukkan program ke memori.
 
+## Definisi (untuk interview)
+
+- **Linker** adalah program yang menggabungkan file hasil kompilasi dan library menjadi satu program.
+- **Loader** adalah bagian sistem operasi yang memuat program ke memori dan menyiapkannya untuk dijalankan.
+
 ---
 
 [Sebelumnya](05-il-dan-jit.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-20-ram-lebih-dalam/01-sel-memori-dan-refresh.md)

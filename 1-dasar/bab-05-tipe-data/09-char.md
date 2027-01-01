@@ -53,6 +53,11 @@ Di bahasa C dan C++, `char` hanya 1 byte.
 - Yang disimpan adalah nomor karakternya.
 - Huruf besar dan kecil nomornya berbeda, selisihnya 32.
 
+## Definisi (untuk interview)
+
+- **char** adalah tipe data C# berukuran 16 bit yang menyimpan satu unit kode UTF-16.
+- **Unicode** adalah standar yang memberi nomor unik (*code point*) untuk setiap karakter. Sebagian karakter, misalnya emoji, butuh dua `char`.
+
 ---
 
 [Sebelumnya](08-memilih-tipe-berkoma.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](10-string.md)

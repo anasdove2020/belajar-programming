@@ -119,6 +119,11 @@ Contoh ini disederhanakan. C# yang asli juga menyimpan penanda tipe di depan, da
 - `char` = value type, langsung di variable.
 - `string` = reference type, isinya di heap.
 
+## Definisi (untuk interview)
+
+- **char** adalah value type, jadi variable-nya langsung berisi karakternya.
+- **string** adalah reference type, jadi variable-nya berisi reference ke object teks di heap.
+
 ---
 
 [Sebelumnya](06-garbage-collector.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](08-string-immutable.md)

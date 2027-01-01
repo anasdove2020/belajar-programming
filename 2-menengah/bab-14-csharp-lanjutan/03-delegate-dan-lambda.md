@@ -53,6 +53,12 @@ Console.WriteLine(string.Join(" ", genap));     // 2 4
 
 - Tanpa kurung: menyebut method. Dengan kurung: menjalankannya.
 
+## Definisi (untuk interview)
+
+- **Delegate** adalah tipe yang menyimpan reference ke method dengan parameter dan return type tertentu.
+- **Lambda expression** adalah cara singkat menulis fungsi tanpa nama, dengan tanda `=>`.
+- **Closure** adalah fungsi yang ikut membawa variable dari scope luarnya.
+
 ---
 
 [Sebelumnya](02-enum-dan-record.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-event.md)

@@ -34,6 +34,11 @@ Supaya bisa bekerja bergantian. Selagi satu bank membuka baris, bank lain mengir
 
 - Baris yang sudah terbuka jauh lebih cepat dibaca.
 
+## Definisi (untuk interview)
+
+- **Memory bank** adalah bagian chip DRAM yang bisa bekerja cukup mandiri, tersusun dari baris dan kolom sel.
+- **Row buffer** adalah penampung isi baris yang sedang terbuka. **Row hit** berarti data ada di baris yang sudah terbuka, sehingga lebih cepat.
+
 ---
 
 [Sebelumnya](../bab-24-kode-mesin-dan-compiler-mahir/04-membuat-penerjemah-sendiri.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-tlb-dan-huge-page.md)

@@ -50,6 +50,11 @@ public void IsiNilai(int nilai)
 - Method di dalam class bekerja pada data object itu sendiri.
 - `this` = address object yang sedang dipakai.
 
+## Definisi (untuk interview)
+
+- **Instance method** adalah method yang dipanggil lewat sebuah object dan bekerja pada data object itu.
+- **this** adalah reference ke object yang sedang menjalankan method tersebut.
+
 ---
 
 [Sebelumnya](../../1-dasar/bab-10-mencari-kesalahan/03-exception.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-constructor.md)

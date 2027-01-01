@@ -41,6 +41,11 @@ Waktunya tidak pasti. Selama belum ditutup, file bisa tetap terkunci dan program
 - Pengecualian yang terkenal: `HttpClient` sebaiknya dipakai ulang, bukan dibuat dan ditutup terus-menerus.
 - `Dispose()` tidak menghapus object dari heap. Itu tetap tugas garbage collector.
 
+## Definisi (untuk interview)
+
+- **Unmanaged resource** adalah resource di luar kendali garbage collector, misalnya file handle dan koneksi jaringan.
+- **IDisposable** adalah interface .NET dengan method `Dispose()` untuk melepas resource secara pasti. **using** memastikan `Dispose()` dipanggil, juga saat terjadi exception.
+
 ---
 
 [Sebelumnya](07-boxing.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](09-span.md)

@@ -44,6 +44,11 @@ Seperti menyusun kartu di tangan. Setiap kartu baru disisipkan di antara yang su
 
 - Untuk pekerjaan nyata, pakai `Array.Sort` atau `List.Sort`.
 
+## Definisi (untuk interview)
+
+- **Sorting** adalah menyusun data menurut urutan tertentu.
+- **Bubble sort** menukar elemen bersebelahan yang salah urut secara berulang. **Selection sort** mencari yang terkecil dari sisa data di setiap putaran. **Insertion sort** menyisipkan setiap elemen ke bagian yang sudah terurut. Ketiganya O(n²) pada kasus rata-rata.
+
 ---
 
 [Sebelumnya](01-pencarian.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-pengurutan-cepat.md)

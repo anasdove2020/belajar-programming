@@ -32,6 +32,10 @@ Process terpisah lebih **aman**. Browser memisahkan tab ke beberapa process, sup
 
 - Process terisolasi, jadi harus berbicara lewat jalur khusus.
 
+## Definisi (untuk interview)
+
+- **IPC** (*Inter-Process Communication*) adalah mekanisme bagi process yang terpisah untuk bertukar data, misalnya pipe, socket, dan shared memory.
+
 ---
 
 [Sebelumnya](01-scheduler-lebih-dalam.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-proses-boot-lebih-dalam.md)

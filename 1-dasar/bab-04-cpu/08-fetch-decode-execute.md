@@ -28,6 +28,10 @@ Putaran ini berjalan miliaran kali setiap detik, dari komputer menyala sampai di
 - Ambil, pahami, kerjakan, ulangi.
 - Semua program, sebesar apa pun, dijalankan dengan cara ini.
 
+## Definisi (untuk interview)
+
+- **Instruction cycle** (*fetch-decode-execute cycle*) adalah siklus dasar CPU: mengambil instruksi dari memori, menerjemahkannya, lalu menjalankannya, dan diulang terus.
+
 ---
 
 [Sebelumnya](07-program-counter.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](09-cara-cpu-memilih.md)

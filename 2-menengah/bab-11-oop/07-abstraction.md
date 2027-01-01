@@ -48,6 +48,12 @@ Abstract class boleh punya field dan method yang sudah jadi, tetapi tidak bisa d
 - Bergantunglah pada kemampuan, bukan pada class tertentu.
 - Kalau ragu, pakai interface.
 
+## Definisi (untuk interview)
+
+- **Abstraction** adalah prinsip OOP yang menampilkan hal penting dan menyembunyikan detail pelaksanaannya.
+- **Interface** adalah kontrak yang menyatakan anggota apa yang harus disediakan sebuah tipe.
+- **Abstract class** adalah class yang tidak bisa dibuat object-nya langsung, dan boleh berisi field serta method yang sudah jadi maupun yang belum.
+
 ---
 
 [Sebelumnya](06-polymorphism.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](08-composition.md)

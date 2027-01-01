@@ -41,6 +41,11 @@ Console.WriteLine(pernah.Add(4));     // False, sudah ada
 - Kunci tidak boleh kembar.
 - Jangan mengandalkan urutan isinya.
 
+## Definisi (untuk interview)
+
+- **Hash table** adalah struktur data pasangan key-value yang memakai hash function untuk menentukan tempat penyimpanan. Pencarian rata-rata O(1), terburuk O(n).
+- **Collision** adalah keadaan ketika dua key berbeda mendapat tempat yang sama.
+
 ---
 
 [Sebelumnya](04-stack-dan-queue.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-tree.md)

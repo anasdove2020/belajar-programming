@@ -43,6 +43,10 @@ Karena ada jalur memutar (A, B, D, C, A), catat node yang sudah dikunjungi. Kala
 
 - Kalau masalahnya tentang **hubungan**, pikirkan graph.
 
+## Definisi (untuk interview)
+
+- **Graph** adalah struktur data yang terdiri dari vertex (node) dan edge (hubungan antar node). Edge-nya bisa berarah atau tidak, dan bisa punya bobot.
+
 ---
 
 [Sebelumnya](07-priority-queue.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-13-algoritma/01-pencarian.md)

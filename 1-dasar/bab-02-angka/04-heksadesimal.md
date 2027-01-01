@@ -95,6 +95,10 @@ Kalau salah satunya angka biasa, ubah ke hex dulu.
 - 1 simbol = 4 bit, 2 simbol = 1 byte.
 - Paling sering dipakai untuk menulis address memori.
 
+## Definisi (untuk interview)
+
+- **Heksadesimal** (*hexadecimal*) adalah sistem bilangan berbasis 16 yang memakai simbol 0–9 dan A–F. Satu digitnya mewakili tepat 4 bit, sehingga dipakai sebagai cara ringkas menulis biner.
+
 ---
 
 [Sebelumnya](03-bilangan-minus.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-satuan-ukuran.md)

@@ -118,6 +118,11 @@ else
 - Hanya untuk reference type. `int` biasa tidak bisa `null`.
 - Memakai isi dari `null` menyebabkan error.
 
+## Definisi (untuk interview)
+
+- **null** adalah nilai yang menyatakan bahwa sebuah reference tidak menunjuk ke object mana pun.
+- **NullReferenceException** adalah error saat program mencoba mengakses anggota dari reference yang bernilai `null`.
+
 ---
 
 [Sebelumnya](12-menyalin-object.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](14-method-dan-memori.md)

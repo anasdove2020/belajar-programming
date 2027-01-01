@@ -40,6 +40,11 @@ Pola `01000001` bisa berarti angka 65, bisa juga huruf A. Komputer harus diberi 
 - Byte = 8 bit, punya 256 pola.
 - Pola baru punya arti kalau ada kesepakatan.
 
+## Definisi (untuk interview)
+
+- **Bit** (*binary digit*) adalah satuan informasi terkecil di komputer, bernilai 0 atau 1.
+- **Byte** adalah kelompok 8 bit, dan umumnya menjadi satuan terkecil memori yang punya address sendiri.
+
 ---
 
 [Sebelumnya](../bab-01-mengenal-komputer/08-file-dan-folder.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-bilangan-biner.md)

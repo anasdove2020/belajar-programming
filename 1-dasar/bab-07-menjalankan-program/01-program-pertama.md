@@ -55,6 +55,11 @@ Di layar muncul `Halo`.
 - `dotnet new console` membuat program, `dotnet run` menjalankannya.
 - Kode ditulis di `Program.cs`.
 
+## Definisi (untuk interview)
+
+- **Console application** adalah program yang berinteraksi dengan pengguna lewat teks di terminal.
+- **Entry point** adalah titik awal program dijalankan. Di C#, entry point-nya method `Main`, yang dibuat otomatis oleh compiler jika memakai *top-level statements*.
+
 ---
 
 [Sebelumnya](../bab-06-memori-program/17-area-memori-program.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-build-dan-run.md)

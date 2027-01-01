@@ -40,6 +40,10 @@ Yang harus berpikir adalah orang yang menulis perintahnya, yaitu **programmer**.
 - Perintahnya bisa diganti, jadi satu komputer bisa melakukan banyak hal.
 - Komputer patuh, bukan pintar.
 
+## Definisi (untuk interview)
+
+- **Komputer** (*computer*) adalah mesin elektronik yang dapat diprogram untuk menerima data, mengolahnya sesuai instruksi, menyimpannya, dan menghasilkan keluaran.
+
 ---
 
 [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-bagian-bagian-komputer.md)

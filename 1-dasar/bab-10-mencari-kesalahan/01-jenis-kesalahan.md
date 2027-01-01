@@ -33,6 +33,12 @@ Console.WriteLine(rata);         // 3, seharusnya 3.5
 - Lebih baik ketahuan saat build daripada saat jalan.
 - Program yang tidak error belum tentu benar.
 
+## Definisi (untuk interview)
+
+- **Compile-time error** adalah kesalahan yang ditemukan compiler sebelum program berjalan.
+- **Runtime error** adalah kesalahan yang terjadi saat program berjalan.
+- **Logic error** adalah kesalahan ketika program berjalan tanpa error, tetapi hasilnya salah.
+
 ---
 
 [Sebelumnya](../bab-09-method/06-recursion.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-debugger.md)

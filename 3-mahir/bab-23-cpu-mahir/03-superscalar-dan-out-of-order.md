@@ -35,6 +35,11 @@ Setelah menebak arah `if`, CPU langsung mengerjakan isinya **sebelum tahu** teba
 - CPU boleh menukar urutan kerja, asal hasil akhirnya sama.
 - Jaminan ini berlaku untuk thread itu sendiri. Thread lain bisa melihat urutan berbeda, dibahas di [Atomic dan Memory Ordering](06-atomic-dan-memory-ordering.md).
 
+## Definisi (untuk interview)
+
+- **Superscalar** adalah rancangan CPU yang dapat memulai lebih dari satu instruksi per siklus clock.
+- **Out-of-order execution** adalah menjalankan instruksi menurut kesiapan datanya, bukan urutan program, dengan hasil akhir tetap seperti urutan aslinya.
+
 ---
 
 [Sebelumnya](02-branch-prediction.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-simd.md)

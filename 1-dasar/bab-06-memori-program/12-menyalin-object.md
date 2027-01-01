@@ -155,6 +155,11 @@ Kalau `Siswa` punya field `nama`, maka `t.nama = "AC";` membuat `s.nama` juga "A
 - Menyalin variable object = menyalin address.
 - Perubahan lewat satu variable terlihat dari variable lain yang menunjuk ke object yang sama.
 
+## Definisi (untuk interview)
+
+- **Shallow copy** adalah salinan object baru yang field reference-nya masih menunjuk ke object yang sama dengan aslinya.
+- **Deep copy** adalah salinan yang ikut menyalin semua object di dalamnya, sehingga keduanya benar-benar terpisah. Keduanya berbeda dari `b = a`, yang hanya menyalin reference.
+
 ---
 
 [Sebelumnya](11-isi-object-di-memori.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](13-null.md)

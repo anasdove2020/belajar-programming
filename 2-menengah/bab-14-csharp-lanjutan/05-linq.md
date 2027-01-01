@@ -49,6 +49,11 @@ Console.WriteLine(besar.Count());     // 2, bukan 1
 - Data aslinya tidak berubah.
 - Di dalamnya tetap ada perulangan, jadi tidak gratis.
 
+## Definisi (untuk interview)
+
+- **LINQ** (*Language Integrated Query*) adalah fitur C# untuk menulis query terhadap kumpulan data langsung di dalam bahasa.
+- **Deferred execution** adalah perilaku ketika query baru dijalankan saat hasilnya dibaca, bukan saat query ditulis.
+
 ---
 
 [Sebelumnya](04-event.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-nullable.md)

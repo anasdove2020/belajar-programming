@@ -36,6 +36,11 @@ O(2n) ditulis O(n). Yang penting adalah **bentuk pertumbuhannya**. Untuk data ya
 - Untuk data kecil, Big O jarang terasa.
 - Curigai perulangan di dalam perulangan kalau datanya banyak.
 
+## Definisi (untuk interview)
+
+- **Big O notation** adalah notasi yang menyatakan batas atas pertumbuhan waktu atau memori sebuah algoritma terhadap ukuran input, dengan mengabaikan konstanta.
+- **Time complexity** mengukur pertumbuhan jumlah langkah. **Space complexity** mengukur pertumbuhan pemakaian memori.
+
 ---
 
 [Sebelumnya](../bab-11-oop/08-composition.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-list.md)

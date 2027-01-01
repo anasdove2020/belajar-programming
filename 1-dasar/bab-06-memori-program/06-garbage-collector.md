@@ -53,6 +53,10 @@ Di bahasa C, programmer harus membersihkan sendiri. Kalau lupa, memori terpakai 
 - Garbage collector bekerja di heap, bukan di stack.
 - Yang dibersihkan adalah blok yang tidak ditunjuk siapa pun.
 
+## Definisi (untuk interview)
+
+- **Garbage collector** (GC) adalah mekanisme manajemen memori otomatis yang membebaskan object di heap yang sudah tidak bisa dijangkau (*unreachable*) oleh program.
+
 ---
 
 [Sebelumnya](05-stack-pointer.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-char-dan-string-di-memori.md)

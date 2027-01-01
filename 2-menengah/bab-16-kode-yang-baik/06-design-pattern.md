@@ -58,6 +58,10 @@ class Anjing : Hewan { public override string Suara() { return "Guk"; } }
 - Mulai dari masalahnya, bukan dari pattern-nya.
 - Memaksakan pattern membuat kode sederhana menjadi rumit.
 
+## Definisi (untuk interview)
+
+- **Design pattern** adalah solusi umum yang bisa dipakai ulang untuk masalah desain software yang sering muncul. Kelompok klasiknya tiga: *creational*, *structural*, dan *behavioral*.
+
 ---
 
 [Sebelumnya](05-dependency-injection.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-17-hardware-lebih-dalam/01-transistor.md)

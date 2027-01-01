@@ -36,6 +36,11 @@ Selama berganti, tidak ada pekerjaan yang maju. Isi cache juga menjadi kurang co
 - Scheduler membagi giliran.
 - Context switch = simpan keadaan lama, masukkan keadaan baru.
 
+## Definisi (untuk interview)
+
+- **Scheduler** adalah bagian sistem operasi yang menentukan thread mana yang mendapat giliran CPU.
+- **Context switch** adalah menyimpan keadaan thread yang sedang berjalan dan memuat keadaan thread lain.
+
 ---
 
 [Sebelumnya](04-process-di-sistem-operasi.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-file-system.md)

@@ -45,6 +45,11 @@ Kalau lompatnya **ke belakang**, perintah yang sama dikerjakan lagi. Itulah peru
 - `if` = bandingkan, lalu lompat.
 - Flag mengingat hasil perbandingan.
 
+## Definisi (untuk interview)
+
+- **Conditional branch** adalah instruksi yang mengubah alur program hanya jika suatu kondisi terpenuhi.
+- **Flag** adalah bit status di dalam CPU yang mencatat sifat hasil operasi terakhir, misalnya apakah hasilnya nol.
+
 ---
 
 [Sebelumnya](08-fetch-decode-execute.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-05-tipe-data/01-variable.md)

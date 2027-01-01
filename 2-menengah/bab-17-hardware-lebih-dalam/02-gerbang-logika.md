@@ -52,6 +52,10 @@ Console.WriteLine(1 ^ 1);     // 0, XOR
 
 - Transistor digabung menjadi gerbang, gerbang digabung menjadi bagian CPU.
 
+## Definisi (untuk interview)
+
+- **Gerbang logika** (*logic gate*) adalah rangkaian yang menjalankan satu operasi Boolean, yaitu menghasilkan satu output biner dari satu atau lebih input biner.
+
 ---
 
 [Sebelumnya](01-transistor.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-adder.md)

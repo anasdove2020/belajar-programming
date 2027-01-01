@@ -46,6 +46,10 @@ Selain `string`, ukurannya **selalu tetap**. `int` tetap 4 byte walaupun isinya 
 - Tipe data = cara membaca + ukuran + apa yang boleh dilakukan.
 - Tanpa tipe, pola bit tidak punya arti.
 
+## Definisi (untuk interview)
+
+- **Tipe data** (*data type*) adalah penggolongan data yang menentukan value apa yang bisa disimpan, berapa ukurannya, dan operasi apa yang boleh dilakukan.
+
 ---
 
 [Sebelumnya](01-variable.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-bilangan-bulat.md)

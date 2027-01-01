@@ -42,6 +42,10 @@ Tidak ada string baru yang dibuat. Namanya `ReadOnlySpan`, karena isi string tid
 
 - Hanya perlu di bagian yang terbukti lambat, setelah [diukur](../bab-23-cpu-mahir/09-mengukur-performa.md).
 
+## Definisi (untuk interview)
+
+- **Span\<T>** adalah tipe .NET yang mewakili sepotong memori berurutan secara type-safe, tanpa menyalin datanya. Span adalah `ref struct`, sehingga tidak bisa disimpan di heap.
+
 ---
 
 [Sebelumnya](08-idisposable-dan-using.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-26-sistem-operasi-mahir/01-scheduler-lebih-dalam.md)

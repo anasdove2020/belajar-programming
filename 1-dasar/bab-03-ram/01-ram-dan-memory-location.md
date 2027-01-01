@@ -49,6 +49,11 @@ Saat listrik mati, semua isinya hilang.
 - Address = posisi, value = isi.
 - RAM hanya menyimpan, tidak menghitung.
 
+## Definisi (untuk interview)
+
+- **RAM** (*Random Access Memory*) adalah memori utama yang bersifat volatile, tempat data dan instruksi yang sedang dipakai CPU. Disebut *random access* karena setiap address bisa diakses langsung, tanpa harus membaca berurutan dari awal.
+- **Memory address** adalah angka yang menunjukkan lokasi tertentu di memori.
+
 ---
 
 [Sebelumnya](../bab-02-angka/05-satuan-ukuran.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-kabel-alamat-dan-decoder.md)

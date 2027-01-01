@@ -52,6 +52,12 @@ JOIN nilai ON nilai.siswa_id = siswa.id;
 
 - Satu tabel untuk satu jenis data, lalu hubungkan dengan id.
 
+## Definisi (untuk interview)
+
+- **Relational database** adalah database yang menyimpan data dalam tabel yang saling berhubungan.
+- **SQL** (*Structured Query Language*) adalah bahasa untuk mendefinisikan, membaca, dan mengubah data di relational database.
+- **Primary key** adalah kolom yang mengenali setiap baris secara unik. **Foreign key** adalah kolom yang merujuk ke key di tabel lain.
+
 ---
 
 [Sebelumnya](02-json.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-csharp-dengan-database.md)

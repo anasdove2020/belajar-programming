@@ -299,6 +299,11 @@ Supaya bisa menunjuk ke address mana pun. 4 byte hanya cukup untuk 4 GB. Program
 - Ukuran array bebas, ukuran address tetap.
 - `new` membuat array baru. Yang lama tidak ditimpa.
 
+## Definisi (untuk interview)
+
+- **Reference** adalah nilai yang menunjuk ke lokasi sebuah object di memori. Ukurannya tetap (8 byte di program 64 bit), berapa pun besar object-nya.
+- **Dynamic memory allocation** adalah pemesanan memori saat program berjalan, sehingga ukurannya tidak harus diketahui saat kode ditulis.
+
 ---
 
 [Sebelumnya](02-value-type-dan-reference-type.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-stack-dan-heap.md)

@@ -49,6 +49,11 @@ Console.WriteLine((2 + 3) * 4);    // 20
 - `int` dibagi `int` hasilnya `int`.
 - `%` memberi sisa bagi.
 
+## Definisi (untuk interview)
+
+- **Operator** adalah simbol yang melakukan operasi pada satu atau lebih value (*operand*).
+- **Modulo** (`%`) adalah operator yang menghasilkan sisa pembagian.
+
 ---
 
 [Sebelumnya](01-if.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-konversi-tipe.md)

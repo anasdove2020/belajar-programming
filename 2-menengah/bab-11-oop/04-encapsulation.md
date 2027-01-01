@@ -64,6 +64,11 @@ public decimal Saldo { get; private set; }  // diubah hanya dari dalam
 - Mulai dari `private`. Buka hanya yang memang perlu.
 - Private adalah aturan compiler, bukan penguncian di RAM.
 
+## Definisi (untuk interview)
+
+- **Encapsulation** adalah prinsip OOP yang menyatukan data dan perilaku dalam satu unit, serta membatasi akses langsung ke data di dalamnya.
+- **Access modifier** adalah kata kunci yang menentukan siapa yang boleh mengakses sebuah anggota, misalnya `public`, `private`, dan `protected`.
+
 ---
 
 [Sebelumnya](03-static.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-inheritance.md)

@@ -46,6 +46,10 @@ Hanya kalau kalimat "**X adalah Y**" benar.
 - Satu class C# hanya bisa punya satu base class.
 - Jangan memakai inheritance hanya untuk menghemat ketikan.
 
+## Definisi (untuk interview)
+
+- **Inheritance** adalah prinsip OOP yang membuat sebuah class (*derived class*) mewarisi anggota dari class lain (*base class*). Hubungannya disebut *is-a*.
+
 ---
 
 [Sebelumnya](04-encapsulation.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-polymorphism.md)

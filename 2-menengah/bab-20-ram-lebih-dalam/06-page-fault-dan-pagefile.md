@@ -27,6 +27,11 @@ Saat membuka program besar, tidak semuanya langsung masuk RAM. Bagian yang disen
 - Page fault = page belum ada di RAM, lalu disiapkan.
 - Pagefile membuat RAM seolah lebih besar, tetapi lambat.
 
+## Definisi (untuk interview)
+
+- **Page fault** adalah exception dari CPU saat program mengakses page yang belum tersedia di memori fisik atau melanggar izinnya, lalu ditangani sistem operasi.
+- **Pagefile** (*swap*) adalah ruang di disk untuk menampung page yang dipindahkan dari RAM.
+
 ---
 
 [Sebelumnya](05-virtual-memory.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-access-violation.md)

@@ -62,6 +62,11 @@ void IsiUmur(int umur)
 - Jangan membuat `catch` kosong, karena kesalahannya jadi tersembunyi.
 - Kalau bisa dicegah dengan `if`, cegah saja.
 
+## Definisi (untuk interview)
+
+- **Exception** adalah kejadian tidak normal saat program berjalan yang mengganggu alur biasa. Di C#, exception berupa object.
+- **Exception handling** adalah mekanisme menangani exception, di C# memakai `try`, `catch`, `finally`, dan `throw`.
+
 ---
 
 [Sebelumnya](02-debugger.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../../2-menengah/bab-11-oop/01-method-di-dalam-class.md)

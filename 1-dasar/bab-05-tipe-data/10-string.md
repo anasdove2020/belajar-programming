@@ -55,6 +55,10 @@ Ini aturan C#. Di Python dan JavaScript, kedua kutip artinya sama. Tanda kutipny
 - Ukurannya tidak tetap.
 - `string` memakai kutip dua, `char` memakai kutip satu.
 
+## Definisi (untuk interview)
+
+- **string** adalah tipe data untuk teks, yaitu urutan karakter. Di C#, string adalah reference type yang immutable dan berisi urutan `char` UTF-16.
+
 ---
 
 [Sebelumnya](09-char.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](11-bool.md)

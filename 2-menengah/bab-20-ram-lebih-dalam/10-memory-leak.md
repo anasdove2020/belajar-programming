@@ -36,6 +36,10 @@ Pemakaian memori terus naik dan tidak pernah turun, walaupun pekerjaannya sama s
 
 - Di C#, leak berarti "masih ditunjuk, padahal tidak dipakai".
 
+## Definisi (untuk interview)
+
+- **Memory leak** adalah keadaan ketika memori yang tidak lagi dibutuhkan tidak pernah dibebaskan, sehingga pemakaian memori terus naik. Di bahasa dengan GC, penyebabnya adalah reference yang masih tersimpan.
+
 ---
 
 [Sebelumnya](09-gc-generasi.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-21-sistem-operasi/01-kernel-dan-system-call.md)

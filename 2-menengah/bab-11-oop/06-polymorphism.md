@@ -55,6 +55,11 @@ Menambah hewan baru cukup dengan membuat class baru. Perulangan di atas **tidak 
 - Tipe variable menentukan apa yang **boleh dipanggil**.
 - Tipe object menentukan apa yang **dijalankan**.
 
+## Definisi (untuk interview)
+
+- **Polymorphism** adalah prinsip OOP yang memungkinkan object dari tipe berbeda dipakai lewat tipe yang sama, dengan perilakunya masing-masing.
+- **Overriding** adalah mengganti isi method `virtual` atau `abstract` di class turunan (ditentukan saat program berjalan). **Overloading** adalah beberapa method bernama sama dengan parameter berbeda (ditentukan saat kompilasi).
+
 ---
 
 [Sebelumnya](05-inheritance.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-abstraction.md)

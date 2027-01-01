@@ -72,6 +72,11 @@ Cara kerja keduanya sama, hanya ukurannya yang berbeda.
 - Ambil 23 bit dari biner yang **sudah dirapikan**.
 - `double` adalah `float` dengan tempat lebih besar.
 
+## Definisi (untuk interview)
+
+- **Floating point** adalah cara menyimpan bilangan real sebagai tanda, eksponen, dan mantissa (*significand*), menurut standar IEEE 754.
+- **float** adalah floating point 32 bit dengan ketelitian sekitar 6–9 digit. **double** adalah floating point 64 bit dengan ketelitian sekitar 15–17 digit.
+
 ---
 
 [Sebelumnya](05-pecahan-biner.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-decimal.md)

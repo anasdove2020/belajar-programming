@@ -36,6 +36,11 @@ Banyak method .NET sudah memakainya di dalam, misalnya `Sum` pada array `int` da
 
 - SIMD cocok untuk hitungan yang sama pada data yang berjejer.
 
+## Definisi (untuk interview)
+
+- **SIMD** (*Single Instruction, Multiple Data*) adalah pemrosesan paralel yang menerapkan satu instruksi ke beberapa data sekaligus.
+- **Vectorization** adalah mengubah perhitungan satu per satu menjadi operasi SIMD.
+
 ---
 
 [Sebelumnya](03-superscalar-dan-out-of-order.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-cache-coherence-dan-false-sharing.md)

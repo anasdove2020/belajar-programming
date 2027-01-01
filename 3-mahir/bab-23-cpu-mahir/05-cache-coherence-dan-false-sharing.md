@@ -36,6 +36,11 @@ Mereka tidak berbagi data, tetapi kedua angka biasanya ada di cache line yang sa
 - Cache antar core dijaga supaya sejalan, dan itu butuh waktu.
 - Data berbeda di cache line yang sama tetap bisa saling mengganggu.
 
+## Definisi (untuk interview)
+
+- **Cache coherence** adalah jaminan bahwa semua core melihat nilai yang konsisten untuk satu lokasi memori, walaupun masing-masing punya cache sendiri. Contoh protokolnya MESI.
+- **False sharing** adalah penurunan kecepatan karena beberapa core mengubah data berbeda yang berada di cache line yang sama.
+
 ---
 
 [Sebelumnya](04-simd.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-atomic-dan-memory-ordering.md)

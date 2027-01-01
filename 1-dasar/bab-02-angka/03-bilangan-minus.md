@@ -46,6 +46,10 @@ Cara ini bernama **two's complement**.
 - Pada bilangan bulat, kartu paling kiri bernilai minus.
 - Yang lain tetap sama.
 
+## Definisi (untuk interview)
+
+- **Two's complement** adalah cara standar menyimpan bilangan bulat bertanda dalam biner, dengan bit paling kiri bernilai negatif. Kelebihannya, rangkaian penjumlahan yang sama bisa dipakai untuk bilangan positif dan negatif.
+
 ---
 
 [Sebelumnya](02-bilangan-biner.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-heksadesimal.md)

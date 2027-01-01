@@ -40,6 +40,11 @@ Tidak perlu rangkaian baru. `5 - 3` sama dengan `5 + (-3)`. Inilah alasan **two'
 - Menjumlah = gabungan XOR dan AND.
 - Adder adalah bagian dari ALU.
 
+## Definisi (untuk interview)
+
+- **Adder** adalah rangkaian digital yang menjumlahkan bilangan biner.
+- **Half adder** menjumlahkan dua bit. **Full adder** menjumlahkan dua bit ditambah carry dari posisi sebelumnya.
+
 ---
 
 [Sebelumnya](02-gerbang-logika.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-mengingat-satu-bit.md)

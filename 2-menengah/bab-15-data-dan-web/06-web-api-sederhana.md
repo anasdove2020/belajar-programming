@@ -53,6 +53,12 @@ Jalankan dengan `dotnet run`, lalu buka alamat yang tampil di browser, ditambah 
 
 - Object otomatis diubah menjadi JSON, dan sebaliknya.
 
+## Definisi (untuk interview)
+
+- **Web API** adalah API yang diakses lewat HTTP.
+- **REST** (*Representational State Transfer*) adalah gaya arsitektur yang memandang data sebagai resource dengan URL. Dalam praktiknya, resource diakses memakai method HTTP seperti GET, POST, PUT, dan DELETE.
+- **Endpoint** adalah gabungan URL dan method HTTP yang melayani satu operasi.
+
 ---
 
 [Sebelumnya](05-http-dan-api.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-16-kode-yang-baik/01-git.md)

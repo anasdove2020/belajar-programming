@@ -38,6 +38,11 @@ Jadi buat pekerjaan yang aman kalau diulang, disebut **idempotent**. Misalnya ca
 - Cocok untuk pekerjaan yang tidak perlu selesai saat itu juga.
 - Tidak cocok kalau pengguna perlu jawabannya langsung.
 
+## Definisi (untuk interview)
+
+- **Message queue** adalah perantara yang menyimpan pesan dari pengirim (*producer*) sampai diproses penerima (*consumer*), sehingga keduanya bekerja secara asynchronous.
+- **Idempotent** adalah sifat operasi yang hasil akhirnya sama walaupun dijalankan lebih dari sekali.
+
 ---
 
 [Sebelumnya](04-keamanan.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-sistem-untuk-banyak-pengguna.md)

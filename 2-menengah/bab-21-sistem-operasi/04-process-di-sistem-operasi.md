@@ -43,6 +43,11 @@ Sistem operasi mengambil kembali semua memori dan menutup filenya, walaupun prog
 
 - Process = program yang berjalan, lengkap dengan memorinya.
 
+## Definisi (untuk interview)
+
+- **Process** adalah program yang sedang berjalan, dengan ruang address, resource, dan minimal satu thread miliknya sendiri.
+- **PCB** (*Process Control Block*) adalah struktur data sistem operasi yang menyimpan informasi sebuah process.
+
 ---
 
 [Sebelumnya](03-driver.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-scheduler-dan-context-switch.md)

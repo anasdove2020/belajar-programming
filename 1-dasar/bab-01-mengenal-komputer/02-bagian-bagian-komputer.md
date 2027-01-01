@@ -29,6 +29,12 @@ Itulah kenapa ketikan yang belum disimpan bisa hilang saat komputer mati. Ketika
 - CPU mengerjakan, RAM menaruh sementara, disk menyimpan lama.
 - "Save" artinya menyalin dari RAM ke disk.
 
+## Definisi (untuk interview)
+
+- **CPU** (*Central Processing Unit*) adalah komponen yang menjalankan instruksi program.
+- **RAM** (*Random Access Memory*) adalah memori utama yang menyimpan data dan instruksi yang sedang dipakai. Sifatnya *volatile*, yaitu isinya hilang saat listrik mati.
+- **Storage** (disk) adalah penyimpanan *non-volatile*, yaitu datanya tetap ada tanpa listrik.
+
 ---
 
 [Sebelumnya](01-apa-itu-komputer.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-hardware-dan-software.md)

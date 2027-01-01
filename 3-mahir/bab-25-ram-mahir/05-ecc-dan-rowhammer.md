@@ -32,6 +32,11 @@ Ini berbahaya: isi memori yang tidak boleh kamu tulis bisa berubah tanpa pernah 
 - ECC memperbaiki satu bit yang salah.
 - Rowhammer membuktikan bahwa jarak fisik di chip juga penting.
 
+## Definisi (untuk interview)
+
+- **ECC memory** (*Error-Correcting Code*) adalah memori dengan bit tambahan untuk mendeteksi dan memperbaiki kesalahan data, umumnya memperbaiki satu bit dan mendeteksi dua bit.
+- **Rowhammer** adalah kelemahan DRAM ketika akses berulang pada satu baris dapat membalik bit di baris yang berdekatan.
+
 ---
 
 [Sebelumnya](04-memory-mapped-file.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-buffer-overflow-dep-aslr.md)

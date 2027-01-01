@@ -38,6 +38,11 @@ CPU sekarang punya sekitar 10 sampai 20 tahap.
 
 - Pipeline menambah hasil per detak, bukan mempercepat satu perintah.
 
+## Definisi (untuk interview)
+
+- **Instruction pipelining** adalah teknik membagi pengerjaan instruksi menjadi beberapa tahap yang tumpang tindih, sehingga beberapa instruksi diproses bersamaan di tahap berbeda.
+- **Pipeline hazard** adalah keadaan yang membuat instruksi berikutnya tidak bisa berjalan di siklus yang seharusnya.
+
 ---
 
 [Sebelumnya](../bab-22-banyak-pekerjaan/04-lock-dan-deadlock.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-branch-prediction.md)

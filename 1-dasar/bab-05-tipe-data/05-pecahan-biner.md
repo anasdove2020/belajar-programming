@@ -62,6 +62,10 @@ Ini seperti 1/3 = 0.3333... di desimal.
 - Bagian koma: kali 2 terus, ambil angka di depan koma.
 - 0.1 tidak bisa ditulis tepat dalam biner.
 
+## Definisi (untuk interview)
+
+- **Pecahan biner** (*binary fraction*) adalah cara menulis pecahan dalam basis 2, dengan posisi di kanan koma bernilai 1/2, 1/4, 1/8, dan seterusnya. Pecahan seperti 0,1 tidak punya bentuk biner yang berhenti, sehingga hanya bisa disimpan sebagai pendekatan.
+
 ---
 
 [Sebelumnya](04-little-endian.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-float-dan-double.md)

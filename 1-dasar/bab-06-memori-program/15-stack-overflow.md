@@ -40,6 +40,10 @@ Stack overflow **tidak bisa ditangkap** dengan `try` dan `catch`. Program langsu
 - Stack kecil, dan hanya mundur saat method selesai.
 - Penyebab paling umum: method yang memanggil dirinya tanpa titik berhenti.
 
+## Definisi (untuk interview)
+
+- **Stack overflow** adalah error yang terjadi ketika pemakaian stack melewati batas ukurannya, paling sering karena recursion yang tidak berhenti.
+
 ---
 
 [Sebelumnya](14-method-dan-memori.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](16-struct.md)

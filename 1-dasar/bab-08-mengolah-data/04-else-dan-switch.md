@@ -66,6 +66,11 @@ switch (hari)
 - `if` untuk syarat bebas, `switch` untuk mencocokkan nilai tertentu.
 - `else if` diperiksa berurutan dari atas.
 
+## Definisi (untuk interview)
+
+- **if-else** adalah percabangan yang memilih blok kode berdasarkan kondisi.
+- **switch** adalah percabangan yang mencocokkan satu nilai dengan beberapa pilihan (*case*).
+
 ---
 
 [Sebelumnya](03-konversi-tipe.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-logika.md)

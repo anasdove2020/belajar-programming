@@ -38,6 +38,10 @@ Di x64 umumnya tetap jalan, tetapi bisa lebih lambat. Di beberapa CPU lain bisa 
 - Alignment = meletakkan data di address yang pas.
 - Padding = celah yang muncul karenanya.
 
+## Definisi (untuk interview)
+
+- **Data alignment** adalah penempatan data di address yang merupakan kelipatan dari ukuran tertentu, biasanya ukuran datanya, supaya akses CPU efisien.
+
 ---
 
 [Sebelumnya](03-kecepatan-ram.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-virtual-memory.md)

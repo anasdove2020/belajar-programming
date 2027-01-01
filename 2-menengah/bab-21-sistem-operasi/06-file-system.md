@@ -37,6 +37,11 @@ File system modern mencatat dulu **rencananya** di buku harian bernama **journal
 
 - File system = katalog yang mengubah nama menjadi letak blok.
 
+## Definisi (untuk interview)
+
+- **File system** adalah cara sistem operasi mengatur, menamai, dan menyimpan file di storage, misalnya NTFS dan ext4.
+- **Metadata** adalah data tentang file, seperti nama, ukuran, waktu, dan izin akses.
+
 ---
 
 [Sebelumnya](05-scheduler-dan-context-switch.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../../3-mahir/bab-22-banyak-pekerjaan/01-process-dan-thread.md)

@@ -55,6 +55,11 @@ Profiler menunjukkan method mana yang memakan waktu atau memori paling banyak. V
 
 - Mengganti O(n²) menjadi O(n) biasanya jauh lebih berarti daripada menghemat detail kecil.
 
+## Definisi (untuk interview)
+
+- **Benchmark** adalah pengukuran kecepatan yang terkendali dan bisa diulang untuk membandingkan kode.
+- **Profiling** adalah menganalisis program yang berjalan untuk menemukan bagian yang paling banyak memakai waktu atau memori.
+
 ---
 
 [Sebelumnya](08-spectre-dan-meltdown.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-24-kode-mesin-dan-compiler-mahir/01-susunan-bit-perintah.md)

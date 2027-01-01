@@ -126,6 +126,10 @@ Contoh ini disederhanakan. Di komputer asli, stack biasanya bertambah ke arah ad
 - Stack pointer hanya satu angka, bukan catatan riwayat.
 - Membersihkan stack cukup dengan memundurkan stack pointer.
 
+## Definisi (untuk interview)
+
+- **Stack pointer** adalah register CPU yang menyimpan address puncak stack. Alokasi dan pembebasan di stack dilakukan dengan menggeser nilainya.
+
 ---
 
 [Sebelumnya](04-stack-dan-heap.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-garbage-collector.md)

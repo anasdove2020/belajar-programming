@@ -61,6 +61,11 @@ Jalankan dengan `dotnet test`.
 - Kalau menemukan bug, tulis test-nya dulu, baru perbaiki.
 - Test yang lulus tidak membuktikan tidak ada bug, hanya bahwa kasus yang diuji benar.
 
+## Definisi (untuk interview)
+
+- **Unit test** adalah pengujian otomatis untuk bagian terkecil kode secara terpisah, misalnya satu method.
+- **Arrange-Act-Assert** adalah pola menyusun test: siapkan, jalankan, periksa hasilnya.
+
 ---
 
 [Sebelumnya](02-kode-yang-rapi.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-solid.md)

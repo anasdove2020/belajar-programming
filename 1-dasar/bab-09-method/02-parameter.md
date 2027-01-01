@@ -49,6 +49,11 @@ void Sapa(string nama = "tamu")
 - Parameter adalah variable milik method, letaknya di stack atau register.
 - Isinya salinan dari yang dikirim. Lihat [Method dan memori](../bab-06-memori-program/14-method-dan-memori.md).
 
+## Definisi (untuk interview)
+
+- **Parameter** adalah variable yang dideklarasikan di definisi method untuk menerima data.
+- **Argument** adalah nilai yang dikirim saat method dipanggil.
+
 ---
 
 [Sebelumnya](01-method.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-return.md)

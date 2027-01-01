@@ -41,6 +41,11 @@ git merge fitur-baru
 - Commit kecil dan sering, dengan pesan yang jelas.
 - Jangan pernah menyimpan password di Git. Walaupun dihapus, password itu tetap ada di riwayat.
 
+## Definisi (untuk interview)
+
+- **Git** adalah *distributed version control system*, yaitu alat yang mencatat riwayat perubahan file dan setiap salinannya menyimpan riwayat lengkap.
+- **Commit** adalah snapshot perubahan yang tersimpan di riwayat. **Branch** adalah jalur pengembangan yang terpisah.
+
 ---
 
 [Sebelumnya](../bab-15-data-dan-web/06-web-api-sederhana.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-kode-yang-rapi.md)

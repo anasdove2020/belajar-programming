@@ -53,6 +53,11 @@ Kalau hasil hitunganmu tidak dipakai, compiler boleh membuangnya. Kamu lalu meng
 
 - Tulis kode yang jelas. Optimasi kecil biasanya urusan compiler.
 
+## Definisi (untuk interview)
+
+- **Compiler optimization** adalah perubahan kode oleh compiler supaya lebih cepat atau kecil, tanpa mengubah hasil yang terlihat.
+- **Inlining** adalah mengganti pemanggilan method dengan isi method-nya. **Dead code elimination** adalah menghapus kode yang hasilnya tidak dipakai. **Constant folding** adalah menghitung nilai tetap saat kompilasi.
+
 ---
 
 [Sebelumnya](02-calling-convention.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-membuat-penerjemah-sendiri.md)

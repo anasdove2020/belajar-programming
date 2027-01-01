@@ -62,6 +62,11 @@ Console.WriteLine(terbesar);     // 4
 - Mulai dari 0, berhenti sebelum Length.
 - Siapkan variable penampung **sebelum** perulangan.
 
+## Definisi (untuk interview)
+
+- **Iterasi** (*iteration*) adalah satu putaran dalam perulangan. **Traversal** adalah mengunjungi setiap elemen sebuah kumpulan data satu per satu.
+- **foreach** adalah perulangan C# yang mengunjungi setiap elemen tanpa perlu mengurus index.
+
 ---
 
 [Sebelumnya](06-perulangan.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](08-mengolah-tulisan.md)

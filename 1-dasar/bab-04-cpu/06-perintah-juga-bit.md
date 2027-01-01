@@ -34,6 +34,11 @@ Di area sendiri, yaitu area **kode**. Bukan di stack dan bukan di heap. Setiap p
 - Setiap jenis perintah punya nomor.
 - Perintah disimpan di RAM dan punya address.
 
+## Definisi (untuk interview)
+
+- **Opcode** (*operation code*) adalah bagian instruksi yang menentukan operasi apa yang dikerjakan.
+- **Stored-program concept** adalah rancangan komputer yang menyimpan instruksi program di memori, sama seperti data. Ini dasar dari arsitektur von Neumann.
+
 ---
 
 [Sebelumnya](05-alu-dan-control-unit.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-program-counter.md)

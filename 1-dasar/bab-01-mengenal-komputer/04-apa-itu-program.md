@@ -35,6 +35,12 @@ Nanti kamu akan belajar menulis ketiganya di C#.
 - Program = daftar perintah yang berurutan.
 - Programming = memecah masalah menjadi langkah kecil yang jelas.
 
+## Definisi (untuk interview)
+
+- **Program** adalah kumpulan instruksi yang dijalankan komputer untuk menyelesaikan tugas tertentu.
+- **Algoritma** adalah urutan langkah yang jelas dan terbatas untuk menyelesaikan suatu masalah. Program adalah wujud algoritma dalam bahasa pemrograman.
+- **Bug** adalah kesalahan dalam program yang membuat hasilnya salah atau tidak sesuai harapan.
+
 ---
 
 [Sebelumnya](03-hardware-dan-software.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-bahasa-pemrograman.md)

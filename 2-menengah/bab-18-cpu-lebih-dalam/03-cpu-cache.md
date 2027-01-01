@@ -43,6 +43,11 @@ for (int j = 0; j < n; j++)
 
 - Data yang berjejer dan dibaca berurutan adalah yang paling cepat.
 
+## Definisi (untuk interview)
+
+- **CPU cache** adalah memori kecil dan cepat di dalam prosesor yang menyimpan salinan data dari RAM yang sering atau baru dipakai. Biasanya bertingkat: L1, L2, L3.
+- **Locality of reference** adalah kecenderungan program memakai ulang data yang sama (*temporal*) atau data yang berdekatan (*spatial*).
+
 ---
 
 [Sebelumnya](02-register-di-x64.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-19-kode-mesin-dan-compiler/01-kode-mesin.md)

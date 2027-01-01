@@ -44,6 +44,11 @@ foreach (string b in File.ReadLines("besar.txt"))
 
 - RAM cepat tetapi sementara. Disk lambat tetapi tetap ada.
 
+## Definisi (untuk interview)
+
+- **File I/O** adalah operasi membaca dan menulis data ke file.
+- **Stream** adalah abstraksi untuk membaca atau menulis data secara bertahap, tanpa memuat semuanya ke memori.
+
 ---
 
 [Sebelumnya](../bab-14-csharp-lanjutan/06-nullable.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-json.md)

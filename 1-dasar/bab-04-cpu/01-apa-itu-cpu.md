@@ -39,6 +39,10 @@ Karena CPU **sangat cepat**: miliaran perintah setiap detik. Video yang halus se
 - CPU mengerjakan, RAM menyimpan.
 - CPU patuh, tidak berpikir.
 
+## Definisi (untuk interview)
+
+- **CPU** (*Central Processing Unit*) adalah komponen komputer yang mengambil, menerjemahkan, dan menjalankan instruksi program, termasuk operasi aritmetika, logika, dan kontrol.
+
 ---
 
 [Sebelumnya](../bab-03-ram/02-kabel-alamat-dan-decoder.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-yang-bisa-dikerjakan-cpu.md)

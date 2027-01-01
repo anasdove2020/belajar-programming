@@ -35,6 +35,12 @@ Karena itu Windows untuk laptop umumnya memakai giliran lebih pendek daripada Wi
 
 - Di C#, jarang perlu mengubah prioritas thread. Salah memakainya bisa menimbulkan masalah di atas.
 
+## Definisi (untuk interview)
+
+- **Preemptive scheduling** adalah penjadwalan ketika sistem operasi bisa menghentikan thread yang sedang berjalan untuk memberi giliran thread lain.
+- **Starvation** adalah keadaan ketika sebuah thread terus-menerus tidak mendapat giliran.
+- **Priority inversion** adalah keadaan ketika thread berprioritas tinggi tertahan oleh thread berprioritas rendah yang memegang lock.
+
 ---
 
 [Sebelumnya](../bab-25-ram-mahir/09-span.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-komunikasi-antar-process.md)

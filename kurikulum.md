@@ -6,14 +6,14 @@ Dimulai dari benar-benar nol, seperti anak TK. Ikuti dari **Bab 1**, lalu Bab 2,
 - 🟡 sudah dijelaskan, tetapi belum lengkap atau belum latihan
 - ⬜ belum
 
-**Posisi sekarang:** Bab 1, topik 1.5 Kenapa Ada Bahasa Pemrograman?
+**Posisi sekarang:** Bab 6, topik 6.4 Stack dan Heap (mengulang Bab 6 dari awal)
 
 | Bab&emsp;&emsp; | Isi&emsp;&emsp; | Tingkat&emsp;&emsp; | Status |
 |:---|:---|:---|:---|
-| 1 | Mengenal komputer | Dasar | 🟡 |
-| 2 | Angka di dalam komputer | Dasar | 🟡 |
+| 1 | Mengenal komputer | Dasar | ✅ |
+| 2 | Angka di dalam komputer | Dasar | ✅ |
 | 3 | RAM: tempat menyimpan | Dasar | ✅ |
-| 4 | CPU: yang mengerjakan | Dasar | 🟡 |
+| 4 | CPU: yang mengerjakan | Dasar | ✅ |
 | 5 | Variable dan tipe data | Dasar | ✅ |
 | 6 | Memori saat program berjalan | Dasar | 🟡 |
 | 7 | Menjalankan program sendiri | Dasar | ⬜ |
@@ -48,10 +48,10 @@ Dimulai dari benar-benar nol, seperti anak TK. Ikuti dari **Bab 1**, lalu Bab 2,
 - ✅ **1.2** [Bagian-Bagian Komputer](1-dasar/bab-01-mengenal-komputer/02-bagian-bagian-komputer.md)
 - ✅ **1.3** [Hardware dan Software](1-dasar/bab-01-mengenal-komputer/03-hardware-dan-software.md)
 - ✅ **1.4** [Apa Itu Program?](1-dasar/bab-01-mengenal-komputer/04-apa-itu-program.md)
-- ⬜ **1.5** [Kenapa Ada Bahasa Pemrograman?](1-dasar/bab-01-mengenal-komputer/05-bahasa-pemrograman.md)
-- ⬜ **1.6** [Dari Tombol Power Sampai Program Jalan](1-dasar/bab-01-mengenal-komputer/06-dari-tombol-power-sampai-program-jalan.md)
-- ⬜ **1.7** [Jenis-Jenis Software](1-dasar/bab-01-mengenal-komputer/07-jenis-jenis-software.md)
-- ⬜ **1.8** [File dan Folder](1-dasar/bab-01-mengenal-komputer/08-file-dan-folder.md)
+- ✅ **1.5** [Kenapa Ada Bahasa Pemrograman?](1-dasar/bab-01-mengenal-komputer/05-bahasa-pemrograman.md)
+- ✅ **1.6** [Dari Tombol Power Sampai Program Jalan](1-dasar/bab-01-mengenal-komputer/06-dari-tombol-power-sampai-program-jalan.md)
+- ✅ **1.7** [Jenis-Jenis Software](1-dasar/bab-01-mengenal-komputer/07-jenis-jenis-software.md)
+- ✅ **1.8** [File dan Folder](1-dasar/bab-01-mengenal-komputer/08-file-dan-folder.md)
 
 ## Bab 2: Angka di dalam komputer
 
@@ -59,7 +59,7 @@ Dimulai dari benar-benar nol, seperti anak TK. Ikuti dari **Bab 1**, lalu Bab 2,
 - ✅ **2.2** [Bilangan Biner](1-dasar/bab-02-angka/02-bilangan-biner.md)
 - ✅ **2.3** [Bilangan Minus](1-dasar/bab-02-angka/03-bilangan-minus.md)
 - ✅ **2.4** [Heksadesimal](1-dasar/bab-02-angka/04-heksadesimal.md)
-- ⬜ **2.5** [Satuan Ukuran: KB, MB, GB](1-dasar/bab-02-angka/05-satuan-ukuran.md)
+- ✅ **2.5** [Satuan Ukuran: KB, MB, GB](1-dasar/bab-02-angka/05-satuan-ukuran.md)
 
 ## Bab 3: RAM: tempat menyimpan
 
@@ -68,15 +68,15 @@ Dimulai dari benar-benar nol, seperti anak TK. Ikuti dari **Bab 1**, lalu Bab 2,
 
 ## Bab 4: CPU: yang mengerjakan
 
-- 🟡 **4.1** [Apa Itu CPU?](1-dasar/bab-04-cpu/01-apa-itu-cpu.md)
-- 🟡 **4.2** [Apa Saja yang Bisa Dikerjakan CPU?](1-dasar/bab-04-cpu/02-yang-bisa-dikerjakan-cpu.md)
-- ⬜ **4.3** [Clock dan GHz](1-dasar/bab-04-cpu/03-clock-dan-ghz.md)
-- 🟡 **4.4** [Register](1-dasar/bab-04-cpu/04-register.md)
-- ⬜ **4.5** [ALU dan Control Unit](1-dasar/bab-04-cpu/05-alu-dan-control-unit.md)
-- 🟡 **4.6** [Perintah Juga Berupa Bit](1-dasar/bab-04-cpu/06-perintah-juga-bit.md)
-- 🟡 **4.7** [Program Counter](1-dasar/bab-04-cpu/07-program-counter.md)
-- ⬜ **4.8** [Fetch, Decode, Execute](1-dasar/bab-04-cpu/08-fetch-decode-execute.md)
-- ⬜ **4.9** [Cara CPU Memilih (`if`)](1-dasar/bab-04-cpu/09-cara-cpu-memilih.md)
+- ✅ **4.1** [Apa Itu CPU?](1-dasar/bab-04-cpu/01-apa-itu-cpu.md)
+- ✅ **4.2** [Apa Saja yang Bisa Dikerjakan CPU?](1-dasar/bab-04-cpu/02-yang-bisa-dikerjakan-cpu.md)
+- ✅ **4.3** [Clock dan GHz](1-dasar/bab-04-cpu/03-clock-dan-ghz.md)
+- ✅ **4.4** [Register](1-dasar/bab-04-cpu/04-register.md)
+- ✅ **4.5** [ALU dan Control Unit](1-dasar/bab-04-cpu/05-alu-dan-control-unit.md)
+- ✅ **4.6** [Perintah Juga Berupa Bit](1-dasar/bab-04-cpu/06-perintah-juga-bit.md)
+- ✅ **4.7** [Program Counter](1-dasar/bab-04-cpu/07-program-counter.md)
+- ✅ **4.8** [Fetch, Decode, Execute](1-dasar/bab-04-cpu/08-fetch-decode-execute.md)
+- ✅ **4.9** [Cara CPU Memilih (`if`)](1-dasar/bab-04-cpu/09-cara-cpu-memilih.md)
 
 **Latihan akhir:** menjalankan program kecil di atas kertas, dengan mencatat isi program counter, register, dan RAM.
 
@@ -99,19 +99,19 @@ Dimulai dari benar-benar nol, seperti anak TK. Ikuti dari **Bab 1**, lalu Bab 2,
 - ✅ **6.1** [Array](1-dasar/bab-06-memori-program/01-array.md)
 - ✅ **6.2** [Value Type dan Reference Type](1-dasar/bab-06-memori-program/02-value-type-dan-reference-type.md)
 - ✅ **6.3** [Kenapa Array Menyimpan Address?](1-dasar/bab-06-memori-program/03-kenapa-array-menyimpan-address.md)
-- ✅ **6.4** [Stack dan Heap](1-dasar/bab-06-memori-program/04-stack-dan-heap.md)
-- ✅ **6.5** [Stack Pointer](1-dasar/bab-06-memori-program/05-stack-pointer.md)
-- ✅ **6.6** [Garbage Collector](1-dasar/bab-06-memori-program/06-garbage-collector.md)
-- ✅ **6.7** [Char dan String di Memori](1-dasar/bab-06-memori-program/07-char-dan-string-di-memori.md)
-- ✅ **6.8** [Kenapa Isi String Tidak Bisa Diubah?](1-dasar/bab-06-memori-program/08-string-immutable.md)
-- ✅ **6.9** [Array String](1-dasar/bab-06-memori-program/09-array-string.md)
-- ✅ **6.10** [Class dan Object](1-dasar/bab-06-memori-program/10-class-dan-object.md)
-- ✅ **6.11** [Isi Object di Memori](1-dasar/bab-06-memori-program/11-isi-object-di-memori.md)
-- ✅ **6.12** [Menyalin Object](1-dasar/bab-06-memori-program/12-menyalin-object.md)
-- ✅ **6.13** [Null](1-dasar/bab-06-memori-program/13-null.md)
-- ✅ **6.14** [Method dan Memori](1-dasar/bab-06-memori-program/14-method-dan-memori.md)
-- ✅ **6.15** [Stack Overflow](1-dasar/bab-06-memori-program/15-stack-overflow.md)
-- ✅ **6.16** [Struct](1-dasar/bab-06-memori-program/16-struct.md)
+- 🟡 **6.4** [Stack dan Heap](1-dasar/bab-06-memori-program/04-stack-dan-heap.md)
+- 🟡 **6.5** [Stack Pointer](1-dasar/bab-06-memori-program/05-stack-pointer.md)
+- 🟡 **6.6** [Garbage Collector](1-dasar/bab-06-memori-program/06-garbage-collector.md)
+- 🟡 **6.7** [Char dan String di Memori](1-dasar/bab-06-memori-program/07-char-dan-string-di-memori.md)
+- 🟡 **6.8** [Kenapa Isi String Tidak Bisa Diubah?](1-dasar/bab-06-memori-program/08-string-immutable.md)
+- 🟡 **6.9** [Array String](1-dasar/bab-06-memori-program/09-array-string.md)
+- 🟡 **6.10** [Class dan Object](1-dasar/bab-06-memori-program/10-class-dan-object.md)
+- 🟡 **6.11** [Isi Object di Memori](1-dasar/bab-06-memori-program/11-isi-object-di-memori.md)
+- 🟡 **6.12** [Menyalin Object](1-dasar/bab-06-memori-program/12-menyalin-object.md)
+- 🟡 **6.13** [Null](1-dasar/bab-06-memori-program/13-null.md)
+- 🟡 **6.14** [Method dan Memori](1-dasar/bab-06-memori-program/14-method-dan-memori.md)
+- 🟡 **6.15** [Stack Overflow](1-dasar/bab-06-memori-program/15-stack-overflow.md)
+- 🟡 **6.16** [Struct](1-dasar/bab-06-memori-program/16-struct.md)
 - ⬜ **6.17** [Area Memori Sebuah Program](1-dasar/bab-06-memori-program/17-area-memori-program.md)
 
 ## Bab 7: Menjalankan program sendiri

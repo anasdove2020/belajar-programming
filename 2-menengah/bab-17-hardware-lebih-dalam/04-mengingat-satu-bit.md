@@ -40,6 +40,11 @@ Karena yang menjaga isinya adalah listrik yang berputar tadi. Tidak ada listrik,
 - Ingatan dibuat dengan mengembalikan hasil ke masukan.
 - Register dibuat dari rangkaian seperti ini.
 
+## Definisi (untuk interview)
+
+- **Flip-flop** adalah rangkaian dengan dua keadaan stabil yang menyimpan satu bit dan berubah mengikuti sinyal clock. **Latch** serupa, tetapi berubah selama sinyal pengaktifnya menyala.
+- **Sequential logic** adalah rangkaian yang output-nya bergantung pada input sekarang dan keadaan sebelumnya.
+
 ---
 
 [Sebelumnya](03-adder.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-motherboard-dan-bus.md)

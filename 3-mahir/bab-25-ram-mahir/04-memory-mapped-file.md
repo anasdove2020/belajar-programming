@@ -39,6 +39,10 @@ Kekurangannya, kesalahan disk muncul di tengah kode yang terlihat seperti membac
 
 - File terlihat seperti memori, dan dimuat per page saat disentuh.
 
+## Definisi (untuk interview)
+
+- **Memory-mapped file** adalah file yang dipetakan ke ruang address virtual sebuah process, sehingga bisa dibaca dan ditulis seperti memori biasa.
+
 ---
 
 [Sebelumnya](03-numa.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-ecc-dan-rowhammer.md)

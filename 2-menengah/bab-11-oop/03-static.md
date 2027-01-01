@@ -48,6 +48,10 @@ static class Hitung
 
 - Hati-hati dengan field static yang bisa diubah: siapa pun bisa mengubahnya, dan nilainya bertahan selama program jalan.
 
+## Definisi (untuk interview)
+
+- **static** adalah kata kunci yang membuat anggota menjadi milik tipe itu sendiri, bukan milik object tertentu. Field static hanya ada satu dan dipakai bersama.
+
 ---
 
 [Sebelumnya](02-constructor.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-encapsulation.md)

@@ -30,6 +30,11 @@ Program tidak dijalankan. Perbaiki dulu error-nya. Ini menguntungkan, karena ban
 - Build = menerjemahkan. Run = menjalankan.
 - Setelah kode diubah, program harus di-build lagi. `dotnet run` melakukannya otomatis.
 
+## Definisi (untuk interview)
+
+- **Build** adalah proses mengubah source code menjadi hasil yang siap dijalankan, termasuk kompilasi dan pengumpulan dependency.
+- **Runtime** adalah lingkungan yang menjalankan program. Di .NET namanya CLR (*Common Language Runtime*), yang mengurus antara lain JIT dan garbage collector.
+
 ---
 
 [Sebelumnya](01-program-pertama.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-input-dan-output.md)

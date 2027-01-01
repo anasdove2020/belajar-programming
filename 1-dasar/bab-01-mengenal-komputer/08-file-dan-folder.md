@@ -33,6 +33,12 @@ Bacanya: di disk `C:`, folder `Belajar`, folder `Bab1`, file `catatan.txt`.
 - File = byte yang punya nama.
 - Path = letak file di disk.
 
+## Definisi (untuk interview)
+
+- **File** adalah kumpulan data yang diberi nama dan disimpan di storage.
+- **Folder** (*directory*) adalah struktur untuk mengelompokkan file dan folder lain secara bertingkat.
+- **Path** adalah teks yang menunjukkan lokasi sebuah file atau folder di dalam file system.
+
 ---
 
 [Sebelumnya](07-jenis-jenis-software.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-02-angka/01-bit-dan-byte.md)

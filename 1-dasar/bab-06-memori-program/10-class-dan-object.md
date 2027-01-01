@@ -148,6 +148,11 @@ Object tidak butuh Length, karena jumlah field-nya sudah pasti dari class.
 - Class = rancangan. Object = wujudnya di heap.
 - Variable object berisi address.
 
+## Definisi (untuk interview)
+
+- **Class** adalah blueprint (rancangan) yang mendefinisikan data dan perilaku sebuah object.
+- **Object** adalah instance dari sebuah class, yaitu wujud nyatanya di memori saat program berjalan.
+
 ---
 
 [Sebelumnya](09-array-string.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](11-isi-object-di-memori.md)

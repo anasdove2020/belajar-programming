@@ -46,6 +46,12 @@ Baca setelah paham bit, RAM, dan CPU:
 - Bahasa pemrograman dibuat supaya **manusia** mudah menulis perintah.
 - Compiler menerjemahkannya.
 
+## Definisi (untuk interview)
+
+- **Bahasa pemrograman** (*programming language*) adalah bahasa formal dengan aturan tertentu untuk menulis instruksi bagi komputer.
+- **Kode mesin** (*machine code*) adalah instruksi dalam bentuk biner yang dijalankan langsung oleh CPU.
+- **Compiler** adalah program yang menerjemahkan source code ke bentuk lain yang lebih rendah, misalnya kode mesin atau kode perantara, sebelum program dijalankan.
+
 ---
 
 [Sebelumnya](04-apa-itu-program.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-dari-tombol-power-sampai-program-jalan.md)

@@ -44,6 +44,12 @@ C# memeriksa setiap index, jadi kesalahan ini dihentikan sebelum merusak memori.
 - Melewati batas bisa menimpa return address.
 - C# menjaganya dengan memeriksa index.
 
+## Definisi (untuk interview)
+
+- **Buffer overflow** adalah kesalahan ketika program menulis melewati batas buffer dan menimpa memori di sebelahnya.
+- **DEP** (*Data Execution Prevention*) adalah perlindungan yang mencegah area data dijalankan sebagai kode.
+- **ASLR** (*Address Space Layout Randomization*) adalah pengacakan letak area memori program supaya address-nya sulit ditebak.
+
 ---
 
 [Sebelumnya](05-ecc-dan-rowhammer.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-boxing.md)

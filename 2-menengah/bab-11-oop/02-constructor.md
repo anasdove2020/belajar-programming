@@ -37,6 +37,10 @@ Tanpa constructor, orang bisa lupa mengisi nama. Dengan constructor, `new Siswa(
 - Pakai constructor untuk data yang **wajib** ada.
 - Kalau tidak menulis constructor, C# menyediakan yang kosong.
 
+## Definisi (untuk interview)
+
+- **Constructor** adalah method khusus yang dijalankan saat object dibuat, untuk menyiapkan keadaan awalnya. Namanya sama dengan class-nya dan tidak punya return type.
+
 ---
 
 [Sebelumnya](01-method-di-dalam-class.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-static.md)

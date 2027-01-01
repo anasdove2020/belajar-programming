@@ -51,6 +51,10 @@ Jadi 1 byte bisa menyimpan 0 sampai 255.
 - Membaca: jumlahkan yang 1.
 - Menulis: mulai dari yang terbesar, tanya "muat tidak?"
 
+## Definisi (untuk interview)
+
+- **Bilangan biner** (*binary*) adalah sistem bilangan berbasis 2 yang hanya memakai angka 0 dan 1. Nilai setiap posisi adalah pangkat dari 2.
+
 ---
 
 [Sebelumnya](01-bit-dan-byte.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-bilangan-minus.md)

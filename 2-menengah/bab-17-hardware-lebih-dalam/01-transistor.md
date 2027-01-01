@@ -34,6 +34,10 @@ CPU sekarang punya **miliaran** transistor di chip seukuran kuku. Dulu, saklarny
 - Transistor = saklar yang dikendalikan listrik.
 - Ada listrik = 1, tidak ada = 0.
 
+## Definisi (untuk interview)
+
+- **Transistor** adalah komponen semikonduktor yang dapat berfungsi sebagai saklar atau penguat sinyal listrik. Di rangkaian digital, transistor dipakai sebagai saklar.
+
 ---
 
 [Sebelumnya](../bab-16-kode-yang-baik/06-design-pattern.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-gerbang-logika.md)

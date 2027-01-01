@@ -64,6 +64,12 @@ Pilih satu angka sebagai **pivot**. Yang lebih kecil ke kiri, yang lebih besar k
 
 - O(n log n) untuk 1 juta data: sekitar 20 juta langkah. O(n²): 1 triliun.
 
+## Definisi (untuk interview)
+
+- **Divide and conquer** adalah teknik memecah masalah menjadi bagian kecil, menyelesaikannya, lalu menggabungkan hasilnya.
+- **Merge sort** membagi dua data, mengurutkan keduanya, lalu menggabungkannya, selalu O(n log n).
+- **Quick sort** membagi data berdasarkan pivot, rata-rata O(n log n) dan terburuk O(n²).
+
 ---
 
 [Sebelumnya](02-pengurutan-sederhana.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-bfs-dan-dfs.md)

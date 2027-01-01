@@ -30,6 +30,11 @@ Setiap bagian SSD hanya bisa ditulis sejumlah tertentu. Karena itu ada chip di d
 
 - SSD jauh lebih cepat daripada HDD, tetapi jauh lebih lambat daripada RAM.
 
+## Definisi (untuk interview)
+
+- **HDD** (*Hard Disk Drive*) adalah storage yang menyimpan data secara magnetis di piringan berputar.
+- **SSD** (*Solid State Drive*) adalah storage yang menyimpan data di memori flash, tanpa bagian bergerak.
+
 ---
 
 [Sebelumnya](05-motherboard-dan-bus.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-layar-dan-gpu.md)

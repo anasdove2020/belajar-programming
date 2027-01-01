@@ -38,6 +38,11 @@ Karena stack selalu dibersihkan dari ujung, jadi tidak pernah ada lubang di teng
 
 - Fragmentation = cukup jumlahnya, tetapi tidak berjejer.
 
+## Definisi (untuk interview)
+
+- **External fragmentation** adalah keadaan ketika memori kosong terpecah menjadi potongan kecil yang tidak berurutan, sehingga permintaan besar bisa gagal.
+- **Internal fragmentation** adalah memori yang terbuang di dalam blok yang dialokasikan lebih besar dari kebutuhannya.
+
 ---
 
 [Sebelumnya](07-access-violation.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](09-gc-generasi.md)

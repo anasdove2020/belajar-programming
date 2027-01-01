@@ -43,6 +43,10 @@ Warning berbeda dari error: program tetap jalan, tetapi ada yang perlu diperiksa
 - Pesan error memberi tahu file, baris, dan sebabnya.
 - Mulai dari yang paling atas.
 
+## Definisi (untuk interview)
+
+- **Stack trace** adalah daftar pemanggilan method yang sedang aktif saat error terjadi, dipakai untuk menemukan lokasi dan asal kesalahan.
+
 ---
 
 [Sebelumnya](03-input-dan-output.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-membuktikan-materi-memori.md)

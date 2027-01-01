@@ -25,6 +25,11 @@ Jadi dipakai gabungan: **sedikit SRAM yang cepat** di dekat CPU, dan **banyak DR
 - RAM = DRAM. Cache = SRAM.
 - Semakin cepat memorinya, semakin mahal dan semakin kecil ukurannya.
 
+## Definisi (untuk interview)
+
+- **DRAM** (*Dynamic RAM*) menyimpan bit di kapasitor dan perlu refresh. Padat dan murah, sehingga dipakai untuk memori utama.
+- **SRAM** (*Static RAM*) menyimpan bit di rangkaian flip-flop dan tidak perlu refresh. Lebih cepat tetapi lebih mahal, sehingga dipakai untuk cache.
+
 ---
 
 [Sebelumnya](01-sel-memori-dan-refresh.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-kecepatan-ram.md)

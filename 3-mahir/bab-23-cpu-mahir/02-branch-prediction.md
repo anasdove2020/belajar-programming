@@ -41,6 +41,11 @@ Tidak ada lompatan sama sekali, jadi tidak ada yang perlu ditebak.
 - CPU menebak arah `if` dari riwayatnya.
 - Pola yang teratur lebih cepat daripada pola acak.
 
+## Definisi (untuk interview)
+
+- **Branch prediction** adalah teknik CPU menebak hasil percabangan sebelum hasilnya diketahui, supaya pipeline tetap terisi.
+- **Branch misprediction** adalah tebakan yang salah, sehingga pekerjaan yang terlanjur dimulai harus dibuang.
+
 ---
 
 [Sebelumnya](01-pipeline.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-superscalar-dan-out-of-order.md)

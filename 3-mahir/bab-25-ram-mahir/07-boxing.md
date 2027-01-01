@@ -46,6 +46,11 @@ long x = (long)o;      // error: isinya int, bukan long
 - Boxing = membuat object baru di heap dan menyalin.
 - Inilah salah satu alasan [generic](../../2-menengah/bab-14-csharp-lanjutan/01-generic.md) dibuat.
 
+## Definisi (untuk interview)
+
+- **Boxing** adalah konversi value type menjadi `object` atau interface, dengan membungkusnya dalam object baru di heap.
+- **Unboxing** adalah mengambil kembali value type dari object itu dengan cast eksplisit.
+
 ---
 
 [Sebelumnya](06-buffer-overflow-dep-aslr.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](08-idisposable-dan-using.md)

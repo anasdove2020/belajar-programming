@@ -50,6 +50,11 @@ Composition biasanya lebih luwes. Mesin bisa diganti saat program jalan, sedangk
 
 - Utamakan composition. Pakai inheritance hanya kalau hubungannya benar-benar "adalah".
 
+## Definisi (untuk interview)
+
+- **Composition** adalah menyusun class dari object lain sebagai bagiannya. Hubungannya disebut *has-a*.
+- **Composition over inheritance** adalah prinsip yang mengutamakan composition karena lebih fleksibel dan tidak terlalu saling bergantung.
+
 ---
 
 [Sebelumnya](07-abstraction.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-12-struktur-data/01-big-o.md)

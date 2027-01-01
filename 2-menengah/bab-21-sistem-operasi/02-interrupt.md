@@ -30,6 +30,11 @@ Keyboard, mouse, disk yang selesai membaca, dan kartu jaringan. Ada juga **timer
 - Interrupt = alat memberi tahu CPU.
 - Program yang terganggu lanjut lagi seolah tidak terjadi apa-apa.
 
+## Definisi (untuk interview)
+
+- **Interrupt** adalah sinyal yang membuat CPU menghentikan sementara pekerjaannya untuk menangani suatu kejadian.
+- **Interrupt handler** adalah kode yang dijalankan untuk menangani interrupt itu.
+
 ---
 
 [Sebelumnya](01-kernel-dan-system-call.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-driver.md)

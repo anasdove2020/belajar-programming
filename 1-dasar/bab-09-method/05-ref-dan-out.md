@@ -45,6 +45,11 @@ void Bagi(int a, int b, out int hasil, out int sisa)
 - `ref` = bekerja langsung pada variable pemanggil.
 - Jangan sering dipakai. `return` biasanya lebih mudah dibaca.
 
+## Definisi (untuk interview)
+
+- **ref** adalah kata kunci C# untuk mengirim variable by reference. Variable-nya harus sudah diisi sebelum dikirim.
+- **out** juga mengirim by reference, tetapi variable-nya tidak perlu diisi dulu, dan method wajib mengisinya sebelum selesai.
+
 ---
 
 [Sebelumnya](04-scope.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-recursion.md)

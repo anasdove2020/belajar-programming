@@ -45,6 +45,10 @@ Array lama dibersihkan garbage collector. Ini cara yang sama dengan `x = new int
 - Jumlah pasti: array. Jumlah berubah: `List`.
 - Kalau jumlahnya bisa diperkirakan, `new List<int>(1000)` mengurangi penyalinan.
 
+## Definisi (untuk interview)
+
+- **List** (*dynamic array*) adalah struktur data berbasis array yang ukurannya bisa bertambah otomatis. Akses index O(1), menambah di akhir O(1) secara *amortized*, dan menyisipkan di tengah O(n).
+
 ---
 
 [Sebelumnya](01-big-o.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-linked-list.md)

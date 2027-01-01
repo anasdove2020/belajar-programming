@@ -45,6 +45,11 @@ Itulah kenapa kode mesin untuk laptop tidak bisa langsung dikerjakan CPU di HP.
 - Satu perintah = opcode (apa) + operand (dengan apa). Ada juga perintah yang tidak butuh operand.
 - Setiap jenis CPU punya instruction set sendiri.
 
+## Definisi (untuk interview)
+
+- **Machine code** adalah instruksi biner yang dijalankan langsung oleh CPU.
+- **ISA** (*Instruction Set Architecture*) adalah spesifikasi yang menjadi kontrak antara software dan CPU, mencakup instruksi, register, dan cara mengakses memori.
+
 ---
 
 [Sebelumnya](../bab-18-cpu-lebih-dalam/03-cpu-cache.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-assembly.md)

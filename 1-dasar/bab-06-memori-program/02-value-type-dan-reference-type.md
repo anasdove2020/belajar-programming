@@ -192,6 +192,11 @@ y[0] = 4;                 // x[0] tetap 1
 - `=` menyalin isi variable: value atau address, tergantung tipenya.
 - Dua variable dengan address yang sama melihat data yang sama.
 
+## Definisi (untuk interview)
+
+- **Value type** adalah tipe yang variable-nya langsung berisi datanya. Assignment menyalin seluruh datanya.
+- **Reference type** adalah tipe yang variable-nya berisi reference ke object. Assignment hanya menyalin reference-nya, sehingga dua variable bisa menunjuk ke object yang sama.
+
 ---
 
 [Sebelumnya](01-array.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-kenapa-array-menyimpan-address.md)

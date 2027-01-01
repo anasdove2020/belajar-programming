@@ -22,6 +22,12 @@ Jadi setiap program tidak perlu mengurus semuanya sendiri. Program cukup meminta
 - Hardware bisa disentuh, software adalah perintahnya.
 - Sistem operasi mengatur semua program di komputer.
 
+## Definisi (untuk interview)
+
+- **Hardware** adalah komponen fisik sebuah komputer.
+- **Software** adalah kumpulan program dan data yang memberi tahu hardware apa yang harus dikerjakan.
+- **Sistem operasi** (*operating system*) adalah software yang mengelola hardware dan menyediakan layanan untuk program lain.
+
 ---
 
 [Sebelumnya](02-bagian-bagian-komputer.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-apa-itu-program.md)

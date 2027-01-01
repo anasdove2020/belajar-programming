@@ -45,6 +45,11 @@ Kalau tidak, terjadi [stack overflow](../bab-06-memori-program/15-stack-overflow
 - Cocok untuk data bertingkat, seperti folder di dalam folder.
 - Kalau perulangan biasa sudah cukup jelas, pakai perulangan.
 
+## Definisi (untuk interview)
+
+- **Recursion** adalah teknik ketika sebuah method memanggil dirinya sendiri untuk menyelesaikan versi masalah yang lebih kecil.
+- **Base case** adalah kondisi yang menghentikan recursion.
+
 ---
 
 [Sebelumnya](05-ref-dan-out.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-10-mencari-kesalahan/01-jenis-kesalahan.md)

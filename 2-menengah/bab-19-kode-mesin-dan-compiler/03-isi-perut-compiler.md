@@ -69,6 +69,12 @@ Lalu siapa yang menerjemahkan compiler yang pertama? Yang paling awal ditulis de
 - Potong, susun, periksa, lalu buat hasilnya.
 - Compiler memeriksa aturan, bukan maksudmu.
 
+## Definisi (untuk interview)
+
+- **Lexical analysis** adalah tahap compiler yang memotong source code menjadi token.
+- **Parsing** (*syntax analysis*) adalah tahap menyusun token menjadi pohon sintaks (*abstract syntax tree*).
+- **Semantic analysis** adalah tahap memeriksa makna, misalnya kecocokan tipe. Setelah itu kode hasil dibuat (*code generation*).
+
 ---
 
 [Sebelumnya](02-assembly.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-compiler-dan-interpreter.md)

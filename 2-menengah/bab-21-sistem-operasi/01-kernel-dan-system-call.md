@@ -38,6 +38,12 @@ Bolak-balik ini juga butuh waktu. Jadi membaca file sekaligus lebih cepat daripa
 - Aplikasi di user mode, kernel di kernel mode.
 - System call = cara meminta bantuan kernel.
 
+## Definisi (untuk interview)
+
+- **Kernel** adalah inti sistem operasi yang mengelola CPU, memori, dan perangkat dengan hak akses penuh.
+- **System call** adalah mekanisme bagi program untuk meminta layanan kernel.
+- **User mode** dan **kernel mode** adalah dua tingkat hak akses CPU yang memisahkan aplikasi dari kernel.
+
 ---
 
 [Sebelumnya](../bab-20-ram-lebih-dalam/10-memory-leak.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-interrupt.md)

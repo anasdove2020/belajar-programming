@@ -40,6 +40,10 @@ Object sebesar **85.000 byte** atau lebih ditaruh di area khusus. Area ini diber
 - Object berumur pendek itu murah.
 - Yang mahal: banyak object yang hidup cukup lama lalu dibuang.
 
+## Definisi (untuk interview)
+
+- **Generational garbage collection** adalah strategi GC yang mengelompokkan object berdasarkan umurnya, dengan anggapan bahwa kebanyakan object berumur pendek. Di .NET ada generasi 0, 1, dan 2. Object besar ditaruh di *Large Object Heap*.
+
 ---
 
 [Sebelumnya](08-fragmentation.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](10-memory-leak.md)

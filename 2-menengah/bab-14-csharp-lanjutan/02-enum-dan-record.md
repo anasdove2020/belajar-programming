@@ -40,6 +40,11 @@ record Titik(int X, int Y);
 - Pilihan tetap: `enum`. Pembawa data: `record`.
 - `with` membuat object **baru**, dan yang lama tidak berubah.
 
+## Definisi (untuk interview)
+
+- **enum** adalah value type yang berisi sekumpulan konstanta bernama.
+- **record** adalah tipe C# untuk membawa data, dengan perbandingan berdasarkan isi (*value equality*) yang dibuatkan compiler.
+
 ---
 
 [Sebelumnya](01-generic.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-delegate-dan-lambda.md)

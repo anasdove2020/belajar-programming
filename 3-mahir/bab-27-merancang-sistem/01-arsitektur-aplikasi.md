@@ -41,6 +41,11 @@ API  -->  Logika  <--  Data
 
 - Mulai dari monolith yang rapi. Pecah hanya kalau ada alasan yang nyata.
 
+## Definisi (untuk interview)
+
+- **Software architecture** adalah susunan tingkat tinggi sebuah sistem: komponennya, hubungannya, dan aturan desainnya.
+- **Monolith** adalah aplikasi yang di-deploy sebagai satu kesatuan. **Microservices** adalah aplikasi yang dipecah menjadi layanan kecil yang bisa di-deploy sendiri-sendiri.
+
 ---
 
 [Sebelumnya](../bab-26-sistem-operasi-mahir/04-virtual-machine-dan-container.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-index-dan-transaction.md)

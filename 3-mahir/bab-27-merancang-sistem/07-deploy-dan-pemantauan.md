@@ -46,6 +46,12 @@ Buat **alert**, supaya kamu tahu ada masalah sebelum pengguna mengeluh.
 - Pekerjaan belum selesai saat kode ditulis, tetapi saat berjalan baik di tangan pengguna.
 - Jangan menulis password atau data pribadi di log.
 
+## Definisi (untuk interview)
+
+- **Continuous Integration** (CI) adalah praktik sering menggabungkan kode, dengan build dan test otomatis.
+- **Continuous Delivery** (CD) adalah praktik menjaga kode selalu siap dirilis lewat proses otomatis. **Continuous Deployment** merilisnya ke pengguna secara otomatis.
+- **Observability** adalah kemampuan memahami keadaan dalam sistem dari data keluarannya: log, metrics, dan traces.
+
 ---
 
 [Sebelumnya](06-sistem-untuk-banyak-pengguna.md) | [Daftar isi](../../daftar-isi.md)

@@ -31,6 +31,11 @@ Kekurangannya, memori lebih mudah terbuang dan lebih sulit dicarikan tempat. Ban
 - TLB = cache untuk terjemahan address.
 - Mengakses memori secara acak juga lambat karena TLB miss.
 
+## Definisi (untuk interview)
+
+- **TLB** (*Translation Lookaside Buffer*) adalah cache di CPU yang menyimpan hasil penerjemahan virtual address ke physical address.
+- **Huge page** adalah page yang lebih besar dari ukuran biasa, misalnya 2 MB, sehingga satu entri TLB mencakup lebih banyak memori.
+
 ---
 
 [Sebelumnya](01-bank-dan-row-buffer.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-numa.md)

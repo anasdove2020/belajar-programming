@@ -28,6 +28,11 @@ Karena sangat kecil dan murah. Satu bit cukup satu transistor, jadi miliaran bit
 - 1 bit = 1 kapasitor + 1 transistor.
 - Tanpa listrik tidak ada refresh, jadi isinya hilang.
 
+## Definisi (untuk interview)
+
+- **Memory cell** pada DRAM adalah satu kapasitor dan satu transistor yang menyimpan satu bit sebagai muatan listrik.
+- **Memory refresh** adalah proses membaca dan menulis ulang isi DRAM secara berkala, karena muatan kapasitornya bocor.
+
 ---
 
 [Sebelumnya](../bab-19-kode-mesin-dan-compiler/06-dari-kode-sampai-exe.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-dram-dan-sram.md)

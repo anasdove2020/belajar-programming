@@ -31,6 +31,11 @@ Hitungan setiap pixel itu mudah dan mirip. Cocok dikerjakan bersamaan oleh banya
 - Gambar = angka warna untuk setiap pixel.
 - GPU kuat karena mengerjakan banyak hal mirip sekaligus.
 
+## Definisi (untuk interview)
+
+- **Pixel** adalah elemen terkecil dari sebuah gambar digital.
+- **GPU** (*Graphics Processing Unit*) adalah prosesor dengan banyak unit hitung paralel, awalnya untuk mengolah grafis.
+
 ---
 
 [Sebelumnya](06-hdd-dan-ssd.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-18-cpu-lebih-dalam/01-arti-32-bit-dan-64-bit.md)

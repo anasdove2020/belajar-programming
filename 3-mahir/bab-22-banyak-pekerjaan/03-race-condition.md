@@ -45,6 +45,11 @@ Console.WriteLine(total);          // 1000000
 
 - Berbahaya kalau datanya dipakai bersama **dan** ada yang mengubahnya.
 
+## Definisi (untuk interview)
+
+- **Race condition** adalah keadaan ketika hasil program bergantung pada urutan atau waktu kerja beberapa thread yang tidak bisa dipastikan.
+- **Critical section** adalah bagian kode yang mengakses data bersama dan tidak boleh dijalankan lebih dari satu thread sekaligus.
+
 ---
 
 [Sebelumnya](02-async-dan-await.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-lock-dan-deadlock.md)

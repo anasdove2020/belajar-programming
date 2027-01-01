@@ -41,6 +41,10 @@ Event menyimpan address object yang mendaftar. Selama event masih hidup, object 
 
 - Event = daftar delegate yang hanya bisa dipanggil dari dalam class-nya.
 
+## Definisi (untuk interview)
+
+- **Event** adalah mekanisme bagi sebuah object untuk memberi tahu object lain bahwa sesuatu terjadi. Di C#, event dibangun di atas delegate dan mengikuti pola publisher-subscriber.
+
 ---
 
 [Sebelumnya](03-delegate-dan-lambda.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-linq.md)

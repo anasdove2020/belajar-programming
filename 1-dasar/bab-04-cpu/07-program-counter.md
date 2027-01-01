@@ -30,6 +30,10 @@ CPU-nya tidak ke mana-mana. Yang berubah hanya isi penunjuknya.
 - Isinya address, bukan perintahnya.
 - Mengganti isinya = melompat.
 
+## Definisi (untuk interview)
+
+- **Program counter** (*instruction pointer*) adalah register yang menyimpan address instruksi berikutnya yang akan dijalankan.
+
 ---
 
 [Sebelumnya](06-perintah-juga-bit.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](08-fetch-decode-execute.md)

@@ -28,6 +28,11 @@ Jadi program punya dua keadaan: **diam** di disk, dan **berjalan** di RAM.
 - Sebelum dikerjakan CPU, program masuk dulu ke RAM.
 - Makanya dua bab setelah angka adalah tentang RAM dan CPU.
 
+## Definisi (untuk interview)
+
+- **Booting** adalah proses menyalakan komputer, dari inisialisasi hardware oleh firmware sampai sistem operasi dimuat ke RAM dan siap dipakai.
+- **Firmware** adalah software yang tersimpan di memori non-volatile pada hardware dan mengendalikan fungsi dasarnya.
+
 ---
 
 [Sebelumnya](05-bahasa-pemrograman.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-jenis-jenis-software.md)

@@ -56,6 +56,10 @@ Huruf `m` memberi tahu compiler bahwa ini `decimal`. Di kode, koma ditulis denga
 - 0.1 tersimpan **tepat**.
 - Bit tanda ada di paling kiri: `10000000`, bukan `00000001`.
 
+## Definisi (untuk interview)
+
+- **decimal** adalah tipe data C# berukuran 128 bit yang menyimpan angka dalam basis 10, dengan ketelitian 28–29 digit. Cocok untuk uang, karena pecahan desimal seperti 0,1 tersimpan tepat.
+
 ---
 
 [Sebelumnya](06-float-dan-double.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](08-memilih-tipe-berkoma.md)

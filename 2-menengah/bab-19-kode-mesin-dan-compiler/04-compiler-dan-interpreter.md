@@ -28,6 +28,11 @@ Jadi "compiler" atau "interpreter" sebenarnya sifat **alatnya**, bukan sifat bah
 - Interpreter: terjemahkan sambil jalan.
 - C# memakai compiler dua kali, dibahas di [IL dan JIT](05-il-dan-jit.md).
 
+## Definisi (untuk interview)
+
+- **Compiler** menerjemahkan seluruh program sebelum dijalankan.
+- **Interpreter** menjalankan program dengan membaca dan mengerjakannya langsung, tanpa menghasilkan file kode mesin lebih dulu.
+
 ---
 
 [Sebelumnya](03-isi-perut-compiler.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-il-dan-jit.md)

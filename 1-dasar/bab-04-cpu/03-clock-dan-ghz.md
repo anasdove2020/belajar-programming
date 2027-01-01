@@ -29,6 +29,11 @@ Jadi GHz lebih besar **belum tentu** lebih cepat, kalau jenis CPU-nya berbeda.
 - Clock = detak yang mengatur langkah CPU.
 - GHz = berapa miliar detak setiap detik.
 
+## Definisi (untuk interview)
+
+- **Clock** adalah sinyal berkala yang menyelaraskan kerja rangkaian di dalam CPU.
+- **Clock speed** adalah jumlah siklus clock per detik. 1 GHz berarti satu miliar siklus per detik. Ini bukan satu-satunya penentu kecepatan, karena jumlah instruksi per siklus juga berpengaruh.
+
 ---
 
 [Sebelumnya](02-yang-bisa-dikerjakan-cpu.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-register.md)

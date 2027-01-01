@@ -59,6 +59,11 @@ Program counter **melompat ke atas** lagi selama syaratnya `true`. `if` melompat
 - `for` kalau jumlah putaran diketahui, `while` kalau tidak.
 - Pastikan syaratnya suatu saat menjadi `false`.
 
+## Definisi (untuk interview)
+
+- **Loop** (perulangan) adalah struktur yang menjalankan blok kode berulang kali selama suatu kondisi terpenuhi.
+- **Infinite loop** adalah perulangan yang tidak pernah berhenti karena kondisinya selalu terpenuhi.
+
 ---
 
 [Sebelumnya](05-logika.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-perulangan-dan-array.md)

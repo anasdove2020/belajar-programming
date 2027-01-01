@@ -50,6 +50,11 @@ Console.WriteLine("aman");
 - `&&` butuh semua, `||` cukup satu.
 - Taruh pemeriksaan `null` di sebelah kiri.
 
+## Definisi (untuk interview)
+
+- **Operator logika** adalah operator yang menggabungkan atau membalik nilai boolean: AND (`&&`), OR (`||`), dan NOT (`!`).
+- **Short-circuit evaluation** adalah perilaku tidak memeriksa sisi kanan jika hasilnya sudah pasti dari sisi kiri.
+
 ---
 
 [Sebelumnya](04-else-dan-switch.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-perulangan.md)

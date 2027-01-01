@@ -48,6 +48,10 @@ T Terbesar<T>(T a, T b) where T : IComparable<T>
 
 - Satu kode, banyak tipe, tetap diperiksa compiler.
 
+## Definisi (untuk interview)
+
+- **Generic** adalah fitur untuk menulis class atau method dengan tipe sebagai parameter, sehingga bisa dipakai untuk banyak tipe dengan tetap *type-safe*.
+
 ---
 
 [Sebelumnya](../bab-13-algoritma/06-dynamic-programming.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-enum-dan-record.md)

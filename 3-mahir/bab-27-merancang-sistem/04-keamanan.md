@@ -39,6 +39,11 @@ Paling aman: pakai yang sudah jadi, seperti ASP.NET Core Identity.
 - Pemeriksaan di browser hanya untuk kenyamanan. Yang menentukan adalah pemeriksaan di **server**.
 - Jangan membuat algoritma enkripsi sendiri.
 
+## Definisi (untuk interview)
+
+- **Authentication** adalah memastikan siapa penggunanya. **Authorization** adalah menentukan apa yang boleh dilakukannya.
+- **Hashing** adalah mengubah data menjadi nilai berukuran tetap yang tidak dirancang untuk dikembalikan. **Encryption** adalah menyandikan data yang bisa dibuka lagi dengan kunci.
+
 ---
 
 [Sebelumnya](03-caching.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-message-queue.md)

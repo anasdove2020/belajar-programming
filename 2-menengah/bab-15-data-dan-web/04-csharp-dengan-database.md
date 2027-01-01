@@ -51,6 +51,12 @@ Tetap pelajari SQL dulu, supaya tahu apa yang sebenarnya dikirim.
 - Buka, pakai, tutup.
 - Data dari pengguna selalu lewat parameter.
 
+## Definisi (untuk interview)
+
+- **SQL injection** adalah serangan yang menyisipkan perintah SQL lewat input pengguna.
+- **Parameterized query** adalah query yang memisahkan perintah dari datanya, dan merupakan pencegahan utama SQL injection.
+- **ORM** (*Object-Relational Mapper*) adalah alat yang menghubungkan object di kode dengan tabel di database, misalnya Entity Framework Core.
+
 ---
 
 [Sebelumnya](03-database-dan-sql.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-http-dan-api.md)

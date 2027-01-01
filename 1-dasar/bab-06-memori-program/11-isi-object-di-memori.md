@@ -176,6 +176,11 @@ s [ 0x500 ] ---->  nama [ 0x510 ] ----------->  0x510: "AB"
 - Field value type berisi value. Field reference type berisi address.
 - Padding = byte kosong supaya CPU lebih cepat.
 
+## Definisi (untuk interview)
+
+- **Field** adalah variable yang dideklarasikan di dalam class atau struct dan menyimpan data milik object.
+- **Padding** adalah byte kosong yang disisipkan supaya setiap data berada di address yang sesuai dengan alignment-nya.
+
 ---
 
 [Sebelumnya](10-class-dan-object.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](12-menyalin-object.md)

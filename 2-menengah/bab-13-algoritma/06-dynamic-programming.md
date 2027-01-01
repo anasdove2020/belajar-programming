@@ -55,6 +55,11 @@ Keduanya O(n).
 
 - Mulai dari recursion biasa, lalu tambahkan ingatan.
 
+## Definisi (untuk interview)
+
+- **Dynamic programming** adalah teknik menyelesaikan masalah dengan memecahnya menjadi submasalah yang berulang, lalu menyimpan hasilnya agar tidak dihitung lagi.
+- **Memoization** adalah menyimpan hasil pemanggilan (*top-down*). **Tabulation** adalah mengisi tabel dari submasalah terkecil (*bottom-up*).
+
 ---
 
 [Sebelumnya](05-two-pointers-dan-sliding-window.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-14-csharp-lanjutan/01-generic.md)

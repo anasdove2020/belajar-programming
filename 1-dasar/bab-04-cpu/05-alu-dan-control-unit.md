@@ -29,6 +29,11 @@ Supaya setiap bagian sederhana. ALU tidak perlu tahu programnya apa. Ia hanya me
 
 - ALU menghitung, control unit mengatur, register memegang.
 
+## Definisi (untuk interview)
+
+- **ALU** (*Arithmetic Logic Unit*) adalah bagian CPU yang mengerjakan operasi aritmetika dan logika pada bilangan bulat.
+- **Control unit** adalah bagian CPU yang menerjemahkan instruksi dan mengatur kerja bagian lain.
+
 ---
 
 [Sebelumnya](04-register.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-perintah-juga-bit.md)

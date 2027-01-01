@@ -48,6 +48,11 @@ Method yang menghitung sebaiknya memakai `return`, supaya hasilnya bisa dipakai 
 - `return` = berikan hasil, lalu selesai.
 - Tipe di depan nama method harus cocok dengan yang dikembalikan.
 
+## Definisi (untuk interview)
+
+- **Return value** adalah nilai yang dikembalikan method kepada pemanggilnya.
+- **void** menandakan bahwa method tidak mengembalikan nilai.
+
 ---
 
 [Sebelumnya](02-parameter.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-scope.md)

@@ -57,6 +57,11 @@ Daftar frame yang masih aktif itulah yang kamu lihat sebagai **stack trace** saa
 - Calling convention = kesepakatan letak parameter dan hasil.
 - Satu panggilan = satu stack frame.
 
+## Definisi (untuk interview)
+
+- **Calling convention** adalah aturan tentang cara mengirim parameter, mengembalikan nilai, dan menjaga isi register saat method dipanggil.
+- **Stack frame** adalah bagian stack milik satu pemanggilan method, berisi antara lain return address dan variable lokal.
+
 ---
 
 [Sebelumnya](01-susunan-bit-perintah.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-optimasi-compiler.md)

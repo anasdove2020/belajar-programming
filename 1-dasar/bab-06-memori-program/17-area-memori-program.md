@@ -46,6 +46,10 @@ Karena umur dan aturannya berbeda. Area kode, misalnya, biasanya hanya boleh dib
 - Empat area: kode, static, stack, heap.
 - Di .NET, letak sebenarnya diatur runtime. Ini gambaran supaya mudah dipahami.
 
+## Definisi (untuk interview)
+
+- **Memory layout** sebuah program adalah pembagian memorinya menjadi beberapa area: kode (*text segment*), data static, heap, dan stack.
+
 ---
 
 [Sebelumnya](16-struct.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-07-menjalankan-program/01-program-pertama.md)

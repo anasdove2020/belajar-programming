@@ -122,6 +122,10 @@ Kalau ragu, pakai **class**.
 - `struct` = kumpulan data yang disalin utuh.
 - `int`, `double`, `bool`, dan `decimal` sebenarnya juga struct.
 
+## Definisi (untuk interview)
+
+- **struct** adalah value type yang mengelompokkan beberapa data menjadi satu tipe. Berbeda dari class, assignment-nya menyalin seluruh isi, dan struct tidak mendukung inheritance dari class atau struct lain.
+
 ---
 
 [Sebelumnya](15-stack-overflow.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](17-area-memori-program.md)

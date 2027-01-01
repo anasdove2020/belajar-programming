@@ -33,6 +33,12 @@ Panel **call stack** menunjukkan isi stack: method paling atas adalah yang sedan
 - Jangan menebak. Berhentikan program dan lihat isinya.
 - Untuk pemeriksaan cepat, `Console.WriteLine` juga boleh.
 
+## Definisi (untuk interview)
+
+- **Debugging** adalah proses mencari dan memperbaiki penyebab bug.
+- **Debugger** adalah alat untuk menghentikan program di titik tertentu, menjalankannya selangkah demi selangkah, dan memeriksa isinya.
+- **Breakpoint** adalah titik yang ditandai agar program berhenti sementara di sana.
+
 ---
 
 [Sebelumnya](01-jenis-kesalahan.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-exception.md)

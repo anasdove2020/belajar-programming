@@ -66,6 +66,11 @@ Hampir tidak pernah. Tetapi bisa membacanya sedikit membantu kamu tahu apa yang 
 - Assembly = kode mesin yang bisa dibaca manusia.
 - Setiap instruction set punya assembly sendiri.
 
+## Definisi (untuk interview)
+
+- **Assembly language** adalah bahasa pemrograman tingkat rendah yang instruksinya berpadanan hampir satu-satu dengan kode mesin.
+- **Assembler** adalah program yang menerjemahkan assembly menjadi kode mesin.
+
 ---
 
 [Sebelumnya](01-kode-mesin.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-isi-perut-compiler.md)

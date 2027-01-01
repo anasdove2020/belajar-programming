@@ -138,6 +138,10 @@ Yang menentukan bukan areanya, tetapi tipenya:
 - `x[1] = "C";` boleh: yang diubah adalah address di array, bukan tulisan "B".
 - Address bisa berantai: stack ke heap, lalu heap ke heap.
 
+## Definisi (untuk interview)
+
+- **Array of reference type** adalah array yang elemennya berisi reference, bukan object-nya langsung. Pada `string[]`, setiap elemen menunjuk ke object string di heap, atau berisi `null`.
+
 ---
 
 [Sebelumnya](08-string-immutable.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](10-class-dan-object.md)

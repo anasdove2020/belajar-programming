@@ -67,6 +67,11 @@ Console.WriteLine(ReferenceEquals(x, y));   // True, address-nya sama
 - Kalau ragu, tulis program kecil dan lihat hasilnya.
 - Tebak dulu hasilnya sebelum menjalankan. Kalau tebakanmu salah, di situ ada yang bisa dipelajari.
 
+## Definisi (untuk interview)
+
+- **Referential equality** adalah perbandingan apakah dua reference menunjuk ke object yang sama. Di C# bisa diperiksa dengan `object.ReferenceEquals`.
+- **Value equality** adalah perbandingan apakah isi keduanya sama.
+
 ---
 
 [Sebelumnya](04-membaca-pesan-error.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-08-mengolah-data/01-if.md)

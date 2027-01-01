@@ -45,6 +45,12 @@ Console.WriteLine(jam.ElapsedMilliseconds < 550);     // True, bukan 600
 
 - Async tidak membuat satu pekerjaan lebih cepat. Async membuat thread tidak terbuang.
 
+## Definisi (untuk interview)
+
+- **Asynchronous programming** adalah cara menulis program supaya operasi yang menunggu, misalnya jaringan, tidak menahan thread.
+- **async/await** adalah fitur C# yang membuat method bisa berhenti sementara di `await` dan dilanjutkan saat operasinya selesai.
+- **Concurrency** adalah menangani banyak tugas dalam rentang waktu yang sama. **Parallelism** adalah mengerjakan banyak tugas tepat bersamaan.
+
 ---
 
 [Sebelumnya](01-process-dan-thread.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-race-condition.md)

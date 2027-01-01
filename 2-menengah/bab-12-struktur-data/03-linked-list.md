@@ -51,6 +51,10 @@ Dalam praktik, `List` hampir selalu lebih cepat, karena data yang berjejer lebih
 - Node = data + address node berikutnya.
 - C# menyediakannya sebagai `LinkedList<T>`.
 
+## Definisi (untuk interview)
+
+- **Linked list** adalah struktur data yang terdiri dari node, dan setiap node berisi data serta reference ke node berikutnya. Menyisipkan di node yang sudah diketahui O(1), sedangkan mencari O(n).
+
 ---
 
 [Sebelumnya](02-list.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-stack-dan-queue.md)

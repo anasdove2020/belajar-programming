@@ -39,6 +39,11 @@ Gaya x64 disebut **CISC**, gaya ARM disebut **RISC**. Di dalamnya, CPU x64 moder
 - Setiap kelompok bit dalam perintah punya arti.
 - x64 panjangnya berubah-ubah, ARM64 tetap.
 
+## Definisi (untuk interview)
+
+- **Instruction encoding** adalah cara menyusun opcode dan operand menjadi pola bit.
+- **CISC** adalah rancangan dengan banyak instruksi yang bisa kompleks, umumnya berpanjang berubah-ubah (misalnya x64). **RISC** adalah rancangan dengan instruksi sederhana, umumnya berpanjang tetap (misalnya ARM64).
+
 ---
 
 [Sebelumnya](../bab-23-cpu-mahir/09-mengukur-performa.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-calling-convention.md)

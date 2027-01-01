@@ -52,6 +52,11 @@ Hasilnya `a` = 4 dan `b` tetap **2**. Seperti memfotokopi kertas: kalau kertas a
 - `=` artinya simpan ke.
 - `int b = a;` menyalin isinya.
 
+## Definisi (untuk interview)
+
+- **Variable** adalah nama yang mewakili tempat penyimpanan sebuah value, dengan tipe data tertentu. Nilainya bisa berubah selama program berjalan.
+- **Assignment** adalah operasi memberikan value ke variable, di C# memakai tanda `=`.
+
 ---
 
 [Sebelumnya](../bab-04-cpu/09-cara-cpu-memilih.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-tipe-data.md)

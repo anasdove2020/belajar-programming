@@ -27,6 +27,10 @@ Di laptop biasa, hal ini umumnya tidak perlu dipikirkan.
 
 - Di server besar, letak memori ikut menentukan kecepatan.
 
+## Definisi (untuk interview)
+
+- **NUMA** (*Non-Uniform Memory Access*) adalah arsitektur multiprosesor yang waktu akses memorinya bergantung pada letak memori terhadap prosesor. Memori lokal lebih cepat daripada memori milik prosesor lain.
+
 ---
 
 [Sebelumnya](02-tlb-dan-huge-page.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-memory-mapped-file.md)

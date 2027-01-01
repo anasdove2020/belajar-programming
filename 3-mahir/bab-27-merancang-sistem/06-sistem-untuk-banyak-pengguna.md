@@ -42,6 +42,12 @@ Bank cenderung memilih yang pertama. Jumlah like boleh yang kedua.
 - Jangan merancang untuk sejuta pengguna kalau baru ada seratus.
 - Ukur dulu, lalu perbaiki bagian yang paling penuh.
 
+## Definisi (untuk interview)
+
+- **Scalability** adalah kemampuan sistem menangani beban yang bertambah dengan menambah resource.
+- **Vertical scaling** adalah memperkuat satu server. **Horizontal scaling** adalah menambah jumlah server.
+- **Load balancer** adalah komponen yang membagi permintaan ke beberapa server.
+
 ---
 
 [Sebelumnya](05-message-queue.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-deploy-dan-pemantauan.md)

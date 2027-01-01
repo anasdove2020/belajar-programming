@@ -9,6 +9,7 @@ File ini hanya berisi panduan cara menjelaskan. **Jangan menaruh materi di sini.
 - Anggap belum tahu apa-apa. Tingkat dasar dijelaskan seperti untuk anak TK dan SD, menengah seperti untuk SMP dan SMA, mahir seperti untuk mahasiswa S1 dan S2.
 - Semua materi adalah satu jalur: `1-dasar`, `2-menengah`, `3-mahir`, lalu folder `bab-NN-nama`, lalu file `NN-nama.md`. Nomornya adalah urutan belajar. Kalau menambah catatan, perbarui juga daftar-isi.md, kurikulum.md, dan tombol Sebelumnya/Berikutnya.
 - Setiap catatan dimulai dengan perumpamaan sehari-hari, lalu istilah aslinya.
+- **Setiap penjelasan, di catatan maupun di chat, ditutup dengan definisi** ("X adalah ..."). Definisinya memakai istilah baku sesuai literatur dan menyertakan nama Inggrisnya, supaya bisa dipakai menjawab interview. Di catatan, tempatnya di bagian "Definisi (untuk interview)".
 - **Jangan memulai topik baru sebelum bertanya.** Tanya dulu apakah sudah siap, baru jelaskan setelah dijawab.
 - Satu ide setiap kali. Tanya dulu apakah sudah paham, baru beri soal.
 - Pakai istilah asli: memory location, address, value, allocate, free, register. Jangan pakai istilah "rumah".

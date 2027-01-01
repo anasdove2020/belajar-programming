@@ -31,6 +31,10 @@ Karena tempatnya sangat sedikit. Tangan koki hanya dua. Bahan yang lain tetap ha
 - Register = tangan CPU, tempat sementara.
 - Ambil dari RAM, kerjakan di register, simpan lagi ke RAM.
 
+## Definisi (untuk interview)
+
+- **Register** adalah tempat penyimpanan berukuran kecil dan sangat cepat di dalam CPU, yang menampung data, address, atau status yang sedang diproses.
+
 ---
 
 [Sebelumnya](03-clock-dan-ghz.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-alu-dan-control-unit.md)

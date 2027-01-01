@@ -34,6 +34,15 @@ Dijelaskan di catatan berikutnya, [Dependency injection](05-dependency-injection
 
 - Ini panduan, bukan hukum. Program kecil tidak perlu dipecah menjadi puluhan class.
 
+## Definisi (untuk interview)
+
+- **SOLID** adalah lima prinsip desain berorientasi object:
+- **S**, *Single Responsibility*: satu class hanya punya satu alasan untuk berubah.
+- **O**, *Open/Closed*: terbuka untuk ditambah, tertutup untuk diubah.
+- **L**, *Liskov Substitution*: class turunan harus bisa menggantikan base class-nya tanpa merusak program.
+- **I**, *Interface Segregation*: jangan memaksa pemakai bergantung pada method yang tidak dipakainya.
+- **D**, *Dependency Inversion*: bergantunglah pada abstraksi, bukan pada implementasi konkret.
+
 ---
 
 [Sebelumnya](03-unit-test.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-dependency-injection.md)

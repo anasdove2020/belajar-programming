@@ -62,6 +62,11 @@ Kalau keduanya sangat besar, jumlahnya bisa melewati batas `int` dan terjadi **o
 - Tidak terurut: linear. Terurut: binary.
 - Kalau hanya mencari sekali, mengurutkan dulu justru lebih lambat.
 
+## Definisi (untuk interview)
+
+- **Linear search** adalah pencarian dengan memeriksa elemen satu per satu, O(n).
+- **Binary search** adalah pencarian pada data terurut dengan membagi dua wilayah pencarian di setiap langkah, O(log n).
+
 ---
 
 [Sebelumnya](../bab-12-struktur-data/08-graph.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-pengurutan-sederhana.md)

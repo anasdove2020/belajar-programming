@@ -58,6 +58,11 @@ void Dfs(string n, HashSet<string> sudah)
 - Bedanya hanya queue atau stack.
 - Selalu catat yang sudah dikunjungi.
 
+## Definisi (untuk interview)
+
+- **BFS** (*Breadth-First Search*) adalah penelusuran graph yang mengunjungi semua tetangga terdekat dulu, memakai queue. Pada graph tanpa bobot, BFS menemukan jalur terpendek.
+- **DFS** (*Depth-First Search*) adalah penelusuran yang masuk sedalam mungkin sebelum mundur, memakai stack atau recursion.
+
 ---
 
 [Sebelumnya](03-pengurutan-cepat.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-two-pointers-dan-sliding-window.md)

@@ -31,6 +31,11 @@ Pabrik disk menghitung dengan 1.000, sedangkan Windows menghitung dengan 1.024. 
 - Urutannya: byte, KB, MB, GB, TB.
 - Di dalam komputer, setiap naik satu tingkat dikali 1.024.
 
+## Definisi (untuk interview)
+
+- **Kilobyte, megabyte, gigabyte** adalah satuan jumlah data. Menurut standar SI, setiap tingkat bernilai 1.000 kali tingkat sebelumnya.
+- **Kibibyte, mebibyte, gibibyte** (KiB, MiB, GiB) adalah satuan standar IEC yang setiap tingkatnya bernilai 1.024 kali. Dalam praktik, RAM dan Windows sering menulis KB, MB, GB untuk hitungan 1.024 ini.
+
 ---
 
 [Sebelumnya](04-heksadesimal.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-03-ram/01-ram-dan-memory-location.md)

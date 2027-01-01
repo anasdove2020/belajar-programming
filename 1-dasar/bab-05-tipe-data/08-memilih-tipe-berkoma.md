@@ -50,6 +50,11 @@ Syaratnya, ketelitian 7 angka sudah cukup. Kalau ragu, pakai `double`.
 - Uang: `decimal`. Lainnya: `double`.
 - `float` hanya kalau ada alasan khusus.
 
+## Definisi (untuk interview)
+
+- **Precision** (ketelitian) adalah banyaknya digit yang bisa disimpan dengan benar oleh sebuah tipe data.
+- **Rounding error** adalah selisih antara nilai sebenarnya dan nilai yang tersimpan karena pembulatan. Jawaban singkat interview: `decimal` untuk uang, `double` untuk perhitungan umum dan ilmiah, `float` jika memori atau kecepatan lebih penting daripada ketelitian.
+
 ---
 
 [Sebelumnya](07-decimal.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](09-char.md)

@@ -33,6 +33,11 @@ Dua keping RAM yang dipasang di jalur berbeda bisa mengirim bersamaan. Seperti d
 
 - Latency = lama menunggu. Bandwidth = banyaknya.
 
+## Definisi (untuk interview)
+
+- **Latency** adalah waktu tunggu dari permintaan sampai data mulai diterima.
+- **Bandwidth** adalah jumlah data maksimum yang bisa dipindahkan per satuan waktu.
+
 ---
 
 [Sebelumnya](02-dram-dan-sram.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-alignment.md)

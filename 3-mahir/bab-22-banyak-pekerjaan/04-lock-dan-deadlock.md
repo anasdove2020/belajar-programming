@@ -52,6 +52,11 @@ Tidak ada yang bisa maju. Program tidak error, hanya **diam**.
 
 - Semua kode yang menyentuh data itu harus memakai kunci yang **sama**.
 
+## Definisi (untuk interview)
+
+- **Lock** (*mutual exclusion*) adalah mekanisme yang memastikan hanya satu thread yang masuk ke critical section pada satu waktu.
+- **Deadlock** adalah keadaan ketika dua thread atau lebih saling menunggu resource yang dipegang yang lain, sehingga tidak ada yang bisa lanjut.
+
 ---
 
 [Sebelumnya](03-race-condition.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-23-cpu-mahir/01-pipeline.md)

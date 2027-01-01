@@ -137,6 +137,10 @@ Ini keputusan pembuat C#, bukan keterbatasan RAM. Kalau perlu mengubah tulisan b
 - Variable string boleh menunjuk ke string lain.
 - Dalam pemakaian, string berperilaku seperti `int`.
 
+## Definisi (untuk interview)
+
+- **Immutable** adalah sifat object yang isinya tidak bisa diubah setelah dibuat. String di C# immutable, sehingga setiap operasi yang "mengubah" string sebenarnya menghasilkan string baru.
+
 ---
 
 [Sebelumnya](07-char-dan-string-di-memori.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](09-array-string.md)

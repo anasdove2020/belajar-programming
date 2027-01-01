@@ -34,6 +34,11 @@ Aturannya sama. Method yang terakhir dipanggil adalah yang pertama selesai. Beda
 
 - Stack: `Push` dan `Pop`. Queue: `Enqueue` dan `Dequeue`.
 
+## Definisi (untuk interview)
+
+- **Stack** adalah struktur data LIFO (*Last In, First Out*): yang terakhir masuk, pertama keluar.
+- **Queue** adalah struktur data FIFO (*First In, First Out*): yang pertama masuk, pertama keluar.
+
 ---
 
 [Sebelumnya](03-linked-list.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-hash-table.md)

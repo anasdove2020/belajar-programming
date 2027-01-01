@@ -53,6 +53,12 @@ Alamat di atas hanya contoh. Arti `await` ada di [async dan await](../../3-mahir
 - HTTP tidak mengingat permintaan sebelumnya. Setiap request harus lengkap.
 - **HTTPS** adalah HTTP yang disandikan, supaya tidak bisa dibaca di tengah jalan.
 
+## Definisi (untuk interview)
+
+- **HTTP** (*Hypertext Transfer Protocol*) adalah protokol request-response yang *stateless* untuk komunikasi client dan server di web.
+- **API** (*Application Programming Interface*) adalah kontrak yang menentukan cara sebuah software dipakai oleh software lain.
+- **HTTPS** adalah HTTP yang dilindungi enkripsi TLS.
+
 ---
 
 [Sebelumnya](04-csharp-dengan-database.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-web-api-sederhana.md)

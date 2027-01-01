@@ -27,6 +27,11 @@ Karena C# menjaganya lebih dulu. Index array diperiksa, dan kamu tidak memegang 
 - Setiap page punya izin.
 - Melanggar izin membuat program dihentikan.
 
+## Definisi (untuk interview)
+
+- **Access violation** (*segmentation fault* di Linux) adalah error saat program mengakses memori yang tidak dipetakan untuknya atau tidak sesuai izinnya.
+- **Memory protection** adalah mekanisme yang mencegah process mengakses memori yang bukan haknya.
+
 ---
 
 [Sebelumnya](06-page-fault-dan-pagefile.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](08-fragmentation.md)

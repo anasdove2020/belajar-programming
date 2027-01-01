@@ -38,6 +38,10 @@ Karena sejarah. CPU lama berukuran 2 byte memakai `ax`. Saat menjadi 4 byte dita
 
 - `al`, `ax`, `eax`, `rax` adalah satu register dengan ukuran berbeda.
 
+## Definisi (untuk interview)
+
+- **General-purpose register** adalah register yang bisa dipakai untuk berbagai keperluan, seperti data dan address. Arsitektur x64 dasar punya 16, yaitu `rax`, `rbx`, `rcx`, `rdx`, `rsi`, `rdi`, `rbp`, `rsp`, dan `r8` sampai `r15`.
+
 ---
 
 [Sebelumnya](01-arti-32-bit-dan-64-bit.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-cpu-cache.md)

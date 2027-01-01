@@ -36,6 +36,11 @@ Satu core umumnya mengerjakan satu thread pada satu saat. Kalau thread-nya lebih
 - Stack sendiri-sendiri, heap bersama. Inilah sumber [race condition](03-race-condition.md).
 - Di C#, `Thread` jarang dibuat langsung. Biasanya memakai `Task`.
 
+## Definisi (untuk interview)
+
+- **Process** adalah program yang sedang berjalan dengan ruang address sendiri.
+- **Thread** adalah unit eksekusi terkecil yang dijadwalkan sistem operasi. Thread dalam satu process berbagi heap, tetapi masing-masing punya stack dan register sendiri.
+
 ---
 
 [Sebelumnya](../../2-menengah/bab-21-sistem-operasi/06-file-system.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-async-dan-await.md)

@@ -57,6 +57,11 @@ Bit kesembilan hilang, jadi hasilnya **0**. Ini disebut **overflow**.
 - Untuk angka plus, nol tambahan ditaruh di kiri.
 - Melewati batas menyebabkan overflow.
 
+## Definisi (untuk interview)
+
+- **Integer** adalah tipe data untuk bilangan bulat, tanpa bagian pecahan.
+- **Integer overflow** adalah keadaan ketika hasil perhitungan melewati batas yang bisa ditampung tipe datanya.
+
 ---
 
 [Sebelumnya](02-tipe-data.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-little-endian.md)

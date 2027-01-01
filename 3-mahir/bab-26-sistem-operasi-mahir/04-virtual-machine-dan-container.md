@@ -37,6 +37,11 @@ Karena kernel-nya dipakai bersama, container Linux butuh kernel Linux. Di Window
 
 - VM meniru satu komputer. Container memisahkan process.
 
+## Definisi (untuk interview)
+
+- **Virtual machine** adalah komputer tiruan berbasis software yang menjalankan sistem operasinya sendiri di atas **hypervisor**.
+- **Container** adalah process terisolasi beserta semua kebutuhannya, yang berbagi kernel dengan host. Karena itu lebih ringan daripada VM.
+
 ---
 
 [Sebelumnya](03-proses-boot-lebih-dalam.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-27-merancang-sistem/01-arsitektur-aplikasi.md)

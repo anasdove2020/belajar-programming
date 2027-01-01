@@ -42,6 +42,11 @@ record Siswa(string Nama, int Umur);
 - `t` adalah object **baru**, bukan object `s`.
 - Secara bawaan huruf besar dan kecil dibedakan: `nama` tidak cocok dengan `Nama`.
 
+## Definisi (untuk interview)
+
+- **JSON** (*JavaScript Object Notation*) adalah format teks untuk pertukaran data, berisi pasangan nama-nilai dan daftar.
+- **Serialization** adalah mengubah object menjadi format yang bisa disimpan atau dikirim. **Deserialization** adalah kebalikannya.
+
 ---
 
 [Sebelumnya](01-file.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-database-dan-sql.md)

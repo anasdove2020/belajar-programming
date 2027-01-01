@@ -43,6 +43,11 @@ Console.WriteLine(ketikan + 1);   // 251, karena tulisan disambung
 - `WriteLine` untuk menampilkan, `ReadLine` untuk menerima.
 - Hasil `ReadLine` selalu `string`.
 
+## Definisi (untuk interview)
+
+- **Input** adalah data yang masuk ke program, dan **output** adalah data yang dikeluarkannya.
+- **Standard input/output** (stdin/stdout) adalah jalur teks bawaan sebuah program, biasanya terhubung ke keyboard dan layar terminal.
+
 ---
 
 [Sebelumnya](02-build-dan-run.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-membaca-pesan-error.md)

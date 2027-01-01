@@ -38,6 +38,11 @@ Console.WriteLine(nama ?? "tamu");        // tamu
 
 - `int?` benar-benar tipe yang berbeda. `string?` hanya penanda.
 
+## Definisi (untuk interview)
+
+- **Nullable value type** (`int?`) adalah value type yang juga bisa bernilai `null`, diwujudkan dengan `Nullable<T>`.
+- **Nullable reference type** (`string?`) adalah fitur pemeriksaan compiler yang memberi peringatan tentang kemungkinan `null`, tanpa mengubah tipenya saat program berjalan.
+
 ---
 
 [Sebelumnya](05-linq.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-15-data-dan-web/01-file.md)

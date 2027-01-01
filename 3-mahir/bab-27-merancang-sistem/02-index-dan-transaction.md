@@ -43,6 +43,12 @@ Mengambil 100 siswa dengan 1 query, lalu nilai setiap siswa dengan 100 query lag
 - Beri index pada kolom yang sering dicari.
 - Buat transaction sesingkat mungkin, karena bisa menahan yang lain.
 
+## Definisi (untuk interview)
+
+- **Index** adalah struktur data tambahan, umumnya B-tree, yang mempercepat pencarian baris dengan biaya ruang dan penulisan yang lebih lambat.
+- **Transaction** adalah sekumpulan operasi yang diperlakukan sebagai satu kesatuan: semuanya berhasil atau semuanya dibatalkan.
+- **ACID** adalah sifat transaction: *Atomicity*, *Consistency*, *Isolation*, *Durability*.
+
 ---
 
 [Sebelumnya](01-arsitektur-aplikasi.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-caching.md)

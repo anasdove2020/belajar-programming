@@ -26,6 +26,12 @@ Saat kamu menekan "Print" di aplikasi, permintaannya turun: aplikasi meminta ke 
 
 - Aplikasi meminta bantuan sistem operasi, bukan langsung ke hardware.
 
+## Definisi (untuk interview)
+
+- **System software** adalah software yang mengelola hardware dan menjadi dasar bagi program lain, misalnya sistem operasi dan driver.
+- **Application software** (aplikasi) adalah software yang membantu pengguna mengerjakan tugas tertentu.
+- **Driver** adalah software yang memungkinkan sistem operasi berkomunikasi dengan perangkat hardware tertentu.
+
 ---
 
 [Sebelumnya](06-dari-tombol-power-sampai-program-jalan.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](08-file-dan-folder.md)

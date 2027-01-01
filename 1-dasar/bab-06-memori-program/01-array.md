@@ -154,6 +154,10 @@ Contoh ini disederhanakan. C# yang asli menyimpan sedikit data lain di depan Len
 - Variable array berisi address, bukan value-nya.
 - Index mulai dari 0.
 
+## Definisi (untuk interview)
+
+- **Array** adalah struktur data berukuran tetap yang menyimpan elemen bertipe sama secara berurutan di memori, dan setiap elemennya diakses dengan index. Akses lewat index berjalan dalam waktu konstan, O(1).
+
 ---
 
 [Sebelumnya](../bab-05-tipe-data/11-bool.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-value-type-dan-reference-type.md)

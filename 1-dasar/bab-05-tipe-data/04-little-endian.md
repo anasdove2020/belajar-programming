@@ -49,6 +49,11 @@ Bit tanda ada di paling kiri saat ditulis di kertas. Jadi untuk `short`, `int`, 
 - Little-endian: byte paling kanan masuk ke address terkecil.
 - Hanya urutan byte yang dibalik, bukan bit-nya.
 
+## Definisi (untuk interview)
+
+- **Endianness** adalah urutan penyimpanan byte dari data yang terdiri dari beberapa byte.
+- **Little-endian** menyimpan byte yang nilainya paling kecil (*least significant byte*) di address terendah. **Big-endian** sebaliknya.
+
 ---
 
 [Sebelumnya](03-bilangan-bulat.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-pecahan-biner.md)

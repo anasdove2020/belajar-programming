@@ -48,6 +48,11 @@ Console.WriteLine(teks.ToString());     // 012
 - Perintah string tidak mengubah aslinya, tetapi mengembalikan yang baru.
 - Pakai `StringBuilder` kalau menggabungkan sangat banyak potongan.
 
+## Definisi (untuk interview)
+
+- **String manipulation** adalah pengolahan teks, misalnya memotong, menggabung, mencari, atau mengganti.
+- **StringBuilder** adalah class .NET untuk menyusun teks secara mutable, sehingga tidak membuat string baru di setiap perubahan.
+
 ---
 
 [Sebelumnya](07-perulangan-dan-array.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-09-method/01-method.md)

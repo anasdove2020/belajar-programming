@@ -52,6 +52,12 @@ x64 cukup ketat menjaga urutan, sedangkan ARM lebih longgar. Jadi kode yang sala
 - Atomic = tidak bisa dilihat setengah jadi.
 - Kalau ragu, pakai `lock`.
 
+## Definisi (untuk interview)
+
+- **Atomic operation** adalah operasi yang terlihat terjadi sekaligus, tanpa keadaan setengah jadi yang bisa dilihat thread lain.
+- **Memory ordering** adalah aturan tentang urutan operasi memori yang boleh terlihat oleh thread lain.
+- **Memory barrier** adalah instruksi yang membatasi penukaran urutan operasi memori.
+
 ---
 
 [Sebelumnya](05-cache-coherence-dan-false-sharing.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-cpu-dan-gpu.md)

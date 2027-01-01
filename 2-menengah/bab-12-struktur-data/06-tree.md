@@ -68,6 +68,11 @@ Kalau data dimasukkan sudah terurut (1, 2, 3, 4), tree menjadi garis lurus dan p
 
 - Tree dan recursion berpasangan: setiap anak juga sebuah tree.
 
+## Definisi (untuk interview)
+
+- **Tree** adalah struktur data bertingkat yang terdiri dari node, dengan satu root dan tanpa siklus.
+- **Binary search tree** adalah binary tree dengan aturan: semua nilai di kiri lebih kecil dan semua nilai di kanan lebih besar dari node-nya. Pencarian O(log n) jika seimbang, terburuk O(n).
+
 ---
 
 [Sebelumnya](05-hash-table.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-priority-queue.md)

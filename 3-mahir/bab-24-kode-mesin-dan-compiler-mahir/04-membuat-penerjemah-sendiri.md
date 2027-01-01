@@ -84,6 +84,11 @@ Contoh ini sengaja tidak memeriksa tulisan yang salah.
 - Potong, susun, kerjakan.
 - Tanda kurung memakai recursion.
 
+## Definisi (untuk interview)
+
+- **Token** adalah satuan terkecil yang bermakna dalam source code, misalnya angka atau tanda `+`.
+- **Recursive descent parser** adalah parser yang memakai sekumpulan method, biasanya satu untuk setiap aturan tata bahasa, yang saling memanggil.
+
 ---
 
 [Sebelumnya](03-optimasi-compiler.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-25-ram-mahir/01-bank-dan-row-buffer.md)

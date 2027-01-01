@@ -47,6 +47,12 @@ Data sering dibaca, jarang berubah, dan boleh sedikit terlambat. Contohnya dafta
 
 - Cache harus punya batas ukuran. Kalau tidak, memori akan penuh.
 
+## Definisi (untuk interview)
+
+- **Caching** adalah menyimpan salinan data di tempat yang lebih cepat supaya permintaan berikutnya lebih cepat dilayani.
+- **Cache invalidation** adalah membuang atau memperbarui data cache yang sudah tidak sesuai dengan aslinya.
+- **TTL** (*Time To Live*) adalah lama data boleh dipakai sebelum dianggap kedaluwarsa.
+
 ---
 
 [Sebelumnya](02-index-dan-transaction.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-keamanan.md)

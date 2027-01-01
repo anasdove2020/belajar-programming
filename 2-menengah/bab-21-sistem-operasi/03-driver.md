@@ -25,6 +25,10 @@ Banyak driver berjalan di **kernel mode**, jadi kesalahannya bisa merusak seluru
 
 - Driver = penerjemah antara sistem operasi dan satu alat.
 
+## Definisi (untuk interview)
+
+- **Device driver** adalah software yang mengendalikan perangkat hardware tertentu dan menyediakan antarmuka standar untuk sistem operasi.
+
 ---
 
 [Sebelumnya](02-interrupt.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-process-di-sistem-operasi.md)

@@ -29,6 +29,12 @@ CPU tidak mengurus semua alat secara langsung. Ada chip pembantu bernama **chips
 - Bus = jalan untuk data.
 - Komputer bisa lambat karena jalannya, bukan karena CPU-nya.
 
+## Definisi (untuk interview)
+
+- **Motherboard** adalah papan sirkuit utama yang menghubungkan semua komponen komputer.
+- **Bus** adalah jalur komunikasi yang memindahkan data antar komponen.
+- **Bottleneck** adalah bagian paling lambat yang membatasi kecepatan seluruh sistem.
+
 ---
 
 [Sebelumnya](04-mengingat-satu-bit.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-hdd-dan-ssd.md)

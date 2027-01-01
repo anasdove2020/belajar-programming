@@ -32,6 +32,11 @@ Bagi CPU, satu baris ini menjadi tiga perintah:
 - CPU hanya bisa menyalin, menghitung, membandingkan, dan melompat.
 - Semua program disusun dari perintah kecil itu.
 
+## Definisi (untuk interview)
+
+- **Instruksi** (*instruction*) adalah satu perintah dasar yang dapat dijalankan CPU, misalnya memindahkan data, menghitung, membandingkan, atau melompat.
+- **Instruction set** adalah kumpulan semua instruksi yang dimengerti oleh satu jenis CPU.
+
 ---
 
 [Sebelumnya](01-apa-itu-cpu.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](03-clock-dan-ghz.md)

@@ -42,6 +42,12 @@ Itu virtual address, dan angkanya hanya contoh.
 - Program hanya melihat virtual address.
 - Page table menerjemahkannya ke physical address.
 
+## Definisi (untuk interview)
+
+- **Virtual memory** adalah teknik manajemen memori yang memberi setiap process ruang address sendiri, lalu memetakannya ke memori fisik.
+- **Page** adalah blok virtual memory berukuran tetap, umumnya 4 KB. **Page table** adalah tabel yang memetakan page ke lokasi fisiknya.
+- **MMU** (*Memory Management Unit*) adalah hardware yang melakukan penerjemahan itu.
+
 ---
 
 [Sebelumnya](04-alignment.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](06-page-fault-dan-pagefile.md)

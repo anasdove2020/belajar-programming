@@ -63,6 +63,12 @@ else
 - Cast `double` ke `int` membuang koma.
 - Untuk tulisan ke angka, pakai `Parse` atau `TryParse`, bukan cast.
 
+## Definisi (untuk interview)
+
+- **Implicit conversion** adalah konversi tipe otomatis oleh compiler, umumnya karena aman.
+- **Explicit conversion** (*casting*) adalah konversi yang harus ditulis programmer, karena bisa kehilangan data atau gagal.
+- **Parsing** adalah mengubah teks menjadi data bertipe tertentu.
+
 ---
 
 [Sebelumnya](02-operator-hitung.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](04-else-dan-switch.md)

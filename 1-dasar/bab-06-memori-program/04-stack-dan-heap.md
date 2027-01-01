@@ -54,6 +54,11 @@ Di komputer asli tidak dibagi rata. Stack di Windows biasanya 1 MB, sedangkan he
 - Stack untuk variable, heap untuk yang ukurannya bebas.
 - Keduanya hanya pembagian area di RAM yang sama.
 
+## Definisi (untuk interview)
+
+- **Stack** adalah area memori yang bekerja secara LIFO (*Last In, First Out*) untuk menyimpan data pemanggilan method, seperti variable lokal dan return address. Tempatnya dibebaskan otomatis saat method selesai. Setiap thread punya stack sendiri.
+- **Heap** adalah area memori untuk alokasi dinamis, tempat menyimpan object yang umurnya tidak terikat pada satu method. Di .NET, heap dikelola oleh garbage collector dan dipakai bersama oleh semua thread.
+
 ---
 
 [Sebelumnya](03-kenapa-array-menyimpan-address.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-stack-pointer.md)

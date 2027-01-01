@@ -45,6 +45,10 @@ Contoh: `70 > 70` hasilnya `false`, sedangkan `70 >= 70` hasilnya `true`.
 - Isinya hanya `true` atau `false`.
 - Ukurannya 1 byte.
 
+## Definisi (untuk interview)
+
+- **Boolean** (`bool`) adalah tipe data yang hanya punya dua nilai, `true` atau `false`, dan dipakai untuk menyatakan hasil sebuah kondisi.
+
 ---
 
 [Sebelumnya](10-string.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-06-memori-program/01-array.md)

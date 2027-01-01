@@ -31,6 +31,11 @@ GPU terpisah punya memori sendiri. Data harus dikirim ke sana, lalu hasilnya dik
 - CPU: latency. GPU: throughput.
 - Pakai GPU kalau datanya besar, seragam, dan bisa dikerjakan bersamaan.
 
+## Definisi (untuk interview)
+
+- **Latency** adalah waktu untuk menyelesaikan satu pekerjaan. **Throughput** adalah jumlah pekerjaan yang selesai per satuan waktu.
+- **GPGPU** (*General-Purpose computing on GPU*) adalah pemakaian GPU untuk perhitungan umum di luar grafis.
+
 ---
 
 [Sebelumnya](06-atomic-dan-memory-ordering.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](08-spectre-dan-meltdown.md)

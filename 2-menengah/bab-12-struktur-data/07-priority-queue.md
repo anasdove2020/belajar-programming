@@ -43,6 +43,11 @@ Hanya namanya yang sama.
 
 - Pakai kalau berkali-kali butuh "yang terkecil" atau "yang terpenting".
 
+## Definisi (untuk interview)
+
+- **Priority queue** adalah struktur data yang mengeluarkan elemen berdasarkan prioritas, bukan urutan masuk.
+- **Heap** (struktur data) adalah tree yang setiap induknya selalu lebih kecil (*min-heap*) atau lebih besar (*max-heap*) atau sama dengan anaknya. Menambah dan mengambil O(log n). Ini berbeda dari heap sebagai area memori.
+
 ---
 
 [Sebelumnya](06-tree.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](08-graph.md)
