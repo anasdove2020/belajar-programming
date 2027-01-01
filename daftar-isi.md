@@ -56,7 +56,7 @@ Urutan belajar lengkap sampai advanced ada di [kurikulum.md](kurikulum.md).
 
 ---
 
-Catatan nomor 32 ke atas **belum dipelajari**. Urutannya mengikuti [kurikulum](kurikulum.md).
+Catatan nomor 34 ke atas **belum dipelajari**. Urutannya mengikuti [kurikulum](kurikulum.md).
 
 ## Bagian 7: Memori program
 

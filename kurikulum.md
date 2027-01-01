@@ -8,7 +8,7 @@ Ikuti urutannya dari atas, karena setiap level memakai level sebelumnya.
 - 🟡 sudah dijelaskan, tetapi belum lengkap atau belum latihan
 - ⬜ belum
 
-**Posisi sekarang:** Level 2, topik `null`.
+**Posisi sekarang:** Level 2, topik Stack overflow.
 
 | Level | Isi | Tingkat | Status |
 |:---|:---|:---|:---|
@@ -57,8 +57,8 @@ Ikuti urutannya dari atas, karena setiap level memakai level sebelumnya.
 - ✅ [Garbage collector](25-garbage-collector.md)
 - ✅ [String di memori dan immutable](27-string-immutable.md)
 - ✅ [Object di memori](30-isi-object-di-memori.md)
-- ⬜ [**`null`**](32-null.md): variable reference yang tidak menunjuk ke mana pun
-- ⬜ [**Method dan memori**](33-method-dan-memori.md): yang dikirim ke method itu value atau address?
+- ✅ [**`null`**](32-null.md): variable reference yang tidak menunjuk ke mana pun
+- ✅ [**Method dan memori**](33-method-dan-memori.md): yang dikirim ke method itu value atau address?
 - ⬜ [**Stack overflow**](34-stack-overflow.md): apa yang terjadi kalau stack penuh
 - ⬜ [**`struct`**](35-struct.md): seperti class, tetapi value type
 
