@@ -124,4 +124,4 @@ Kalau ragu, pakai **class**.
 
 ---
 
-[Sebelumnya](15-stack-overflow.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-07-menjalankan-program/01-program-pertama.md)
+[Sebelumnya](15-stack-overflow.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](17-area-memori-program.md)

@@ -57,4 +57,4 @@ Di layar muncul `Halo`.
 
 ---
 
-[Sebelumnya](../bab-06-memori-program/16-struct.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-build-dan-run.md)
+[Sebelumnya](../bab-06-memori-program/17-area-memori-program.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-build-dan-run.md)

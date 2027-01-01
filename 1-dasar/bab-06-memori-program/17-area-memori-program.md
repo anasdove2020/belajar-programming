@@ -1,0 +1,51 @@
+# 6.17 Area Memori Sebuah Program
+
+> **Ibaratnya:** Satu bangunan dibagi menjadi beberapa ruangan: perpustakaan, papan pengumuman, meja kerja, dan gudang.
+
+Saat program berjalan, memorinya dibagi menjadi beberapa area:
+
+| Area&emsp;&emsp; | Isinya&emsp;&emsp; | Ibaratnya&emsp;&emsp; | Umurnya |
+|:---|:---|:---|:---|
+| 📕 **kode** | perintah program | buku resep | selama program berjalan |
+| 📗 **static** | variable `static` | papan pengumuman | biasanya selama program berjalan |
+| 📘 **stack** | variable lokal, return address | meja kerja | sampai method selesai |
+| 📦 **heap** | object, array, string | gudang | sampai tidak dipakai lagi |
+
+## Contoh
+
+```csharp
+Hitung.Mulai();
+
+class Hitung
+{
+    static int jumlah = 1;
+
+    public static void Mulai()
+    {
+        int a = 2;
+        int[] x = new int[] { 3, 4 };
+        Console.WriteLine(jumlah + a + x[0]);     // 6
+    }
+}
+```
+
+| Yang mana&emsp;&emsp; | Ada di area |
+|:---|:---|
+| perintah di dalam `Mulai` | kode |
+| `jumlah` | static |
+| `a` | stack |
+| `x` (address-nya) | stack |
+| isi array 3 dan 4 | heap |
+
+## Kenapa dipisah?
+
+Karena umur dan aturannya berbeda. Area kode, misalnya, biasanya hanya boleh dibaca dan dijalankan, supaya perintahnya tidak tertimpa data.
+
+## Yang perlu diingat
+
+- Empat area: kode, static, stack, heap.
+- Di .NET, letak sebenarnya diatur runtime. Ini gambaran supaya mudah dipahami.
+
+---
+
+[Sebelumnya](16-struct.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-07-menjalankan-program/01-program-pertama.md)

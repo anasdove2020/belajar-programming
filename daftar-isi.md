@@ -6,6 +6,18 @@ Cara membaca nomor: **4.7** artinya Bab 4, topik ke-7. File-nya ada di folder `b
 
 Yang sudah dan belum dipelajari ada di [kurikulum](kurikulum.md).
 
+## Mencari menurut topik
+
+| Topik&emsp;&emsp; | Dasar&emsp;&emsp; | Menengah&emsp;&emsp; | Mahir |
+|:---|:---|:---|:---|
+| Hardware | [Bab 1](1-dasar/bab-01-mengenal-komputer/01-apa-itu-komputer.md) | [Bab 17](2-menengah/bab-17-hardware-lebih-dalam/01-transistor.md) | [Bab 23](3-mahir/bab-23-cpu-mahir/01-pipeline.md), [Bab 25](3-mahir/bab-25-ram-mahir/01-bank-dan-row-buffer.md) |
+| Software | [Bab 1](1-dasar/bab-01-mengenal-komputer/01-apa-itu-komputer.md), [Bab 7](1-dasar/bab-07-menjalankan-program/01-program-pertama.md) | [Bab 16](2-menengah/bab-16-kode-yang-baik/01-git.md) | [Bab 27](3-mahir/bab-27-merancang-sistem/01-arsitektur-aplikasi.md) |
+| Sistem operasi | [Bab 1](1-dasar/bab-01-mengenal-komputer/01-apa-itu-komputer.md) | [Bab 21](2-menengah/bab-21-sistem-operasi/01-kernel-dan-system-call.md) | [Bab 26](3-mahir/bab-26-sistem-operasi-mahir/01-scheduler-lebih-dalam.md) |
+| RAM | [Bab 3](1-dasar/bab-03-ram/01-ram-dan-memory-location.md), [Bab 6](1-dasar/bab-06-memori-program/01-array.md) | [Bab 20](2-menengah/bab-20-ram-lebih-dalam/01-sel-memori-dan-refresh.md) | [Bab 25](3-mahir/bab-25-ram-mahir/01-bank-dan-row-buffer.md) |
+| CPU | [Bab 4](1-dasar/bab-04-cpu/01-apa-itu-cpu.md) | [Bab 18](2-menengah/bab-18-cpu-lebih-dalam/01-arti-32-bit-dan-64-bit.md) | [Bab 23](3-mahir/bab-23-cpu-mahir/01-pipeline.md) |
+| Kode mesin, assembly, compiler | [Bab 1](1-dasar/bab-01-mengenal-komputer/01-apa-itu-komputer.md), [Bab 4](1-dasar/bab-04-cpu/01-apa-itu-cpu.md), [Bab 7](1-dasar/bab-07-menjalankan-program/01-program-pertama.md) | [Bab 19](2-menengah/bab-19-kode-mesin-dan-compiler/01-kode-mesin.md) | [Bab 24](3-mahir/bab-24-kode-mesin-dan-compiler-mahir/01-susunan-bit-perintah.md) |
+| Menulis program | [Bab 5](1-dasar/bab-05-tipe-data/01-variable.md), [Bab 8](1-dasar/bab-08-mengolah-data/01-if.md) sampai [Bab 10](1-dasar/bab-10-mencari-kesalahan/01-jenis-kesalahan.md) | [Bab 11](2-menengah/bab-11-oop/01-method-di-dalam-class.md) sampai [Bab 16](2-menengah/bab-16-kode-yang-baik/01-git.md) | [Bab 22](3-mahir/bab-22-banyak-pekerjaan/01-process-dan-thread.md) |
+
 ---
 
 # Tingkat Dasar (TK dan SD)
@@ -20,6 +32,8 @@ Folder: `1-dasar/bab-01-mengenal-komputer`
 - **1.4** [Apa Itu Program?](1-dasar/bab-01-mengenal-komputer/04-apa-itu-program.md)
 - **1.5** [Kenapa Ada Bahasa Pemrograman?](1-dasar/bab-01-mengenal-komputer/05-bahasa-pemrograman.md)
 - **1.6** [Dari Tombol Power Sampai Program Jalan](1-dasar/bab-01-mengenal-komputer/06-dari-tombol-power-sampai-program-jalan.md)
+- **1.7** [Jenis-Jenis Software](1-dasar/bab-01-mengenal-komputer/07-jenis-jenis-software.md)
+- **1.8** [File dan Folder](1-dasar/bab-01-mengenal-komputer/08-file-dan-folder.md)
 
 ## Bab 2: Angka di dalam komputer
 
@@ -88,6 +102,7 @@ Folder: `1-dasar/bab-06-memori-program`
 - **6.14** [Method dan Memori](1-dasar/bab-06-memori-program/14-method-dan-memori.md)
 - **6.15** [Stack Overflow](1-dasar/bab-06-memori-program/15-stack-overflow.md)
 - **6.16** [Struct](1-dasar/bab-06-memori-program/16-struct.md)
+- **6.17** [Area Memori Sebuah Program](1-dasar/bab-06-memori-program/17-area-memori-program.md)
 
 ## Bab 7: Menjalankan program sendiri
 
@@ -205,54 +220,130 @@ Folder: `2-menengah/bab-16-kode-yang-baik`
 - **16.5** [Dependency Injection](2-menengah/bab-16-kode-yang-baik/05-dependency-injection.md)
 - **16.6** [Design Pattern](2-menengah/bab-16-kode-yang-baik/06-design-pattern.md)
 
-## Bab 17: CPU lebih dalam
+## Bab 17: Hardware lebih dalam
 
-Folder: `2-menengah/bab-17-cpu-lebih-dalam`
+Folder: `2-menengah/bab-17-hardware-lebih-dalam`
 
-- **17.1** [IL dan JIT](2-menengah/bab-17-cpu-lebih-dalam/01-il-dan-jit.md)
-- **17.2** [CPU Cache](2-menengah/bab-17-cpu-lebih-dalam/02-cpu-cache.md)
+- **17.1** [Transistor](2-menengah/bab-17-hardware-lebih-dalam/01-transistor.md)
+- **17.2** [Gerbang Logika](2-menengah/bab-17-hardware-lebih-dalam/02-gerbang-logika.md)
+- **17.3** [Adder: Cara Listrik Menjumlahkan](2-menengah/bab-17-hardware-lebih-dalam/03-adder.md)
+- **17.4** [Cara Rangkaian Mengingat Satu Bit](2-menengah/bab-17-hardware-lebih-dalam/04-mengingat-satu-bit.md)
+- **17.5** [Motherboard dan Bus](2-menengah/bab-17-hardware-lebih-dalam/05-motherboard-dan-bus.md)
+- **17.6** [HDD dan SSD](2-menengah/bab-17-hardware-lebih-dalam/06-hdd-dan-ssd.md)
+- **17.7** [Layar dan GPU](2-menengah/bab-17-hardware-lebih-dalam/07-layar-dan-gpu.md)
 
-## Bab 18: RAM lebih dalam
+## Bab 18: CPU lebih dalam
 
-Folder: `2-menengah/bab-18-ram-lebih-dalam`
+Folder: `2-menengah/bab-18-cpu-lebih-dalam`
 
-- **18.1** [Garbage Collector: Generasi](2-menengah/bab-18-ram-lebih-dalam/01-gc-generasi.md)
+- **18.1** [Arti 32 Bit dan 64 Bit](2-menengah/bab-18-cpu-lebih-dalam/01-arti-32-bit-dan-64-bit.md)
+- **18.2** [Nama Register di x64](2-menengah/bab-18-cpu-lebih-dalam/02-register-di-x64.md)
+- **18.3** [CPU Cache](2-menengah/bab-18-cpu-lebih-dalam/03-cpu-cache.md)
+
+## Bab 19: Kode mesin, assembly, dan compiler
+
+Folder: `2-menengah/bab-19-kode-mesin-dan-compiler`
+
+- **19.1** [Kode Mesin](2-menengah/bab-19-kode-mesin-dan-compiler/01-kode-mesin.md)
+- **19.2** [Assembly](2-menengah/bab-19-kode-mesin-dan-compiler/02-assembly.md)
+- **19.3** [Isi Perut Compiler](2-menengah/bab-19-kode-mesin-dan-compiler/03-isi-perut-compiler.md)
+- **19.4** [Compiler dan Interpreter](2-menengah/bab-19-kode-mesin-dan-compiler/04-compiler-dan-interpreter.md)
+- **19.5** [IL dan JIT](2-menengah/bab-19-kode-mesin-dan-compiler/05-il-dan-jit.md)
+- **19.6** [Dari Kode Sampai Menjadi `.exe`](2-menengah/bab-19-kode-mesin-dan-compiler/06-dari-kode-sampai-exe.md)
+
+## Bab 20: RAM lebih dalam
+
+Folder: `2-menengah/bab-20-ram-lebih-dalam`
+
+- **20.1** [Sel Memori dan Refresh](2-menengah/bab-20-ram-lebih-dalam/01-sel-memori-dan-refresh.md)
+- **20.2** [DRAM dan SRAM](2-menengah/bab-20-ram-lebih-dalam/02-dram-dan-sram.md)
+- **20.3** [Kecepatan RAM: Latency dan Bandwidth](2-menengah/bab-20-ram-lebih-dalam/03-kecepatan-ram.md)
+- **20.4** [Alignment](2-menengah/bab-20-ram-lebih-dalam/04-alignment.md)
+- **20.5** [Virtual Memory](2-menengah/bab-20-ram-lebih-dalam/05-virtual-memory.md)
+- **20.6** [Page Fault dan Pagefile](2-menengah/bab-20-ram-lebih-dalam/06-page-fault-dan-pagefile.md)
+- **20.7** [Access Violation](2-menengah/bab-20-ram-lebih-dalam/07-access-violation.md)
+- **20.8** [Fragmentation](2-menengah/bab-20-ram-lebih-dalam/08-fragmentation.md)
+- **20.9** [Garbage Collector: Generasi](2-menengah/bab-20-ram-lebih-dalam/09-gc-generasi.md)
+- **20.10** [Memory Leak](2-menengah/bab-20-ram-lebih-dalam/10-memory-leak.md)
+
+## Bab 21: Sistem operasi
+
+Folder: `2-menengah/bab-21-sistem-operasi`
+
+- **21.1** [Kernel dan System Call](2-menengah/bab-21-sistem-operasi/01-kernel-dan-system-call.md)
+- **21.2** [Interrupt](2-menengah/bab-21-sistem-operasi/02-interrupt.md)
+- **21.3** [Driver](2-menengah/bab-21-sistem-operasi/03-driver.md)
+- **21.4** [Process di Mata Sistem Operasi](2-menengah/bab-21-sistem-operasi/04-process-di-sistem-operasi.md)
+- **21.5** [Scheduler dan Context Switch](2-menengah/bab-21-sistem-operasi/05-scheduler-dan-context-switch.md)
+- **21.6** [File System](2-menengah/bab-21-sistem-operasi/06-file-system.md)
 
 ---
 
 # Tingkat Mahir (S1 dan S2)
 
-## Bab 19: Banyak pekerjaan sekaligus
+## Bab 22: Banyak pekerjaan sekaligus
 
-Folder: `3-mahir/bab-19-banyak-pekerjaan`
+Folder: `3-mahir/bab-22-banyak-pekerjaan`
 
-- **19.1** [Process dan Thread](3-mahir/bab-19-banyak-pekerjaan/01-process-dan-thread.md)
-- **19.2** [Async dan Await](3-mahir/bab-19-banyak-pekerjaan/02-async-dan-await.md)
-- **19.3** [Race Condition](3-mahir/bab-19-banyak-pekerjaan/03-race-condition.md)
-- **19.4** [Lock dan Deadlock](3-mahir/bab-19-banyak-pekerjaan/04-lock-dan-deadlock.md)
+- **22.1** [Process dan Thread](3-mahir/bab-22-banyak-pekerjaan/01-process-dan-thread.md)
+- **22.2** [Async dan Await](3-mahir/bab-22-banyak-pekerjaan/02-async-dan-await.md)
+- **22.3** [Race Condition](3-mahir/bab-22-banyak-pekerjaan/03-race-condition.md)
+- **22.4** [Lock dan Deadlock](3-mahir/bab-22-banyak-pekerjaan/04-lock-dan-deadlock.md)
 
-## Bab 20: CPU tingkat mahir
+## Bab 23: CPU tingkat mahir
 
-Folder: `3-mahir/bab-20-cpu-mahir`
+Folder: `3-mahir/bab-23-cpu-mahir`
 
-- **20.1** [Mengukur Performa](3-mahir/bab-20-cpu-mahir/01-mengukur-performa.md)
+- **23.1** [Pipeline](3-mahir/bab-23-cpu-mahir/01-pipeline.md)
+- **23.2** [Branch Prediction](3-mahir/bab-23-cpu-mahir/02-branch-prediction.md)
+- **23.3** [Superscalar dan Out-of-Order](3-mahir/bab-23-cpu-mahir/03-superscalar-dan-out-of-order.md)
+- **23.4** [SIMD: Satu Perintah, Banyak Data](3-mahir/bab-23-cpu-mahir/04-simd.md)
+- **23.5** [Cache Coherence dan False Sharing](3-mahir/bab-23-cpu-mahir/05-cache-coherence-dan-false-sharing.md)
+- **23.6** [Atomic dan Memory Ordering](3-mahir/bab-23-cpu-mahir/06-atomic-dan-memory-ordering.md)
+- **23.7** [CPU dan GPU Lebih Dalam](3-mahir/bab-23-cpu-mahir/07-cpu-dan-gpu.md)
+- **23.8** [Spectre dan Meltdown](3-mahir/bab-23-cpu-mahir/08-spectre-dan-meltdown.md)
+- **23.9** [Mengukur Performa](3-mahir/bab-23-cpu-mahir/09-mengukur-performa.md)
 
-## Bab 21: RAM tingkat mahir
+## Bab 24: Kode mesin dan compiler tingkat mahir
 
-Folder: `3-mahir/bab-21-ram-mahir`
+Folder: `3-mahir/bab-24-kode-mesin-dan-compiler-mahir`
 
-- **21.1** [Boxing dan Unboxing](3-mahir/bab-21-ram-mahir/01-boxing.md)
-- **21.2** [IDisposable dan Using](3-mahir/bab-21-ram-mahir/02-idisposable-dan-using.md)
-- **21.3** [Span](3-mahir/bab-21-ram-mahir/03-span.md)
+- **24.1** [Susunan Bit Sebuah Perintah](3-mahir/bab-24-kode-mesin-dan-compiler-mahir/01-susunan-bit-perintah.md)
+- **24.2** [Calling Convention dan Stack Frame](3-mahir/bab-24-kode-mesin-dan-compiler-mahir/02-calling-convention.md)
+- **24.3** [Optimasi Compiler](3-mahir/bab-24-kode-mesin-dan-compiler-mahir/03-optimasi-compiler.md)
+- **24.4** [Membuat Penerjemah Sendiri](3-mahir/bab-24-kode-mesin-dan-compiler-mahir/04-membuat-penerjemah-sendiri.md)
 
-## Bab 22: Merancang sistem
+## Bab 25: RAM tingkat mahir
 
-Folder: `3-mahir/bab-22-merancang-sistem`
+Folder: `3-mahir/bab-25-ram-mahir`
 
-- **22.1** [Arsitektur Aplikasi](3-mahir/bab-22-merancang-sistem/01-arsitektur-aplikasi.md)
-- **22.2** [Index dan Transaction](3-mahir/bab-22-merancang-sistem/02-index-dan-transaction.md)
-- **22.3** [Caching](3-mahir/bab-22-merancang-sistem/03-caching.md)
-- **22.4** [Keamanan](3-mahir/bab-22-merancang-sistem/04-keamanan.md)
-- **22.5** [Message Queue](3-mahir/bab-22-merancang-sistem/05-message-queue.md)
-- **22.6** [Sistem untuk Banyak Pengguna](3-mahir/bab-22-merancang-sistem/06-sistem-untuk-banyak-pengguna.md)
-- **22.7** [Deploy, CI/CD, dan Pemantauan](3-mahir/bab-22-merancang-sistem/07-deploy-dan-pemantauan.md)
+- **25.1** [Bank dan Row Buffer](3-mahir/bab-25-ram-mahir/01-bank-dan-row-buffer.md)
+- **25.2** [TLB dan Huge Page](3-mahir/bab-25-ram-mahir/02-tlb-dan-huge-page.md)
+- **25.3** [NUMA](3-mahir/bab-25-ram-mahir/03-numa.md)
+- **25.4** [Memory-Mapped File](3-mahir/bab-25-ram-mahir/04-memory-mapped-file.md)
+- **25.5** [ECC dan Rowhammer](3-mahir/bab-25-ram-mahir/05-ecc-dan-rowhammer.md)
+- **25.6** [Buffer Overflow, DEP, dan ASLR](3-mahir/bab-25-ram-mahir/06-buffer-overflow-dep-aslr.md)
+- **25.7** [Boxing dan Unboxing](3-mahir/bab-25-ram-mahir/07-boxing.md)
+- **25.8** [IDisposable dan Using](3-mahir/bab-25-ram-mahir/08-idisposable-dan-using.md)
+- **25.9** [Span](3-mahir/bab-25-ram-mahir/09-span.md)
+
+## Bab 26: Sistem operasi tingkat mahir
+
+Folder: `3-mahir/bab-26-sistem-operasi-mahir`
+
+- **26.1** [Scheduler Lebih Dalam](3-mahir/bab-26-sistem-operasi-mahir/01-scheduler-lebih-dalam.md)
+- **26.2** [Komunikasi Antar Process](3-mahir/bab-26-sistem-operasi-mahir/02-komunikasi-antar-process.md)
+- **26.3** [Proses Boot Lebih Dalam](3-mahir/bab-26-sistem-operasi-mahir/03-proses-boot-lebih-dalam.md)
+- **26.4** [Virtual Machine dan Container](3-mahir/bab-26-sistem-operasi-mahir/04-virtual-machine-dan-container.md)
+
+## Bab 27: Merancang sistem
+
+Folder: `3-mahir/bab-27-merancang-sistem`
+
+- **27.1** [Arsitektur Aplikasi](3-mahir/bab-27-merancang-sistem/01-arsitektur-aplikasi.md)
+- **27.2** [Index dan Transaction](3-mahir/bab-27-merancang-sistem/02-index-dan-transaction.md)
+- **27.3** [Caching](3-mahir/bab-27-merancang-sistem/03-caching.md)
+- **27.4** [Keamanan](3-mahir/bab-27-merancang-sistem/04-keamanan.md)
+- **27.5** [Message Queue](3-mahir/bab-27-merancang-sistem/05-message-queue.md)
+- **27.6** [Sistem untuk Banyak Pengguna](3-mahir/bab-27-merancang-sistem/06-sistem-untuk-banyak-pengguna.md)
+- **27.7** [Deploy, CI/CD, dan Pemantauan](3-mahir/bab-27-merancang-sistem/07-deploy-dan-pemantauan.md)

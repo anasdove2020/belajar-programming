@@ -47,7 +47,7 @@ Jalankan dengan `dotnet run`, lalu buka alamat yang tampil di browser, ditambah 
 ## Kekurangan contoh ini
 
 - Data hilang saat server mati, karena hanya di RAM. Untuk sungguhan, pakai database.
-- `List` tidak aman kalau banyak permintaan datang bersamaan. Lihat [Race condition](../../3-mahir/bab-19-banyak-pekerjaan/03-race-condition.md).
+- `List` tidak aman kalau banyak permintaan datang bersamaan. Lihat [Race condition](../../3-mahir/bab-22-banyak-pekerjaan/03-race-condition.md).
 
 ## Yang perlu diingat
 

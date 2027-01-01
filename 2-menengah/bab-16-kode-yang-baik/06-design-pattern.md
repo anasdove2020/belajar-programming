@@ -60,4 +60,4 @@ class Anjing : Hewan { public override string Suara() { return "Guk"; } }
 
 ---
 
-[Sebelumnya](05-dependency-injection.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-17-cpu-lebih-dalam/01-il-dan-jit.md)
+[Sebelumnya](05-dependency-injection.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-17-hardware-lebih-dalam/01-transistor.md)

@@ -30,4 +30,4 @@ Jadi program punya dua keadaan: **diam** di disk, dan **berjalan** di RAM.
 
 ---
 
-[Sebelumnya](05-bahasa-pemrograman.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](../bab-02-angka/01-bit-dan-byte.md)
+[Sebelumnya](05-bahasa-pemrograman.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](07-jenis-jenis-software.md)

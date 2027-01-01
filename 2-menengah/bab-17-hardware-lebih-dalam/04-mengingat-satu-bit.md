@@ -1,0 +1,45 @@
+# 17.4 Cara Rangkaian Mengingat Satu Bit
+
+> **Ibaratnya:** Saklar lampu di dinding. Setelah ditekan lalu dilepas, posisinya tetap. Saklar itu "ingat".
+
+Gerbang logika langsung lupa: masukannya berubah, hasilnya berubah. Lalu bagaimana register bisa menyimpan?
+
+## Triknya: hasilnya dikembalikan ke masukan
+
+Dua gerbang dipasang saling memberi masukan, sehingga saling menjaga:
+
+```
+gerbang 1  -->  gerbang 2
+    ^               |
+    +---------------+
+```
+
+Selama listriknya ada, isinya bertahan. Rangkaian ini namanya **latch**.
+
+| Perintah&emsp;&emsp; | Isinya menjadi |
+|:---|:---|
+| set | 1 |
+| reset | 0 |
+| tidak ada | tetap seperti sebelumnya |
+
+## Ditambah clock
+
+Kalau latch digabung dengan detak **clock**, isinya hanya berubah pada saat detak. Namanya **flip-flop**. Jadi semua bagian CPU berganti isi secara teratur.
+
+| Gabungan&emsp;&emsp; | Menjadi |
+|:---|:---|
+| 1 flip-flop | 1 bit |
+| 32 flip-flop | register untuk satu `int` |
+
+## Kenapa hilang saat listrik mati?
+
+Karena yang menjaga isinya adalah listrik yang berputar tadi. Tidak ada listrik, tidak ada yang menjaga.
+
+## Yang perlu diingat
+
+- Ingatan dibuat dengan mengembalikan hasil ke masukan.
+- Register dibuat dari rangkaian seperti ini.
+
+---
+
+[Sebelumnya](03-adder.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-motherboard-dan-bus.md)

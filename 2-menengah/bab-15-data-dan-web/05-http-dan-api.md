@@ -46,7 +46,7 @@ string json = await http.GetStringAsync("https://example.com/siswa/1");
 Console.WriteLine(json);
 ```
 
-Alamat di atas hanya contoh. Arti `await` ada di [async dan await](../../3-mahir/bab-19-banyak-pekerjaan/02-async-dan-await.md).
+Alamat di atas hanya contoh. Arti `await` ada di [async dan await](../../3-mahir/bab-22-banyak-pekerjaan/02-async-dan-await.md).
 
 ## Yang perlu diingat
 

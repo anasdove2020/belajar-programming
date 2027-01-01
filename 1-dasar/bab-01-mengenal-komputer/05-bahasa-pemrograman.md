@@ -28,7 +28,17 @@ kode C#  -->  compiler  -->  kode mesin  -->  CPU
 
 Seperti penerjemah yang membantu dua orang dengan bahasa berbeda.
 
-(Di C#, penerjemahannya sebenarnya dua tahap. Itu dibahas nanti di [IL dan JIT](../../2-menengah/bab-17-cpu-lebih-dalam/01-il-dan-jit.md).)
+(Di C#, penerjemahannya sebenarnya dua tahap.)
+
+## Mau lebih dalam?
+
+Baca setelah paham bit, RAM, dan CPU:
+
+- [Perintah juga berupa bit](../bab-04-cpu/06-perintah-juga-bit.md)
+- [Kode mesin](../../2-menengah/bab-19-kode-mesin-dan-compiler/01-kode-mesin.md)
+- [Assembly](../../2-menengah/bab-19-kode-mesin-dan-compiler/02-assembly.md)
+- [Isi perut compiler](../../2-menengah/bab-19-kode-mesin-dan-compiler/03-isi-perut-compiler.md)
+- [IL dan JIT](../../2-menengah/bab-19-kode-mesin-dan-compiler/05-il-dan-jit.md)
 
 ## Yang perlu diingat
 

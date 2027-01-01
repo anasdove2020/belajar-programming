@@ -42,4 +42,4 @@ Pola `01000001` bisa berarti angka 65, bisa juga huruf A. Komputer harus diberi 
 
 ---
 
-[Sebelumnya](../bab-01-mengenal-komputer/06-dari-tombol-power-sampai-program-jalan.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-bilangan-biner.md)
+[Sebelumnya](../bab-01-mengenal-komputer/08-file-dan-folder.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-bilangan-biner.md)
