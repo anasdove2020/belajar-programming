@@ -57,7 +57,9 @@ Di komputer asli tidak dibagi rata. Stack di Windows biasanya 1 MB, sedangkan he
 ## Definisi (untuk interview)
 
 - **Stack** adalah area memori yang bekerja secara LIFO (*Last In, First Out*) untuk menyimpan data pemanggilan method, seperti variable lokal dan return address. Tempatnya dibebaskan otomatis saat method selesai. Setiap thread punya stack sendiri.
+  - *English:* The **stack** is a region of memory that works in LIFO (Last In, First Out) order and stores method call data, such as local variables and return addresses. Its space is freed automatically when the method returns. Each thread has its own stack.
 - **Heap** adalah area memori untuk alokasi dinamis, tempat menyimpan object yang umurnya tidak terikat pada satu method. Di .NET, heap dikelola oleh garbage collector dan dipakai bersama oleh semua thread.
+  - *English:* The **heap** is a region of memory for dynamic allocation, used for objects whose lifetime is not tied to a single method. In .NET, the heap is managed by the garbage collector and shared by all threads.
 
 ---
 

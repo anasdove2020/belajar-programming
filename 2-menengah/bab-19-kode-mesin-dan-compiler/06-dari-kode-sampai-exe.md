@@ -36,7 +36,9 @@ Saat diklik, sistem operasi membaca header, menyalin isinya ke memori, menyiapka
 ## Definisi (untuk interview)
 
 - **Linker** adalah program yang menggabungkan file hasil kompilasi dan library menjadi satu program.
+  - *English:* A **linker** is a program that combines compiled files and libraries into a single program.
 - **Loader** adalah bagian sistem operasi yang memuat program ke memori dan menyiapkannya untuk dijalankan.
+  - *English:* A **loader** is the part of the operating system that loads a program into memory and prepares it to run.
 
 ---
 

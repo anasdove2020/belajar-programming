@@ -41,8 +41,11 @@ Bolak-balik ini juga butuh waktu. Jadi membaca file sekaligus lebih cepat daripa
 ## Definisi (untuk interview)
 
 - **Kernel** adalah inti sistem operasi yang mengelola CPU, memori, dan perangkat dengan hak akses penuh.
+  - *English:* The **kernel** is the core of an operating system, managing the CPU, memory, and devices with full privileges.
 - **System call** adalah mekanisme bagi program untuk meminta layanan kernel.
+  - *English:* A **system call** is the mechanism a program uses to request a service from the kernel.
 - **User mode** dan **kernel mode** adalah dua tingkat hak akses CPU yang memisahkan aplikasi dari kernel.
+  - *English:* **User mode** and **kernel mode** are two CPU privilege levels that separate applications from the kernel.
 
 ---
 

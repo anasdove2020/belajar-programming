@@ -72,8 +72,11 @@ Lalu siapa yang menerjemahkan compiler yang pertama? Yang paling awal ditulis de
 ## Definisi (untuk interview)
 
 - **Lexical analysis** adalah tahap compiler yang memotong source code menjadi token.
+  - *English:* **Lexical analysis** is the compiler stage that splits source code into tokens.
 - **Parsing** (*syntax analysis*) adalah tahap menyusun token menjadi pohon sintaks (*abstract syntax tree*).
+  - *English:* **Parsing** (syntax analysis) is the stage that arranges tokens into an abstract syntax tree.
 - **Semantic analysis** adalah tahap memeriksa makna, misalnya kecocokan tipe. Setelah itu kode hasil dibuat (*code generation*).
+  - *English:* **Semantic analysis** is the stage that checks meaning, such as type compatibility. After that, the output code is produced (code generation).
 
 ---
 

@@ -31,7 +31,9 @@ Jadi "compiler" atau "interpreter" sebenarnya sifat **alatnya**, bukan sifat bah
 ## Definisi (untuk interview)
 
 - **Compiler** menerjemahkan seluruh program sebelum dijalankan.
+  - *English:* A **compiler** translates the whole program before it runs.
 - **Interpreter** menjalankan program dengan membaca dan mengerjakannya langsung, tanpa menghasilkan file kode mesin lebih dulu.
+  - *English:* An **interpreter** runs a program by reading and executing it directly, without first producing a machine code file.
 
 ---
 

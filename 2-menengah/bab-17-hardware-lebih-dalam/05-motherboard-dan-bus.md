@@ -32,8 +32,11 @@ CPU tidak mengurus semua alat secara langsung. Ada chip pembantu bernama **chips
 ## Definisi (untuk interview)
 
 - **Motherboard** adalah papan sirkuit utama yang menghubungkan semua komponen komputer.
+  - *English:* A **motherboard** is the main circuit board that connects all the components of a computer.
 - **Bus** adalah jalur komunikasi yang memindahkan data antar komponen.
+  - *English:* A **bus** is a communication path that moves data between components.
 - **Bottleneck** adalah bagian paling lambat yang membatasi kecepatan seluruh sistem.
+  - *English:* A **bottleneck** is the slowest part, which limits the speed of the whole system.
 
 ---
 

@@ -37,6 +37,7 @@ Tidak. Di C#, `int` selalu 4 byte. Yang berubah hanya ukuran address.
 ## Definisi (untuk interview)
 
 - **Prosesor 64 bit** adalah prosesor yang register umum dan address virtualnya berukuran 64 bit, sehingga program bisa memakai memori jauh di atas batas 4 GB milik address 32 bit. Dalam praktik, CPU biasanya baru memakai sebagian bit address itu, misalnya 48.
+  - *English:* A **64-bit processor** has 64-bit general-purpose registers and virtual addresses, so programs can use far more than the 4 GB limit of 32-bit addresses. In practice, CPUs usually use only some of those address bits, such as 48.
 
 ---
 

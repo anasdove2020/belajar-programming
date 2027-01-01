@@ -37,11 +37,17 @@ Dijelaskan di catatan berikutnya, [Dependency injection](05-dependency-injection
 ## Definisi (untuk interview)
 
 - **SOLID** adalah lima prinsip desain berorientasi object:
+  - *English:* **SOLID** is a set of five object-oriented design principles:
 - **S**, *Single Responsibility*: satu class hanya punya satu alasan untuk berubah.
+  - *English:* **S**, Single Responsibility: a class should have only one reason to change.
 - **O**, *Open/Closed*: terbuka untuk ditambah, tertutup untuk diubah.
+  - *English:* **O**, Open/Closed: open for extension, closed for modification.
 - **L**, *Liskov Substitution*: class turunan harus bisa menggantikan base class-nya tanpa merusak program.
+  - *English:* **L**, Liskov Substitution: a derived class must be able to replace its base class without breaking the program.
 - **I**, *Interface Segregation*: jangan memaksa pemakai bergantung pada method yang tidak dipakainya.
+  - *English:* **I**, Interface Segregation: clients should not be forced to depend on methods they do not use.
 - **D**, *Dependency Inversion*: bergantunglah pada abstraksi, bukan pada implementasi konkret.
+  - *English:* **D**, Dependency Inversion: depend on abstractions, not on concrete implementations.
 
 ---
 

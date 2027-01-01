@@ -31,7 +31,9 @@ Karena sangat kecil dan murah. Satu bit cukup satu transistor, jadi miliaran bit
 ## Definisi (untuk interview)
 
 - **Memory cell** pada DRAM adalah satu kapasitor dan satu transistor yang menyimpan satu bit sebagai muatan listrik.
+  - *English:* A DRAM **memory cell** is one capacitor and one transistor that store a single bit as an electric charge.
 - **Memory refresh** adalah proses membaca dan menulis ulang isi DRAM secara berkala, karena muatan kapasitornya bocor.
+  - *English:* **Memory refresh** is the process of periodically reading and rewriting DRAM contents, because the charge in the capacitors leaks.
 
 ---
 

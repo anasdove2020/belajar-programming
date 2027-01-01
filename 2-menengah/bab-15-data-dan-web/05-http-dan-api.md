@@ -56,8 +56,11 @@ Alamat di atas hanya contoh. Arti `await` ada di [async dan await](../../3-mahir
 ## Definisi (untuk interview)
 
 - **HTTP** (*Hypertext Transfer Protocol*) adalah protokol request-response yang *stateless* untuk komunikasi client dan server di web.
+  - *English:* **HTTP** (Hypertext Transfer Protocol) is a stateless request-response protocol for communication between clients and servers on the web.
 - **API** (*Application Programming Interface*) adalah kontrak yang menentukan cara sebuah software dipakai oleh software lain.
+  - *English:* An **API** (Application Programming Interface) is a contract that defines how one piece of software can be used by another.
 - **HTTPS** adalah HTTP yang dilindungi enkripsi TLS.
+  - *English:* **HTTPS** is HTTP protected with TLS encryption.
 
 ---
 

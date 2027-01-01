@@ -179,7 +179,9 @@ s [ 0x500 ] ---->  nama [ 0x510 ] ----------->  0x510: "AB"
 ## Definisi (untuk interview)
 
 - **Field** adalah variable yang dideklarasikan di dalam class atau struct dan menyimpan data milik object.
+  - *English:* A **field** is a variable declared in a class or struct that stores an object's data.
 - **Padding** adalah byte kosong yang disisipkan supaya setiap data berada di address yang sesuai dengan alignment-nya.
+  - *English:* **Padding** is unused bytes inserted so that each piece of data is placed at an address that matches its alignment.
 
 ---
 

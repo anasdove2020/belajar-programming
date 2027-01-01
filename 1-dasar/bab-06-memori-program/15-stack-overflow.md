@@ -43,6 +43,7 @@ Stack overflow **tidak bisa ditangkap** dengan `try` dan `catch`. Program langsu
 ## Definisi (untuk interview)
 
 - **Stack overflow** adalah error yang terjadi ketika pemakaian stack melewati batas ukurannya, paling sering karena recursion yang tidak berhenti.
+  - *English:* A **stack overflow** is an error that occurs when a program uses more stack space than is available, most often because of recursion that never stops.
 
 ---
 

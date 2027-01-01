@@ -42,7 +42,9 @@ Console.WriteLine(total);     // 3
 ## Definisi (untuk interview)
 
 - **Scope** adalah bagian kode tempat sebuah nama, misalnya variable, bisa dipakai.
+  - *English:* **Scope** is the part of the code where a name, such as a variable, can be used.
 - **Local variable** adalah variable yang dideklarasikan di dalam method atau blok, dan hanya bisa dipakai di sana.
+  - *English:* A **local variable** is a variable declared inside a method or block, and it can only be used there.
 
 ---
 

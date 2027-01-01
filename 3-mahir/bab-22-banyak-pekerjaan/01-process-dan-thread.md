@@ -39,7 +39,9 @@ Satu core umumnya mengerjakan satu thread pada satu saat. Kalau thread-nya lebih
 ## Definisi (untuk interview)
 
 - **Process** adalah program yang sedang berjalan dengan ruang address sendiri.
+  - *English:* A **process** is a running program with its own address space.
 - **Thread** adalah unit eksekusi terkecil yang dijadwalkan sistem operasi. Thread dalam satu process berbagi heap, tetapi masing-masing punya stack dan register sendiri.
+  - *English:* A **thread** is the smallest unit of execution scheduled by the operating system. Threads in the same process share the heap, but each has its own stack and registers.
 
 ---
 

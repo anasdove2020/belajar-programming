@@ -55,7 +55,9 @@ Hasilnya `a` = 4 dan `b` tetap **2**. Seperti memfotokopi kertas: kalau kertas a
 ## Definisi (untuk interview)
 
 - **Variable** adalah nama yang mewakili tempat penyimpanan sebuah value, dengan tipe data tertentu. Nilainya bisa berubah selama program berjalan.
+  - *English:* A **variable** is a name that represents a storage location for a value of a particular data type. Its value can change while the program runs.
 - **Assignment** adalah operasi memberikan value ke variable, di C# memakai tanda `=`.
+  - *English:* **Assignment** is the operation of giving a value to a variable. In C#, it uses the `=` sign.
 
 ---
 

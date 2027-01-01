@@ -46,7 +46,9 @@ Hanya namanya yang sama.
 ## Definisi (untuk interview)
 
 - **Priority queue** adalah struktur data yang mengeluarkan elemen berdasarkan prioritas, bukan urutan masuk.
+  - *English:* A **priority queue** is a data structure that removes elements by priority, not by insertion order.
 - **Heap** (struktur data) adalah tree yang setiap induknya selalu lebih kecil (*min-heap*) atau lebih besar (*max-heap*) atau sama dengan anaknya. Menambah dan mengambil O(log n). Ini berbeda dari heap sebagai area memori.
+  - *English:* A **heap** (the data structure) is a tree in which every parent is smaller than or equal to its children (min-heap), or larger than or equal to them (max-heap). Insert and remove are O(log n). It is different from the heap memory region.
 
 ---
 

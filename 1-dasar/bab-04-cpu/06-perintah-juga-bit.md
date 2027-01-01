@@ -37,7 +37,9 @@ Di area sendiri, yaitu area **kode**. Bukan di stack dan bukan di heap. Setiap p
 ## Definisi (untuk interview)
 
 - **Opcode** (*operation code*) adalah bagian instruksi yang menentukan operasi apa yang dikerjakan.
+  - *English:* An **opcode** (operation code) is the part of an instruction that specifies which operation to perform.
 - **Stored-program concept** adalah rancangan komputer yang menyimpan instruksi program di memori, sama seperti data. Ini dasar dari arsitektur von Neumann.
+  - *English:* The **stored-program concept** is a computer design in which program instructions are stored in memory, just like data. It is the basis of the von Neumann architecture.
 
 ---
 

@@ -215,7 +215,9 @@ Yang berganti hanya address di `p`. Isi `x` tidak berubah, jadi `x` tetap menunj
 ## Definisi (untuk interview)
 
 - **Pass by value** adalah pengiriman argumen dengan menyalin isi variable ke parameter. Ini cara bawaan C#, juga untuk reference type (yang disalin adalah reference-nya).
+  - *English:* **Pass by value** means passing an argument by copying the variable's contents into the parameter. This is the default in C#, even for reference types (the reference itself is copied).
 - **Pass by reference** adalah pengiriman variable itu sendiri, sehingga method bisa menggantinya. Di C# memakai `ref`, `out`, atau `in` (`in` hanya untuk dibaca).
+  - *English:* **Pass by reference** means passing the variable itself, so the method can replace its value. In C#, this uses `ref`, `out`, or `in` (`in` is read-only).
 
 ---
 

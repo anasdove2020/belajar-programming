@@ -60,7 +60,9 @@ Daftar frame yang masih aktif itulah yang kamu lihat sebagai **stack trace** saa
 ## Definisi (untuk interview)
 
 - **Calling convention** adalah aturan tentang cara mengirim parameter, mengembalikan nilai, dan menjaga isi register saat method dipanggil.
+  - *English:* A **calling convention** is a set of rules for passing parameters, returning values, and preserving registers when a method is called.
 - **Stack frame** adalah bagian stack milik satu pemanggilan method, berisi antara lain return address dan variable lokal.
+  - *English:* A **stack frame** is the portion of the stack that belongs to one method call, containing items such as the return address and local variables.
 
 ---
 

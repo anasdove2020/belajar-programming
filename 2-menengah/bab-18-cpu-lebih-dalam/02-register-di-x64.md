@@ -41,6 +41,7 @@ Karena sejarah. CPU lama berukuran 2 byte memakai `ax`. Saat menjadi 4 byte dita
 ## Definisi (untuk interview)
 
 - **General-purpose register** adalah register yang bisa dipakai untuk berbagai keperluan, seperti data dan address. Arsitektur x64 dasar punya 16, yaitu `rax`, `rbx`, `rcx`, `rdx`, `rsi`, `rdi`, `rbp`, `rsp`, dan `r8` sampai `r15`.
+  - *English:* A **general-purpose register** is a register that can be used for various purposes, such as data and addresses. The base x64 architecture has 16: `rax`, `rbx`, `rcx`, `rdx`, `rsi`, `rdi`, `rbp`, `rsp`, and `r8` through `r15`.
 
 ---
 

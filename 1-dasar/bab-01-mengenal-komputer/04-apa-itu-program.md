@@ -38,8 +38,11 @@ Nanti kamu akan belajar menulis ketiganya di C#.
 ## Definisi (untuk interview)
 
 - **Program** adalah kumpulan instruksi yang dijalankan komputer untuk menyelesaikan tugas tertentu.
+  - *English:* A **program** is a set of instructions that a computer executes to perform a specific task.
 - **Algoritma** adalah urutan langkah yang jelas dan terbatas untuk menyelesaikan suatu masalah. Program adalah wujud algoritma dalam bahasa pemrograman.
+  - *English:* An **algorithm** is a clear, finite sequence of steps for solving a problem. A program is an algorithm expressed in a programming language.
 - **Bug** adalah kesalahan dalam program yang membuat hasilnya salah atau tidak sesuai harapan.
+  - *English:* A **bug** is an error in a program that causes incorrect or unexpected results.
 
 ---
 

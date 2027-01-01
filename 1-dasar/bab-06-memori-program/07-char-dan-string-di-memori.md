@@ -122,7 +122,9 @@ Contoh ini disederhanakan. C# yang asli juga menyimpan penanda tipe di depan, da
 ## Definisi (untuk interview)
 
 - **char** adalah value type, jadi variable-nya langsung berisi karakternya.
+  - *English:* **char** is a value type, so its variable directly contains the character.
 - **string** adalah reference type, jadi variable-nya berisi reference ke object teks di heap.
+  - *English:* **string** is a reference type, so its variable contains a reference to a text object on the heap.
 
 ---
 

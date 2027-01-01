@@ -45,8 +45,11 @@ Bank cenderung memilih yang pertama. Jumlah like boleh yang kedua.
 ## Definisi (untuk interview)
 
 - **Scalability** adalah kemampuan sistem menangani beban yang bertambah dengan menambah resource.
+  - *English:* **Scalability** is a system's ability to handle a growing load by adding resources.
 - **Vertical scaling** adalah memperkuat satu server. **Horizontal scaling** adalah menambah jumlah server.
+  - *English:* **Vertical scaling** makes a single server more powerful. **Horizontal scaling** adds more servers.
 - **Load balancer** adalah komponen yang membagi permintaan ke beberapa server.
+  - *English:* A **load balancer** is a component that distributes requests across multiple servers.
 
 ---
 

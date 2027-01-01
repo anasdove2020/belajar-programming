@@ -34,6 +34,7 @@ Karena tempatnya sangat sedikit. Tangan koki hanya dua. Bahan yang lain tetap ha
 ## Definisi (untuk interview)
 
 - **Register** adalah tempat penyimpanan berukuran kecil dan sangat cepat di dalam CPU, yang menampung data, address, atau status yang sedang diproses.
+  - *English:* A **register** is a small, very fast storage location inside the CPU that holds the data, addresses, or status being processed.
 
 ---
 

@@ -32,7 +32,9 @@ Supaya setiap bagian sederhana. ALU tidak perlu tahu programnya apa. Ia hanya me
 ## Definisi (untuk interview)
 
 - **ALU** (*Arithmetic Logic Unit*) adalah bagian CPU yang mengerjakan operasi aritmetika dan logika pada bilangan bulat.
+  - *English:* The **ALU** (Arithmetic Logic Unit) is the part of the CPU that performs integer arithmetic and logic operations.
 - **Control unit** adalah bagian CPU yang menerjemahkan instruksi dan mengatur kerja bagian lain.
+  - *English:* The **control unit** is the part of the CPU that decodes instructions and directs the other parts.
 
 ---
 

@@ -140,6 +140,7 @@ Ini keputusan pembuat C#, bukan keterbatasan RAM. Kalau perlu mengubah tulisan b
 ## Definisi (untuk interview)
 
 - **Immutable** adalah sifat object yang isinya tidak bisa diubah setelah dibuat. String di C# immutable, sehingga setiap operasi yang "mengubah" string sebenarnya menghasilkan string baru.
+  - *English:* **Immutable** means that an object cannot be changed after it is created. Strings in C# are immutable, so any operation that appears to modify a string actually produces a new one.
 
 ---
 

@@ -125,6 +125,7 @@ Kalau ragu, pakai **class**.
 ## Definisi (untuk interview)
 
 - **struct** adalah value type yang mengelompokkan beberapa data menjadi satu tipe. Berbeda dari class, assignment-nya menyalin seluruh isi, dan struct tidak mendukung inheritance dari class atau struct lain.
+  - *English:* A **struct** is a value type that groups several pieces of data into one type. Unlike a class, assignment copies its entire contents, and it cannot inherit from a class or another struct.
 
 ---
 

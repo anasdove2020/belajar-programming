@@ -58,7 +58,9 @@ Profiler menunjukkan method mana yang memakan waktu atau memori paling banyak. V
 ## Definisi (untuk interview)
 
 - **Benchmark** adalah pengukuran kecepatan yang terkendali dan bisa diulang untuk membandingkan kode.
+  - *English:* A **benchmark** is a controlled, repeatable performance measurement used to compare code.
 - **Profiling** adalah menganalisis program yang berjalan untuk menemukan bagian yang paling banyak memakai waktu atau memori.
+  - *English:* **Profiling** is analyzing a running program to find the parts that use the most time or memory.
 
 ---
 

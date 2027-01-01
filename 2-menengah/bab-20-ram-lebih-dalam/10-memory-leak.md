@@ -39,6 +39,7 @@ Pemakaian memori terus naik dan tidak pernah turun, walaupun pekerjaannya sama s
 ## Definisi (untuk interview)
 
 - **Memory leak** adalah keadaan ketika memori yang tidak lagi dibutuhkan tidak pernah dibebaskan, sehingga pemakaian memori terus naik. Di bahasa dengan GC, penyebabnya adalah reference yang masih tersimpan.
+  - *English:* A **memory leak** occurs when memory that is no longer needed is never freed, so memory usage keeps growing. In garbage-collected languages, it is caused by references that are still being held.
 
 ---
 

@@ -48,6 +48,7 @@ Contoh: `70 > 70` hasilnya `false`, sedangkan `70 >= 70` hasilnya `true`.
 ## Definisi (untuk interview)
 
 - **Boolean** (`bool`) adalah tipe data yang hanya punya dua nilai, `true` atau `false`, dan dipakai untuk menyatakan hasil sebuah kondisi.
+  - *English:* A **Boolean** (`bool`) is a data type with only two values, `true` or `false`, used to represent the result of a condition.
 
 ---
 

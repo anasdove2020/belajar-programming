@@ -49,8 +49,11 @@ Buat **alert**, supaya kamu tahu ada masalah sebelum pengguna mengeluh.
 ## Definisi (untuk interview)
 
 - **Continuous Integration** (CI) adalah praktik sering menggabungkan kode, dengan build dan test otomatis.
+  - *English:* **Continuous Integration** (CI) is the practice of merging code frequently, with automated builds and tests.
 - **Continuous Delivery** (CD) adalah praktik menjaga kode selalu siap dirilis lewat proses otomatis. **Continuous Deployment** merilisnya ke pengguna secara otomatis.
+  - *English:* **Continuous Delivery** (CD) is the practice of keeping code always ready to release through an automated process. **Continuous Deployment** releases it to users automatically.
 - **Observability** adalah kemampuan memahami keadaan dalam sistem dari data keluarannya: log, metrics, dan traces.
+  - *English:* **Observability** is the ability to understand a system's internal state from its outputs: logs, metrics, and traces.
 
 ---
 

@@ -43,7 +43,9 @@ Tidak perlu rangkaian baru. `5 - 3` sama dengan `5 + (-3)`. Inilah alasan **two'
 ## Definisi (untuk interview)
 
 - **Adder** adalah rangkaian digital yang menjumlahkan bilangan biner.
+  - *English:* An **adder** is a digital circuit that adds binary numbers.
 - **Half adder** menjumlahkan dua bit. **Full adder** menjumlahkan dua bit ditambah carry dari posisi sebelumnya.
+  - *English:* A **half adder** adds two bits. A **full adder** adds two bits plus a carry from the previous position.
 
 ---
 

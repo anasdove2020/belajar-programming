@@ -58,6 +58,7 @@ Ini aturan C#. Di Python dan JavaScript, kedua kutip artinya sama. Tanda kutipny
 ## Definisi (untuk interview)
 
 - **string** adalah tipe data untuk teks, yaitu urutan karakter. Di C#, string adalah reference type yang immutable dan berisi urutan `char` UTF-16.
+  - *English:* A **string** is a data type for text, which is a sequence of characters. In C#, a string is an immutable reference type that contains a sequence of UTF-16 `char` values.
 
 ---
 

@@ -46,7 +46,9 @@ Sistem operasi mengambil kembali semua memori dan menutup filenya, walaupun prog
 ## Definisi (untuk interview)
 
 - **Process** adalah program yang sedang berjalan, dengan ruang address, resource, dan minimal satu thread miliknya sendiri.
+  - *English:* A **process** is a running program with its own address space, resources, and at least one thread.
 - **PCB** (*Process Control Block*) adalah struktur data sistem operasi yang menyimpan informasi sebuah process.
+  - *English:* A **PCB** (Process Control Block) is an operating system data structure that stores information about a process.
 
 ---
 

@@ -34,7 +34,9 @@ GPU terpisah punya memori sendiri. Data harus dikirim ke sana, lalu hasilnya dik
 ## Definisi (untuk interview)
 
 - **Latency** adalah waktu untuk menyelesaikan satu pekerjaan. **Throughput** adalah jumlah pekerjaan yang selesai per satuan waktu.
+  - *English:* **Latency** is the time it takes to complete one task. **Throughput** is the number of tasks completed per unit of time.
 - **GPGPU** (*General-Purpose computing on GPU*) adalah pemakaian GPU untuk perhitungan umum di luar grafis.
+  - *English:* **GPGPU** (General-Purpose computing on GPU) is the use of a GPU for general computation beyond graphics.
 
 ---
 

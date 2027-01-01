@@ -44,6 +44,7 @@ Event menyimpan address object yang mendaftar. Selama event masih hidup, object 
 ## Definisi (untuk interview)
 
 - **Event** adalah mekanisme bagi sebuah object untuk memberi tahu object lain bahwa sesuatu terjadi. Di C#, event dibangun di atas delegate dan mengikuti pola publisher-subscriber.
+  - *English:* An **event** is a mechanism that lets an object notify other objects that something has happened. In C#, events are built on delegates and follow the publisher-subscriber pattern.
 
 ---
 

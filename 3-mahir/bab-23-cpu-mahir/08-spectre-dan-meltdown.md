@@ -37,7 +37,9 @@ Hasil yang benar belum tentu aman. **Waktu** juga bisa membocorkan rahasia. Kare
 ## Definisi (untuk interview)
 
 - **Speculative execution** adalah menjalankan instruksi lebih awal sebelum pasti dibutuhkan, lalu membuang hasilnya jika ternyata tidak.
+  - *English:* **Speculative execution** is running instructions before it is certain they are needed, then discarding the results if they are not.
 - **Side-channel attack** adalah serangan yang memperoleh rahasia dari efek samping sistem, misalnya lamanya akses cache. Spectre dan Meltdown memakai kedua hal ini.
+  - *English:* A **side-channel attack** obtains secrets from a system's side effects, such as cache access timing. Spectre and Meltdown rely on both of these.
 
 ---
 

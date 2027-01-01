@@ -41,7 +41,9 @@ Jadi buat pekerjaan yang aman kalau diulang, disebut **idempotent**. Misalnya ca
 ## Definisi (untuk interview)
 
 - **Message queue** adalah perantara yang menyimpan pesan dari pengirim (*producer*) sampai diproses penerima (*consumer*), sehingga keduanya bekerja secara asynchronous.
+  - *English:* A **message queue** is an intermediary that stores messages from a producer until a consumer processes them, so the two can work asynchronously.
 - **Idempotent** adalah sifat operasi yang hasil akhirnya sama walaupun dijalankan lebih dari sekali.
+  - *English:* An **idempotent** operation has the same final effect even if it is run more than once.
 
 ---
 

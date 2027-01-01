@@ -64,7 +64,9 @@ Jalankan dengan `dotnet test`.
 ## Definisi (untuk interview)
 
 - **Unit test** adalah pengujian otomatis untuk bagian terkecil kode secara terpisah, misalnya satu method.
+  - *English:* A **unit test** is an automated test that checks the smallest part of the code in isolation, such as a single method.
 - **Arrange-Act-Assert** adalah pola menyusun test: siapkan, jalankan, periksa hasilnya.
+  - *English:* **Arrange-Act-Assert** is a pattern for structuring tests: set up, run, and check the result.
 
 ---
 

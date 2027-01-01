@@ -61,7 +61,9 @@ void Dfs(string n, HashSet<string> sudah)
 ## Definisi (untuk interview)
 
 - **BFS** (*Breadth-First Search*) adalah penelusuran graph yang mengunjungi semua tetangga terdekat dulu, memakai queue. Pada graph tanpa bobot, BFS menemukan jalur terpendek.
+  - *English:* **BFS** (Breadth-First Search) is a graph traversal that visits all the nearest neighbors first, using a queue. In an unweighted graph, it finds the shortest path.
 - **DFS** (*Depth-First Search*) adalah penelusuran yang masuk sedalam mungkin sebelum mundur, memakai stack atau recursion.
+  - *English:* **DFS** (Depth-First Search) is a traversal that goes as deep as possible before backtracking, using a stack or recursion.
 
 ---
 

@@ -141,6 +141,7 @@ Yang menentukan bukan areanya, tetapi tipenya:
 ## Definisi (untuk interview)
 
 - **Array of reference type** adalah array yang elemennya berisi reference, bukan object-nya langsung. Pada `string[]`, setiap elemen menunjuk ke object string di heap, atau berisi `null`.
+  - *English:* An **array of a reference type** is an array whose elements contain references, not the objects themselves. In a `string[]`, each element refers to a string object on the heap, or is `null`.
 
 ---
 

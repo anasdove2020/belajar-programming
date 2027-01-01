@@ -48,7 +48,9 @@ Console.WriteLine(total);          // 1000000
 ## Definisi (untuk interview)
 
 - **Race condition** adalah keadaan ketika hasil program bergantung pada urutan atau waktu kerja beberapa thread yang tidak bisa dipastikan.
+  - *English:* A **race condition** occurs when a program's result depends on the unpredictable order or timing of multiple threads.
 - **Critical section** adalah bagian kode yang mengakses data bersama dan tidak boleh dijalankan lebih dari satu thread sekaligus.
+  - *English:* A **critical section** is a piece of code that accesses shared data and must not be run by more than one thread at a time.
 
 ---
 

@@ -36,8 +36,11 @@ Panel **call stack** menunjukkan isi stack: method paling atas adalah yang sedan
 ## Definisi (untuk interview)
 
 - **Debugging** adalah proses mencari dan memperbaiki penyebab bug.
+  - *English:* **Debugging** is the process of finding and fixing the cause of a bug.
 - **Debugger** adalah alat untuk menghentikan program di titik tertentu, menjalankannya selangkah demi selangkah, dan memeriksa isinya.
+  - *English:* A **debugger** is a tool for pausing a program at a chosen point, running it step by step, and inspecting its state.
 - **Breakpoint** adalah titik yang ditandai agar program berhenti sementara di sana.
+  - *English:* A **breakpoint** is a marked point where the program pauses.
 
 ---
 

@@ -45,6 +45,7 @@ Tidak ada string baru yang dibuat. Namanya `ReadOnlySpan`, karena isi string tid
 ## Definisi (untuk interview)
 
 - **Span\<T>** adalah tipe .NET yang mewakili sepotong memori berurutan secara type-safe, tanpa menyalin datanya. Span adalah `ref struct`, sehingga tidak bisa disimpan di heap.
+  - *English:* **Span\<T>** is a .NET type that represents a contiguous region of memory in a type-safe way, without copying the data. It is a `ref struct`, so it cannot be stored on the heap.
 
 ---
 

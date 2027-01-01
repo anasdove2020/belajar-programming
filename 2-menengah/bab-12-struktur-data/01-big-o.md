@@ -39,7 +39,9 @@ O(2n) ditulis O(n). Yang penting adalah **bentuk pertumbuhannya**. Untuk data ya
 ## Definisi (untuk interview)
 
 - **Big O notation** adalah notasi yang menyatakan batas atas pertumbuhan waktu atau memori sebuah algoritma terhadap ukuran input, dengan mengabaikan konstanta.
+  - *English:* **Big O notation** describes an upper bound on how an algorithm's time or memory grows with input size, ignoring constant factors.
 - **Time complexity** mengukur pertumbuhan jumlah langkah. **Space complexity** mengukur pertumbuhan pemakaian memori.
+  - *English:* **Time complexity** measures how the number of steps grows. **Space complexity** measures how memory usage grows.
 
 ---
 

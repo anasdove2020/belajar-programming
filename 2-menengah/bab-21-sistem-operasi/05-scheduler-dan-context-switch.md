@@ -39,7 +39,9 @@ Selama berganti, tidak ada pekerjaan yang maju. Isi cache juga menjadi kurang co
 ## Definisi (untuk interview)
 
 - **Scheduler** adalah bagian sistem operasi yang menentukan thread mana yang mendapat giliran CPU.
+  - *English:* The **scheduler** is the part of the operating system that decides which thread runs on the CPU next.
 - **Context switch** adalah menyimpan keadaan thread yang sedang berjalan dan memuat keadaan thread lain.
+  - *English:* A **context switch** is saving the state of the running thread and loading the state of another.
 
 ---
 

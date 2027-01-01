@@ -28,6 +28,7 @@ Banyak driver berjalan di **kernel mode**, jadi kesalahannya bisa merusak seluru
 ## Definisi (untuk interview)
 
 - **Device driver** adalah software yang mengendalikan perangkat hardware tertentu dan menyediakan antarmuka standar untuk sistem operasi.
+  - *English:* A **device driver** is software that controls a specific hardware device and provides a standard interface to the operating system.
 
 ---
 

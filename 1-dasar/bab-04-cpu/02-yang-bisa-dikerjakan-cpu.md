@@ -35,7 +35,9 @@ Bagi CPU, satu baris ini menjadi tiga perintah:
 ## Definisi (untuk interview)
 
 - **Instruksi** (*instruction*) adalah satu perintah dasar yang dapat dijalankan CPU, misalnya memindahkan data, menghitung, membandingkan, atau melompat.
+  - *English:* An **instruction** is a single basic command that a CPU can execute, such as moving data, calculating, comparing, or jumping.
 - **Instruction set** adalah kumpulan semua instruksi yang dimengerti oleh satu jenis CPU.
+  - *English:* An **instruction set** is the complete set of instructions that a type of CPU understands.
 
 ---
 

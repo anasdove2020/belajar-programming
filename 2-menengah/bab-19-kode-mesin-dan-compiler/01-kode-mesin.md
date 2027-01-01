@@ -48,7 +48,9 @@ Itulah kenapa kode mesin untuk laptop tidak bisa langsung dikerjakan CPU di HP.
 ## Definisi (untuk interview)
 
 - **Machine code** adalah instruksi biner yang dijalankan langsung oleh CPU.
+  - *English:* **Machine code** is binary instructions executed directly by the CPU.
 - **ISA** (*Instruction Set Architecture*) adalah spesifikasi yang menjadi kontrak antara software dan CPU, mencakup instruksi, register, dan cara mengakses memori.
+  - *English:* An **ISA** (Instruction Set Architecture) is the specification that forms the contract between software and the CPU, covering instructions, registers, and memory access.
 
 ---
 

@@ -53,7 +53,9 @@ public void IsiNilai(int nilai)
 ## Definisi (untuk interview)
 
 - **Instance method** adalah method yang dipanggil lewat sebuah object dan bekerja pada data object itu.
+  - *English:* An **instance method** is a method that is called on an object and works with that object's data.
 - **this** adalah reference ke object yang sedang menjalankan method tersebut.
+  - *English:* **this** is a reference to the object on which the method is currently running.
 
 ---
 

@@ -55,7 +55,9 @@ Tidak ada yang bisa maju. Program tidak error, hanya **diam**.
 ## Definisi (untuk interview)
 
 - **Lock** (*mutual exclusion*) adalah mekanisme yang memastikan hanya satu thread yang masuk ke critical section pada satu waktu.
+  - *English:* A **lock** (mutual exclusion) is a mechanism that ensures only one thread enters a critical section at a time.
 - **Deadlock** adalah keadaan ketika dua thread atau lebih saling menunggu resource yang dipegang yang lain, sehingga tidak ada yang bisa lanjut.
+  - *English:* A **deadlock** occurs when two or more threads wait for resources held by each other, so none of them can continue.
 
 ---
 

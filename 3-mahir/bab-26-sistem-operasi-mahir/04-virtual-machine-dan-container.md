@@ -40,7 +40,9 @@ Karena kernel-nya dipakai bersama, container Linux butuh kernel Linux. Di Window
 ## Definisi (untuk interview)
 
 - **Virtual machine** adalah komputer tiruan berbasis software yang menjalankan sistem operasinya sendiri di atas **hypervisor**.
+  - *English:* A **virtual machine** is a software-based computer that runs its own operating system on top of a **hypervisor**.
 - **Container** adalah process terisolasi beserta semua kebutuhannya, yang berbagi kernel dengan host. Karena itu lebih ringan daripada VM.
+  - *English:* A **container** is an isolated process packaged with everything it needs, sharing the host's kernel. This makes it lighter than a VM.
 
 ---
 

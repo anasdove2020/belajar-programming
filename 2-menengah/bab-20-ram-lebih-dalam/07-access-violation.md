@@ -30,7 +30,9 @@ Karena C# menjaganya lebih dulu. Index array diperiksa, dan kamu tidak memegang 
 ## Definisi (untuk interview)
 
 - **Access violation** (*segmentation fault* di Linux) adalah error saat program mengakses memori yang tidak dipetakan untuknya atau tidak sesuai izinnya.
+  - *English:* An **access violation** (a segmentation fault on Linux) is an error that occurs when a program accesses memory that is not mapped for it or that it has no permission to use.
 - **Memory protection** adalah mekanisme yang mencegah process mengakses memori yang bukan haknya.
+  - *English:* **Memory protection** is a mechanism that prevents a process from accessing memory it has no right to use.
 
 ---
 

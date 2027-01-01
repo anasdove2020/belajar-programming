@@ -36,8 +36,11 @@ Bacanya: di disk `C:`, folder `Belajar`, folder `Bab1`, file `catatan.txt`.
 ## Definisi (untuk interview)
 
 - **File** adalah kumpulan data yang diberi nama dan disimpan di storage.
+  - *English:* A **file** is a named collection of data kept in storage.
 - **Folder** (*directory*) adalah struktur untuk mengelompokkan file dan folder lain secara bertingkat.
+  - *English:* A **folder** (directory) is a structure that groups files and other folders in a hierarchy.
 - **Path** adalah teks yang menunjukkan lokasi sebuah file atau folder di dalam file system.
+  - *English:* A **path** is a string that identifies the location of a file or folder in a file system.
 
 ---
 

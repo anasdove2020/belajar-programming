@@ -51,8 +51,11 @@ Abstract class boleh punya field dan method yang sudah jadi, tetapi tidak bisa d
 ## Definisi (untuk interview)
 
 - **Abstraction** adalah prinsip OOP yang menampilkan hal penting dan menyembunyikan detail pelaksanaannya.
+  - *English:* **Abstraction** is an OOP principle that exposes what matters and hides the implementation details.
 - **Interface** adalah kontrak yang menyatakan anggota apa yang harus disediakan sebuah tipe.
+  - *English:* An **interface** is a contract that states which members a type must provide.
 - **Abstract class** adalah class yang tidak bisa dibuat object-nya langsung, dan boleh berisi field serta method yang sudah jadi maupun yang belum.
+  - *English:* An **abstract class** is a class that cannot be instantiated directly and may contain fields and both implemented and unimplemented methods.
 
 ---
 

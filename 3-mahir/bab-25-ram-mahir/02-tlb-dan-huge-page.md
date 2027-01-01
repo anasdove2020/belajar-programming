@@ -34,7 +34,9 @@ Kekurangannya, memori lebih mudah terbuang dan lebih sulit dicarikan tempat. Ban
 ## Definisi (untuk interview)
 
 - **TLB** (*Translation Lookaside Buffer*) adalah cache di CPU yang menyimpan hasil penerjemahan virtual address ke physical address.
+  - *English:* The **TLB** (Translation Lookaside Buffer) is a CPU cache that stores translations from virtual to physical addresses.
 - **Huge page** adalah page yang lebih besar dari ukuran biasa, misalnya 2 MB, sehingga satu entri TLB mencakup lebih banyak memori.
+  - *English:* A **huge page** is a page larger than the usual size, such as 2 MB, so one TLB entry covers more memory.
 
 ---
 

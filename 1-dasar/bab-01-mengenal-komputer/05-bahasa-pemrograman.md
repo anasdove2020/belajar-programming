@@ -49,8 +49,11 @@ Baca setelah paham bit, RAM, dan CPU:
 ## Definisi (untuk interview)
 
 - **Bahasa pemrograman** (*programming language*) adalah bahasa formal dengan aturan tertentu untuk menulis instruksi bagi komputer.
+  - *English:* A **programming language** is a formal language with defined rules for writing instructions for a computer.
 - **Kode mesin** (*machine code*) adalah instruksi dalam bentuk biner yang dijalankan langsung oleh CPU.
+  - *English:* **Machine code** is binary instructions that the CPU executes directly.
 - **Compiler** adalah program yang menerjemahkan source code ke bentuk lain yang lebih rendah, misalnya kode mesin atau kode perantara, sebelum program dijalankan.
+  - *English:* A **compiler** is a program that translates source code into a lower-level form, such as machine code or intermediate code, before the program runs.
 
 ---
 

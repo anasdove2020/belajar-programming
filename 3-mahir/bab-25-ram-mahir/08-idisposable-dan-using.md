@@ -44,7 +44,9 @@ Waktunya tidak pasti. Selama belum ditutup, file bisa tetap terkunci dan program
 ## Definisi (untuk interview)
 
 - **Unmanaged resource** adalah resource di luar kendali garbage collector, misalnya file handle dan koneksi jaringan.
+  - *English:* An **unmanaged resource** is a resource outside the garbage collector's control, such as a file handle or a network connection.
 - **IDisposable** adalah interface .NET dengan method `Dispose()` untuk melepas resource secara pasti. **using** memastikan `Dispose()` dipanggil, juga saat terjadi exception.
+  - *English:* **IDisposable** is a .NET interface whose `Dispose()` method releases resources deterministically. **using** ensures that `Dispose()` is called, even if an exception occurs.
 
 ---
 

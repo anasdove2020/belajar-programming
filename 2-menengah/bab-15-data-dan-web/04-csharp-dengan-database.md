@@ -54,8 +54,11 @@ Tetap pelajari SQL dulu, supaya tahu apa yang sebenarnya dikirim.
 ## Definisi (untuk interview)
 
 - **SQL injection** adalah serangan yang menyisipkan perintah SQL lewat input pengguna.
+  - *English:* **SQL injection** is an attack that inserts SQL commands through user input.
 - **Parameterized query** adalah query yang memisahkan perintah dari datanya, dan merupakan pencegahan utama SQL injection.
+  - *English:* A **parameterized query** keeps the command separate from its data, and is the main defense against SQL injection.
 - **ORM** (*Object-Relational Mapper*) adalah alat yang menghubungkan object di kode dengan tabel di database, misalnya Entity Framework Core.
+  - *English:* An **ORM** (Object-Relational Mapper) is a tool that maps objects in code to database tables, such as Entity Framework Core.
 
 ---
 

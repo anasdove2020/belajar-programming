@@ -52,7 +52,9 @@ Bit tanda ada di paling kiri saat ditulis di kertas. Jadi untuk `short`, `int`, 
 ## Definisi (untuk interview)
 
 - **Endianness** adalah urutan penyimpanan byte dari data yang terdiri dari beberapa byte.
+  - *English:* **Endianness** is the order in which the bytes of a multi-byte value are stored.
 - **Little-endian** menyimpan byte yang nilainya paling kecil (*least significant byte*) di address terendah. **Big-endian** sebaliknya.
+  - *English:* **Little-endian** stores the least significant byte at the lowest address. **Big-endian** does the opposite.
 
 ---
 

@@ -41,7 +41,9 @@ Karena stack selalu dibersihkan dari ujung, jadi tidak pernah ada lubang di teng
 ## Definisi (untuk interview)
 
 - **External fragmentation** adalah keadaan ketika memori kosong terpecah menjadi potongan kecil yang tidak berurutan, sehingga permintaan besar bisa gagal.
+  - *English:* **External fragmentation** occurs when free memory is split into small, non-contiguous pieces, so a large request may fail.
 - **Internal fragmentation** adalah memori yang terbuang di dalam blok yang dialokasikan lebih besar dari kebutuhannya.
+  - *English:* **Internal fragmentation** is memory wasted inside an allocated block that is larger than needed.
 
 ---
 

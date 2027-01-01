@@ -158,7 +158,9 @@ Kalau `Siswa` punya field `nama`, maka `t.nama = "AC";` membuat `s.nama` juga "A
 ## Definisi (untuk interview)
 
 - **Shallow copy** adalah salinan object baru yang field reference-nya masih menunjuk ke object yang sama dengan aslinya.
+  - *English:* A **shallow copy** is a new object whose reference fields still point to the same objects as the original.
 - **Deep copy** adalah salinan yang ikut menyalin semua object di dalamnya, sehingga keduanya benar-benar terpisah. Keduanya berbeda dari `b = a`, yang hanya menyalin reference.
+  - *English:* A **deep copy** also copies all the objects inside it, so the two are fully independent. Both differ from `b = a`, which copies only the reference.
 
 ---
 

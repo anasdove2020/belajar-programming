@@ -45,8 +45,11 @@ Itu virtual address, dan angkanya hanya contoh.
 ## Definisi (untuk interview)
 
 - **Virtual memory** adalah teknik manajemen memori yang memberi setiap process ruang address sendiri, lalu memetakannya ke memori fisik.
+  - *English:* **Virtual memory** is a memory management technique that gives each process its own address space and maps it to physical memory.
 - **Page** adalah blok virtual memory berukuran tetap, umumnya 4 KB. **Page table** adalah tabel yang memetakan page ke lokasi fisiknya.
+  - *English:* A **page** is a fixed-size block of virtual memory, typically 4 KB. A **page table** maps pages to their physical locations.
 - **MMU** (*Memory Management Unit*) adalah hardware yang melakukan penerjemahan itu.
+  - *English:* The **MMU** (Memory Management Unit) is the hardware that performs this translation.
 
 ---
 

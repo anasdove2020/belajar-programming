@@ -70,6 +70,7 @@ builder.Services.AddScoped<IPengirim, Email>();
 ## Definisi (untuk interview)
 
 - **Dependency injection** (DI) adalah teknik memberikan dependency sebuah object dari luar, bukan dibuat sendiri di dalamnya. Ini salah satu bentuk *Inversion of Control*.
+  - *English:* **Dependency injection** (DI) is a technique in which an object receives its dependencies from the outside instead of creating them itself. It is a form of Inversion of Control.
 
 ---
 

@@ -66,8 +66,11 @@ else
 ## Definisi (untuk interview)
 
 - **Implicit conversion** adalah konversi tipe otomatis oleh compiler, umumnya karena aman.
+  - *English:* An **implicit conversion** is a type conversion done automatically by the compiler, generally because it is safe.
 - **Explicit conversion** (*casting*) adalah konversi yang harus ditulis programmer, karena bisa kehilangan data atau gagal.
+  - *English:* An **explicit conversion** (casting) is a conversion the programmer must write, because it may lose data or fail.
 - **Parsing** adalah mengubah teks menjadi data bertipe tertentu.
+  - *English:* **Parsing** is converting text into data of a specific type.
 
 ---
 

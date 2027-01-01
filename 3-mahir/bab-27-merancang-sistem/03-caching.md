@@ -50,8 +50,11 @@ Data sering dibaca, jarang berubah, dan boleh sedikit terlambat. Contohnya dafta
 ## Definisi (untuk interview)
 
 - **Caching** adalah menyimpan salinan data di tempat yang lebih cepat supaya permintaan berikutnya lebih cepat dilayani.
+  - *English:* **Caching** is storing a copy of data in a faster place so that later requests are served more quickly.
 - **Cache invalidation** adalah membuang atau memperbarui data cache yang sudah tidak sesuai dengan aslinya.
+  - *English:* **Cache invalidation** is removing or updating cached data that no longer matches the original.
 - **TTL** (*Time To Live*) adalah lama data boleh dipakai sebelum dianggap kedaluwarsa.
+  - *English:* **TTL** (Time To Live) is how long data may be used before it is considered expired.
 
 ---
 

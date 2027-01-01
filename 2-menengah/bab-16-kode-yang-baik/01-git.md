@@ -44,7 +44,9 @@ git merge fitur-baru
 ## Definisi (untuk interview)
 
 - **Git** adalah *distributed version control system*, yaitu alat yang mencatat riwayat perubahan file dan setiap salinannya menyimpan riwayat lengkap.
+  - *English:* **Git** is a distributed version control system that tracks the history of file changes, where every clone normally holds the full history.
 - **Commit** adalah snapshot perubahan yang tersimpan di riwayat. **Branch** adalah jalur pengembangan yang terpisah.
+  - *English:* A **commit** is a snapshot of changes saved in the history. A **branch** is a separate line of development.
 
 ---
 

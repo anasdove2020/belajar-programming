@@ -51,6 +51,7 @@ T Terbesar<T>(T a, T b) where T : IComparable<T>
 ## Definisi (untuk interview)
 
 - **Generic** adalah fitur untuk menulis class atau method dengan tipe sebagai parameter, sehingga bisa dipakai untuk banyak tipe dengan tetap *type-safe*.
+  - *English:* **Generics** are a feature for writing classes or methods with types as parameters, so the same code works for many types while staying type-safe.
 
 ---
 

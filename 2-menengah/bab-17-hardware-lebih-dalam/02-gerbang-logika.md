@@ -55,6 +55,7 @@ Console.WriteLine(1 ^ 1);     // 0, XOR
 ## Definisi (untuk interview)
 
 - **Gerbang logika** (*logic gate*) adalah rangkaian yang menjalankan satu operasi Boolean, yaitu menghasilkan satu output biner dari satu atau lebih input biner.
+  - *English:* A **logic gate** is a circuit that performs a Boolean operation, producing one binary output from one or more binary inputs.
 
 ---
 

@@ -52,7 +52,9 @@ void Sapa(string nama = "tamu")
 ## Definisi (untuk interview)
 
 - **Parameter** adalah variable yang dideklarasikan di definisi method untuk menerima data.
+  - *English:* A **parameter** is a variable declared in a method definition to receive data.
 - **Argument** adalah nilai yang dikirim saat method dipanggil.
+  - *English:* An **argument** is the value passed when the method is called.
 
 ---
 

@@ -56,7 +56,9 @@ Di bahasa C dan C++, `char` hanya 1 byte.
 ## Definisi (untuk interview)
 
 - **char** adalah tipe data C# berukuran 16 bit yang menyimpan satu unit kode UTF-16.
+  - *English:* **char** is a 16-bit C# data type that stores a single UTF-16 code unit.
 - **Unicode** adalah standar yang memberi nomor unik (*code point*) untuk setiap karakter. Sebagian karakter, misalnya emoji, butuh dua `char`.
+  - *English:* **Unicode** is a standard that assigns a unique number (code point) to every character. Some characters, such as emoji, need two `char` values.
 
 ---
 

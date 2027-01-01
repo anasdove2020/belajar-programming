@@ -38,7 +38,9 @@ Setelah menebak arah `if`, CPU langsung mengerjakan isinya **sebelum tahu** teba
 ## Definisi (untuk interview)
 
 - **Superscalar** adalah rancangan CPU yang dapat memulai lebih dari satu instruksi per siklus clock.
+  - *English:* A **superscalar** CPU can start more than one instruction per clock cycle.
 - **Out-of-order execution** adalah menjalankan instruksi menurut kesiapan datanya, bukan urutan program, dengan hasil akhir tetap seperti urutan aslinya.
+  - *English:* **Out-of-order execution** runs instructions when their data is ready rather than in program order, while keeping the final result the same as in the original order.
 
 ---
 

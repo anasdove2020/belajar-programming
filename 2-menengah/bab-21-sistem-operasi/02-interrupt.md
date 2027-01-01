@@ -33,7 +33,9 @@ Keyboard, mouse, disk yang selesai membaca, dan kartu jaringan. Ada juga **timer
 ## Definisi (untuk interview)
 
 - **Interrupt** adalah sinyal yang membuat CPU menghentikan sementara pekerjaannya untuk menangani suatu kejadian.
+  - *English:* An **interrupt** is a signal that makes the CPU pause its current work to handle an event.
 - **Interrupt handler** adalah kode yang dijalankan untuk menangani interrupt itu.
+  - *English:* An **interrupt handler** is the code that runs to handle that interrupt.
 
 ---
 

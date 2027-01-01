@@ -51,7 +51,9 @@ Method yang menghitung sebaiknya memakai `return`, supaya hasilnya bisa dipakai 
 ## Definisi (untuk interview)
 
 - **Return value** adalah nilai yang dikembalikan method kepada pemanggilnya.
+  - *English:* A **return value** is the value a method gives back to its caller.
 - **void** menandakan bahwa method tidak mengembalikan nilai.
+  - *English:* **void** indicates that a method does not return a value.
 
 ---
 

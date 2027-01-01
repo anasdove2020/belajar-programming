@@ -75,7 +75,9 @@ Cara kerja keduanya sama, hanya ukurannya yang berbeda.
 ## Definisi (untuk interview)
 
 - **Floating point** adalah cara menyimpan bilangan real sebagai tanda, eksponen, dan mantissa (*significand*), menurut standar IEEE 754.
+  - *English:* **Floating point** is a way to represent real numbers using a sign, an exponent, and a mantissa (significand), as defined by the IEEE 754 standard.
 - **float** adalah floating point 32 bit dengan ketelitian sekitar 6–9 digit. **double** adalah floating point 64 bit dengan ketelitian sekitar 15–17 digit.
+  - *English:* **float** is a 32-bit floating-point type with about 6–9 digits of precision. **double** is a 64-bit floating-point type with about 15–17 digits of precision.
 
 ---
 

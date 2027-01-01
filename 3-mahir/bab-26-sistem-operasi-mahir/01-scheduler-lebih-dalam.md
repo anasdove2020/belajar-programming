@@ -38,8 +38,11 @@ Karena itu Windows untuk laptop umumnya memakai giliran lebih pendek daripada Wi
 ## Definisi (untuk interview)
 
 - **Preemptive scheduling** adalah penjadwalan ketika sistem operasi bisa menghentikan thread yang sedang berjalan untuk memberi giliran thread lain.
+  - *English:* **Preemptive scheduling** is scheduling in which the operating system can interrupt a running thread to give another thread a turn.
 - **Starvation** adalah keadaan ketika sebuah thread terus-menerus tidak mendapat giliran.
+  - *English:* **Starvation** occurs when a thread continually fails to get a turn.
 - **Priority inversion** adalah keadaan ketika thread berprioritas tinggi tertahan oleh thread berprioritas rendah yang memegang lock.
+  - *English:* **Priority inversion** occurs when a high-priority thread is blocked by a low-priority thread that holds a lock.
 
 ---
 

@@ -33,7 +33,9 @@ Setiap bagian SSD hanya bisa ditulis sejumlah tertentu. Karena itu ada chip di d
 ## Definisi (untuk interview)
 
 - **HDD** (*Hard Disk Drive*) adalah storage yang menyimpan data secara magnetis di piringan berputar.
+  - *English:* An **HDD** (Hard Disk Drive) is a storage device that stores data magnetically on spinning platters.
 - **SSD** (*Solid State Drive*) adalah storage yang menyimpan data di memori flash, tanpa bagian bergerak.
+  - *English:* An **SSD** (Solid State Drive) is a storage device that stores data in flash memory, with no moving parts.
 
 ---
 

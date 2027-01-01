@@ -40,7 +40,9 @@ File system modern mencatat dulu **rencananya** di buku harian bernama **journal
 ## Definisi (untuk interview)
 
 - **File system** adalah cara sistem operasi mengatur, menamai, dan menyimpan file di storage, misalnya NTFS dan ext4.
+  - *English:* A **file system** is the way an operating system organizes, names, and stores files on a storage device, such as NTFS and ext4.
 - **Metadata** adalah data tentang file, seperti nama, ukuran, waktu, dan izin akses.
+  - *English:* **Metadata** is data about a file, such as its name, size, timestamps, and permissions.
 
 ---
 

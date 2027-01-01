@@ -157,6 +157,7 @@ Contoh ini disederhanakan. C# yang asli menyimpan sedikit data lain di depan Len
 ## Definisi (untuk interview)
 
 - **Array** adalah struktur data berukuran tetap yang menyimpan elemen bertipe sama secara berurutan di memori, dan setiap elemennya diakses dengan index. Akses lewat index berjalan dalam waktu konstan, O(1).
+  - *English:* An **array** is a fixed-size data structure that stores elements of the same type contiguously in memory, where each element is accessed by an index. Access by index takes constant time, O(1).
 
 ---
 

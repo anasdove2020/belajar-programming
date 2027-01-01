@@ -40,6 +40,7 @@ Menulis `Sapa();` disebut **memanggil** method. Perintah di dalamnya dijalankan 
 ## Definisi (untuk interview)
 
 - **Method** adalah blok kode bernama yang menjalankan tugas tertentu dan bisa dipanggil berulang kali. Di C#, method selalu menjadi anggota sebuah tipe, misalnya class.
+  - *English:* A **method** is a named block of code that performs a specific task and can be called repeatedly. In C#, a method is always a member of a type, such as a class.
 
 ---
 

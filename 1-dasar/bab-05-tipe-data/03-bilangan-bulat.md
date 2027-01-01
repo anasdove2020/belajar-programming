@@ -60,7 +60,9 @@ Bit kesembilan hilang, jadi hasilnya **0**. Ini disebut **overflow**.
 ## Definisi (untuk interview)
 
 - **Integer** adalah tipe data untuk bilangan bulat, tanpa bagian pecahan.
+  - *English:* An **integer** is a data type for whole numbers, without a fractional part.
 - **Integer overflow** adalah keadaan ketika hasil perhitungan melewati batas yang bisa ditampung tipe datanya.
+  - *English:* **Integer overflow** occurs when the result of a calculation exceeds the range its data type can hold.
 
 ---
 

@@ -65,7 +65,9 @@ Kalau keduanya sangat besar, jumlahnya bisa melewati batas `int` dan terjadi **o
 ## Definisi (untuk interview)
 
 - **Linear search** adalah pencarian dengan memeriksa elemen satu per satu, O(n).
+  - *English:* **Linear search** checks elements one by one, in O(n).
 - **Binary search** adalah pencarian pada data terurut dengan membagi dua wilayah pencarian di setiap langkah, O(log n).
+  - *English:* **Binary search** searches sorted data by halving the search range at each step, in O(log n).
 
 ---
 

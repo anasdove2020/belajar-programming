@@ -48,7 +48,9 @@ Kalau lompatnya **ke belakang**, perintah yang sama dikerjakan lagi. Itulah peru
 ## Definisi (untuk interview)
 
 - **Conditional branch** adalah instruksi yang mengubah alur program hanya jika suatu kondisi terpenuhi.
+  - *English:* A **conditional branch** is an instruction that changes the flow of a program only if a condition is met.
 - **Flag** adalah bit status di dalam CPU yang mencatat sifat hasil operasi terakhir, misalnya apakah hasilnya nol.
+  - *English:* A **flag** is a status bit in the CPU that records a property of the last operation's result, such as whether it was zero.
 
 ---
 

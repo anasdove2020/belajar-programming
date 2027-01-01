@@ -44,7 +44,9 @@ API  -->  Logika  <--  Data
 ## Definisi (untuk interview)
 
 - **Software architecture** adalah susunan tingkat tinggi sebuah sistem: komponennya, hubungannya, dan aturan desainnya.
+  - *English:* **Software architecture** is the high-level structure of a system: its components, their relationships, and its design rules.
 - **Monolith** adalah aplikasi yang di-deploy sebagai satu kesatuan. **Microservices** adalah aplikasi yang dipecah menjadi layanan kecil yang bisa di-deploy sendiri-sendiri.
+  - *English:* A **monolith** is an application deployed as a single unit. **Microservices** split an application into small services that can be deployed independently.
 
 ---
 

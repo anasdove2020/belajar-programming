@@ -44,7 +44,9 @@ Tidak ada lompatan sama sekali, jadi tidak ada yang perlu ditebak.
 ## Definisi (untuk interview)
 
 - **Branch prediction** adalah teknik CPU menebak hasil percabangan sebelum hasilnya diketahui, supaya pipeline tetap terisi.
+  - *English:* **Branch prediction** is a technique in which the CPU guesses the outcome of a branch before it is known, to keep the pipeline full.
 - **Branch misprediction** adalah tebakan yang salah, sehingga pekerjaan yang terlanjur dimulai harus dibuang.
+  - *English:* A **branch misprediction** is a wrong guess, which means the work already started must be discarded.
 
 ---
 

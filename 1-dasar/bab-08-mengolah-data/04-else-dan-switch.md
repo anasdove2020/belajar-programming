@@ -69,7 +69,9 @@ switch (hari)
 ## Definisi (untuk interview)
 
 - **if-else** adalah percabangan yang memilih blok kode berdasarkan kondisi.
+  - *English:* **if-else** is a branching statement that chooses a block of code based on a condition.
 - **switch** adalah percabangan yang mencocokkan satu nilai dengan beberapa pilihan (*case*).
+  - *English:* **switch** is a branching statement that matches one value against several cases.
 
 ---
 

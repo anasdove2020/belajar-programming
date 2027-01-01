@@ -43,7 +43,9 @@ record Titik(int X, int Y);
 ## Definisi (untuk interview)
 
 - **enum** adalah value type yang berisi sekumpulan konstanta bernama.
+  - *English:* An **enum** is a value type that defines a set of named constants.
 - **record** adalah tipe C# untuk membawa data, dengan perbandingan berdasarkan isi (*value equality*) yang dibuatkan compiler.
+  - *English:* A **record** is a C# type for carrying data, with compiler-generated value equality.
 
 ---
 

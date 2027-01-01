@@ -87,7 +87,9 @@ Contoh ini sengaja tidak memeriksa tulisan yang salah.
 ## Definisi (untuk interview)
 
 - **Token** adalah satuan terkecil yang bermakna dalam source code, misalnya angka atau tanda `+`.
+  - *English:* A **token** is the smallest meaningful unit in source code, such as a number or a `+` sign.
 - **Recursive descent parser** adalah parser yang memakai sekumpulan method, biasanya satu untuk setiap aturan tata bahasa, yang saling memanggil.
+  - *English:* A **recursive descent parser** is a parser built from a set of methods that call each other, usually one for each grammar rule.
 
 ---
 

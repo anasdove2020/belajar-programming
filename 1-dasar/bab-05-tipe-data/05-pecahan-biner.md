@@ -65,6 +65,7 @@ Ini seperti 1/3 = 0.3333... di desimal.
 ## Definisi (untuk interview)
 
 - **Pecahan biner** (*binary fraction*) adalah cara menulis pecahan dalam basis 2, dengan posisi di kanan koma bernilai 1/2, 1/4, 1/8, dan seterusnya. Pecahan seperti 0,1 tidak punya bentuk biner yang berhenti, sehingga hanya bisa disimpan sebagai pendekatan.
+  - *English:* A **binary fraction** is a fraction written in base 2, where the positions after the point are worth 1/2, 1/4, 1/8, and so on. Fractions such as 0.1 have no finite binary form, so they can only be stored as approximations.
 
 ---
 

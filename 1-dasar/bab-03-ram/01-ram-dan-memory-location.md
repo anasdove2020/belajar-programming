@@ -52,7 +52,9 @@ Saat listrik mati, semua isinya hilang.
 ## Definisi (untuk interview)
 
 - **RAM** (*Random Access Memory*) adalah memori utama yang bersifat volatile, tempat data dan instruksi yang sedang dipakai CPU. Disebut *random access* karena setiap address bisa diakses langsung, tanpa harus membaca berurutan dari awal.
+  - *English:* **RAM** (Random Access Memory) is volatile main memory that holds the data and instructions the CPU is currently using. It is called random access because any address can be accessed directly, without reading sequentially from the start.
 - **Memory address** adalah angka yang menunjukkan lokasi tertentu di memori.
+  - *English:* A **memory address** is a number that identifies a specific location in memory.
 
 ---
 

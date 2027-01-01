@@ -49,6 +49,7 @@ Karena umur dan aturannya berbeda. Area kode, misalnya, biasanya hanya boleh dib
 ## Definisi (untuk interview)
 
 - **Memory layout** sebuah program adalah pembagian memorinya menjadi beberapa area: kode (*text segment*), data static, heap, dan stack.
+  - *English:* A program's **memory layout** is the division of its memory into regions: code (the text segment), static data, the heap, and the stack.
 
 ---
 

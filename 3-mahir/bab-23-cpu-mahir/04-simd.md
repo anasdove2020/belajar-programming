@@ -39,7 +39,9 @@ Banyak method .NET sudah memakainya di dalam, misalnya `Sum` pada array `int` da
 ## Definisi (untuk interview)
 
 - **SIMD** (*Single Instruction, Multiple Data*) adalah pemrosesan paralel yang menerapkan satu instruksi ke beberapa data sekaligus.
+  - *English:* **SIMD** (Single Instruction, Multiple Data) is a form of parallel processing that applies one instruction to multiple data items at once.
 - **Vectorization** adalah mengubah perhitungan satu per satu menjadi operasi SIMD.
+  - *English:* **Vectorization** is converting one-at-a-time calculations into SIMD operations.
 
 ---
 

@@ -36,7 +36,9 @@ Dua keping RAM yang dipasang di jalur berbeda bisa mengirim bersamaan. Seperti d
 ## Definisi (untuk interview)
 
 - **Latency** adalah waktu tunggu dari permintaan sampai data mulai diterima.
+  - *English:* **Latency** is the delay between a request and the start of the data arriving.
 - **Bandwidth** adalah jumlah data maksimum yang bisa dipindahkan per satuan waktu.
+  - *English:* **Bandwidth** is the maximum amount of data that can be transferred per unit of time.
 
 ---
 

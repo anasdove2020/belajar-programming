@@ -56,8 +56,11 @@ Console.WriteLine(string.Join(" ", genap));     // 2 4
 ## Definisi (untuk interview)
 
 - **Delegate** adalah tipe yang menyimpan reference ke method dengan parameter dan return type tertentu.
+  - *English:* A **delegate** is a type that holds a reference to a method with a specific parameter list and return type.
 - **Lambda expression** adalah cara singkat menulis fungsi tanpa nama, dengan tanda `=>`.
+  - *English:* A **lambda expression** is a concise way to write an anonymous function, using `=>`.
 - **Closure** adalah fungsi yang ikut membawa variable dari scope luarnya.
+  - *English:* A **closure** is a function that captures variables from its outer scope.
 
 ---
 

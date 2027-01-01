@@ -53,7 +53,9 @@ Composition biasanya lebih luwes. Mesin bisa diganti saat program jalan, sedangk
 ## Definisi (untuk interview)
 
 - **Composition** adalah menyusun class dari object lain sebagai bagiannya. Hubungannya disebut *has-a*.
+  - *English:* **Composition** is building a class out of other objects as its parts. It models a "has-a" relationship.
 - **Composition over inheritance** adalah prinsip yang mengutamakan composition karena lebih fleksibel dan tidak terlalu saling bergantung.
+  - *English:* **Composition over inheritance** is a principle that favors composition because it is more flexible and less tightly coupled.
 
 ---
 

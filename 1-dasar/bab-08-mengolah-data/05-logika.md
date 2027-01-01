@@ -53,7 +53,9 @@ Console.WriteLine("aman");
 ## Definisi (untuk interview)
 
 - **Operator logika** adalah operator yang menggabungkan atau membalik nilai boolean: AND (`&&`), OR (`||`), dan NOT (`!`).
+  - *English:* A **logical operator** combines or inverts Boolean values: AND (`&&`), OR (`||`), and NOT (`!`).
 - **Short-circuit evaluation** adalah perilaku tidak memeriksa sisi kanan jika hasilnya sudah pasti dari sisi kiri.
+  - *English:* **Short-circuit evaluation** means the right side is not evaluated if the left side already determines the result.
 
 ---
 

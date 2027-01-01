@@ -65,7 +65,9 @@ Console.WriteLine(terbesar);     // 4
 ## Definisi (untuk interview)
 
 - **Iterasi** (*iteration*) adalah satu putaran dalam perulangan. **Traversal** adalah mengunjungi setiap elemen sebuah kumpulan data satu per satu.
+  - *English:* An **iteration** is one pass through a loop. **Traversal** is visiting each element of a collection one by one.
 - **foreach** adalah perulangan C# yang mengunjungi setiap elemen tanpa perlu mengurus index.
+  - *English:* **foreach** is a C# loop that visits each element without needing to manage an index.
 
 ---
 

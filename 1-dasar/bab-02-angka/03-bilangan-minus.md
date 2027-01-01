@@ -49,6 +49,7 @@ Cara ini bernama **two's complement**.
 ## Definisi (untuk interview)
 
 - **Two's complement** adalah cara standar menyimpan bilangan bulat bertanda dalam biner, dengan bit paling kiri bernilai negatif. Kelebihannya, rangkaian penjumlahan yang sama bisa dipakai untuk bilangan positif dan negatif.
+  - *English:* **Two's complement** is the standard way to represent signed integers in binary, where the leftmost bit has a negative weight. Its advantage is that the same addition circuit works for both positive and negative numbers.
 
 ---
 

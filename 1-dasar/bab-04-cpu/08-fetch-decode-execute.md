@@ -31,6 +31,7 @@ Putaran ini berjalan miliaran kali setiap detik, dari komputer menyala sampai di
 ## Definisi (untuk interview)
 
 - **Instruction cycle** (*fetch-decode-execute cycle*) adalah siklus dasar CPU: mengambil instruksi dari memori, menerjemahkannya, lalu menjalankannya, dan diulang terus.
+  - *English:* The **instruction cycle** (fetch-decode-execute cycle) is the basic cycle of a CPU: it fetches an instruction from memory, decodes it, executes it, and repeats.
 
 ---
 

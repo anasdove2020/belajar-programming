@@ -37,7 +37,9 @@ Aturannya sama. Method yang terakhir dipanggil adalah yang pertama selesai. Beda
 ## Definisi (untuk interview)
 
 - **Stack** adalah struktur data LIFO (*Last In, First Out*): yang terakhir masuk, pertama keluar.
+  - *English:* A **stack** is a LIFO (Last In, First Out) data structure: the last item added is the first one removed.
 - **Queue** adalah struktur data FIFO (*First In, First Out*): yang pertama masuk, pertama keluar.
+  - *English:* A **queue** is a FIFO (First In, First Out) data structure: the first item added is the first one removed.
 
 ---
 

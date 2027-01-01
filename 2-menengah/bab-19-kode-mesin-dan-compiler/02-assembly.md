@@ -69,7 +69,9 @@ Hampir tidak pernah. Tetapi bisa membacanya sedikit membantu kamu tahu apa yang 
 ## Definisi (untuk interview)
 
 - **Assembly language** adalah bahasa pemrograman tingkat rendah yang instruksinya berpadanan hampir satu-satu dengan kode mesin.
+  - *English:* **Assembly language** is a low-level programming language whose instructions correspond almost one-to-one with machine code.
 - **Assembler** adalah program yang menerjemahkan assembly menjadi kode mesin.
+  - *English:* An **assembler** is a program that translates assembly language into machine code.
 
 ---
 

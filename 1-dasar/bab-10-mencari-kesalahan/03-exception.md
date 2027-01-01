@@ -65,7 +65,9 @@ void IsiUmur(int umur)
 ## Definisi (untuk interview)
 
 - **Exception** adalah kejadian tidak normal saat program berjalan yang mengganggu alur biasa. Di C#, exception berupa object.
+  - *English:* An **exception** is an abnormal event during program execution that disrupts the normal flow. In C#, an exception is an object.
 - **Exception handling** adalah mekanisme menangani exception, di C# memakai `try`, `catch`, `finally`, dan `throw`.
+  - *English:* **Exception handling** is the mechanism for dealing with exceptions. In C#, it uses `try`, `catch`, `finally`, and `throw`.
 
 ---
 

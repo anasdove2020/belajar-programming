@@ -41,7 +41,9 @@ CPU sekarang punya sekitar 10 sampai 20 tahap.
 ## Definisi (untuk interview)
 
 - **Instruction pipelining** adalah teknik membagi pengerjaan instruksi menjadi beberapa tahap yang tumpang tindih, sehingga beberapa instruksi diproses bersamaan di tahap berbeda.
+  - *English:* **Instruction pipelining** is a technique that splits instruction processing into overlapping stages, so several instructions are in progress at different stages.
 - **Pipeline hazard** adalah keadaan yang membuat instruksi berikutnya tidak bisa berjalan di siklus yang seharusnya.
+  - *English:* A **pipeline hazard** is a situation that prevents the next instruction from executing in its expected cycle.
 
 ---
 

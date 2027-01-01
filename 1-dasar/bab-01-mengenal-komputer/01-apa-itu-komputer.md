@@ -43,6 +43,7 @@ Yang harus berpikir adalah orang yang menulis perintahnya, yaitu **programmer**.
 ## Definisi (untuk interview)
 
 - **Komputer** (*computer*) adalah mesin elektronik yang dapat diprogram untuk menerima data, mengolahnya sesuai instruksi, menyimpannya, dan menghasilkan keluaran.
+  - *English:* A **computer** is a programmable electronic machine that accepts data, processes it according to instructions, stores it, and produces output.
 
 ---
 

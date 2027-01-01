@@ -56,8 +56,11 @@ Jalankan dengan `dotnet run`, lalu buka alamat yang tampil di browser, ditambah 
 ## Definisi (untuk interview)
 
 - **Web API** adalah API yang diakses lewat HTTP.
+  - *English:* A **web API** is an API accessed over HTTP.
 - **REST** (*Representational State Transfer*) adalah gaya arsitektur yang memandang data sebagai resource dengan URL. Dalam praktiknya, resource diakses memakai method HTTP seperti GET, POST, PUT, dan DELETE.
+  - *English:* **REST** (Representational State Transfer) is an architectural style that treats data as resources identified by URLs. In practice, resources are accessed with HTTP methods such as GET, POST, PUT, and DELETE.
 - **Endpoint** adalah gabungan URL dan method HTTP yang melayani satu operasi.
+  - *English:* An **endpoint** is the combination of a URL and an HTTP method that serves one operation.
 
 ---
 

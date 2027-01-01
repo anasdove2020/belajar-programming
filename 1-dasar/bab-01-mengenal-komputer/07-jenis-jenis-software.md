@@ -29,8 +29,11 @@ Saat kamu menekan "Print" di aplikasi, permintaannya turun: aplikasi meminta ke 
 ## Definisi (untuk interview)
 
 - **System software** adalah software yang mengelola hardware dan menjadi dasar bagi program lain, misalnya sistem operasi dan driver.
+  - *English:* **System software** is software that manages the hardware and provides a foundation for other programs, such as operating systems and drivers.
 - **Application software** (aplikasi) adalah software yang membantu pengguna mengerjakan tugas tertentu.
+  - *English:* **Application software** is software that helps users perform specific tasks.
 - **Driver** adalah software yang memungkinkan sistem operasi berkomunikasi dengan perangkat hardware tertentu.
+  - *English:* A **driver** is software that allows the operating system to communicate with a specific hardware device.
 
 ---
 

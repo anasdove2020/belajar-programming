@@ -41,7 +41,9 @@ Console.WriteLine(nama ?? "tamu");        // tamu
 ## Definisi (untuk interview)
 
 - **Nullable value type** (`int?`) adalah value type yang juga bisa bernilai `null`, diwujudkan dengan `Nullable<T>`.
+  - *English:* A **nullable value type** (`int?`) is a value type that can also be `null`, implemented with `Nullable<T>`.
 - **Nullable reference type** (`string?`) adalah fitur pemeriksaan compiler yang memberi peringatan tentang kemungkinan `null`, tanpa mengubah tipenya saat program berjalan.
+  - *English:* A **nullable reference type** (`string?`) is a compiler feature that warns about possible `null` values without changing the type at run time.
 
 ---
 

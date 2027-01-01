@@ -46,8 +46,11 @@ Mengambil 100 siswa dengan 1 query, lalu nilai setiap siswa dengan 100 query lag
 ## Definisi (untuk interview)
 
 - **Index** adalah struktur data tambahan, umumnya B-tree, yang mempercepat pencarian baris dengan biaya ruang dan penulisan yang lebih lambat.
+  - *English:* An **index** is an additional data structure, usually a B-tree, that speeds up row lookups at the cost of extra space and slower writes.
 - **Transaction** adalah sekumpulan operasi yang diperlakukan sebagai satu kesatuan: semuanya berhasil atau semuanya dibatalkan.
+  - *English:* A **transaction** is a group of operations treated as a single unit: either all succeed or all are rolled back.
 - **ACID** adalah sifat transaction: *Atomicity*, *Consistency*, *Isolation*, *Durability*.
+  - *English:* **ACID** stands for the properties of a transaction: Atomicity, Consistency, Isolation, and Durability.
 
 ---
 

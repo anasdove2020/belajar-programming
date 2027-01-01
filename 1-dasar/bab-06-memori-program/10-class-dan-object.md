@@ -151,7 +151,9 @@ Object tidak butuh Length, karena jumlah field-nya sudah pasti dari class.
 ## Definisi (untuk interview)
 
 - **Class** adalah blueprint (rancangan) yang mendefinisikan data dan perilaku sebuah object.
+  - *English:* A **class** is a blueprint that defines the data and behavior of an object.
 - **Object** adalah instance dari sebuah class, yaitu wujud nyatanya di memori saat program berjalan.
+  - *English:* An **object** is an instance of a class, which exists in memory while the program runs.
 
 ---
 

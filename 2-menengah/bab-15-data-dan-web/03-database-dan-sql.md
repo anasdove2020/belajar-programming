@@ -55,8 +55,11 @@ JOIN nilai ON nilai.siswa_id = siswa.id;
 ## Definisi (untuk interview)
 
 - **Relational database** adalah database yang menyimpan data dalam tabel yang saling berhubungan.
+  - *English:* A **relational database** stores data in tables that are related to each other.
 - **SQL** (*Structured Query Language*) adalah bahasa untuk mendefinisikan, membaca, dan mengubah data di relational database.
+  - *English:* **SQL** (Structured Query Language) is a language for defining, reading, and modifying data in a relational database.
 - **Primary key** adalah kolom yang mengenali setiap baris secara unik. **Foreign key** adalah kolom yang merujuk ke key di tabel lain.
+  - *English:* A **primary key** is a column that uniquely identifies each row. A **foreign key** is a column that refers to a key in another table.
 
 ---
 

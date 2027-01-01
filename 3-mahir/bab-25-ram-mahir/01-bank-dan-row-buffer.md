@@ -37,7 +37,9 @@ Supaya bisa bekerja bergantian. Selagi satu bank membuka baris, bank lain mengir
 ## Definisi (untuk interview)
 
 - **Memory bank** adalah bagian chip DRAM yang bisa bekerja cukup mandiri, tersusun dari baris dan kolom sel.
+  - *English:* A **memory bank** is a section of a DRAM chip that can operate fairly independently, organized into rows and columns of cells.
 - **Row buffer** adalah penampung isi baris yang sedang terbuka. **Row hit** berarti data ada di baris yang sudah terbuka, sehingga lebih cepat.
+  - *English:* A **row buffer** holds the contents of the currently open row. A **row hit** means the data is in the row that is already open, so access is faster.
 
 ---
 

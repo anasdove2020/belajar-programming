@@ -46,6 +46,7 @@ Warning berbeda dari error: program tetap jalan, tetapi ada yang perlu diperiksa
 ## Definisi (untuk interview)
 
 - **Stack trace** adalah daftar pemanggilan method yang sedang aktif saat error terjadi, dipakai untuk menemukan lokasi dan asal kesalahan.
+  - *English:* A **stack trace** is a list of the method calls that were active when an error occurred, used to find where the error came from.
 
 ---
 

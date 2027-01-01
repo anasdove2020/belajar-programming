@@ -43,7 +43,9 @@ Pola `01000001` bisa berarti angka 65, bisa juga huruf A. Komputer harus diberi 
 ## Definisi (untuk interview)
 
 - **Bit** (*binary digit*) adalah satuan informasi terkecil di komputer, bernilai 0 atau 1.
+  - *English:* A **bit** (binary digit) is the smallest unit of information in a computer, with a value of 0 or 1.
 - **Byte** adalah kelompok 8 bit, dan umumnya menjadi satuan terkecil memori yang punya address sendiri.
+  - *English:* A **byte** is a group of 8 bits, and is usually the smallest addressable unit of memory.
 
 ---
 

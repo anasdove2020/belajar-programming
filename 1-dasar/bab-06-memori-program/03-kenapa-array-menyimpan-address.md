@@ -302,7 +302,9 @@ Supaya bisa menunjuk ke address mana pun. 4 byte hanya cukup untuk 4 GB. Program
 ## Definisi (untuk interview)
 
 - **Reference** adalah nilai yang menunjuk ke lokasi sebuah object di memori. Ukurannya tetap (8 byte di program 64 bit), berapa pun besar object-nya.
+  - *English:* A **reference** is a value that points to the location of an object in memory. Its size is fixed (8 bytes in a 64-bit program), no matter how large the object is.
 - **Dynamic memory allocation** adalah pemesanan memori saat program berjalan, sehingga ukurannya tidak harus diketahui saat kode ditulis.
+  - *English:* **Dynamic memory allocation** is the allocation of memory while a program is running, so the size does not have to be known when the code is written.
 
 ---
 

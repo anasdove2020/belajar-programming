@@ -56,8 +56,11 @@ Mengubah susunan kode tanpa mengubah hasilnya disebut **refactoring**.
 ## Definisi (untuk interview)
 
 - **Clean code** adalah kode yang mudah dibaca, dipahami, dan diubah oleh orang lain.
+  - *English:* **Clean code** is code that is easy for others to read, understand, and change.
 - **Refactoring** adalah memperbaiki susunan kode tanpa mengubah perilakunya.
+  - *English:* **Refactoring** is improving the structure of code without changing its behavior.
 - **DRY** (*Don't Repeat Yourself*) adalah prinsip menghindari pengulangan pengetahuan atau logika yang sama.
+  - *English:* **DRY** (Don't Repeat Yourself) is a principle of avoiding duplicated knowledge or logic.
 
 ---
 

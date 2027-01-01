@@ -62,7 +62,9 @@ Program counter **melompat ke atas** lagi selama syaratnya `true`. `if` melompat
 ## Definisi (untuk interview)
 
 - **Loop** (perulangan) adalah struktur yang menjalankan blok kode berulang kali selama suatu kondisi terpenuhi.
+  - *English:* A **loop** is a structure that repeats a block of code while a condition is met.
 - **Infinite loop** adalah perulangan yang tidak pernah berhenti karena kondisinya selalu terpenuhi.
+  - *English:* An **infinite loop** is a loop that never ends because its condition is always met.
 
 ---
 

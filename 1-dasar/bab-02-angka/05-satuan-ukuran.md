@@ -34,7 +34,9 @@ Pabrik disk menghitung dengan 1.000, sedangkan Windows menghitung dengan 1.024. 
 ## Definisi (untuk interview)
 
 - **Kilobyte, megabyte, gigabyte** adalah satuan jumlah data. Menurut standar SI, setiap tingkat bernilai 1.000 kali tingkat sebelumnya.
+  - *English:* **Kilobyte, megabyte, and gigabyte** are units of data size. In the SI standard, each unit is 1,000 times the previous one.
 - **Kibibyte, mebibyte, gibibyte** (KiB, MiB, GiB) adalah satuan standar IEC yang setiap tingkatnya bernilai 1.024 kali. Dalam praktik, RAM dan Windows sering menulis KB, MB, GB untuk hitungan 1.024 ini.
+  - *English:* **Kibibyte, mebibyte, and gibibyte** (KiB, MiB, GiB) are IEC standard units, where each one is 1,024 times the previous one. In practice, RAM sizes and Windows often use KB, MB, and GB for these 1,024-based values.
 
 ---
 

@@ -53,7 +53,9 @@ Syaratnya, ketelitian 7 angka sudah cukup. Kalau ragu, pakai `double`.
 ## Definisi (untuk interview)
 
 - **Precision** (ketelitian) adalah banyaknya digit yang bisa disimpan dengan benar oleh sebuah tipe data.
+  - *English:* **Precision** is the number of digits a data type can store correctly.
 - **Rounding error** adalah selisih antara nilai sebenarnya dan nilai yang tersimpan karena pembulatan. Jawaban singkat interview: `decimal` untuk uang, `double` untuk perhitungan umum dan ilmiah, `float` jika memori atau kecepatan lebih penting daripada ketelitian.
+  - *English:* **Rounding error** is the difference between the true value and the stored value caused by rounding. Short interview answer: use `decimal` for money, `double` for general and scientific calculations, and `float` when memory or speed matters more than precision.
 
 ---
 

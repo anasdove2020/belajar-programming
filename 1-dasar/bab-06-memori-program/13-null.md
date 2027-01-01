@@ -121,7 +121,9 @@ else
 ## Definisi (untuk interview)
 
 - **null** adalah nilai yang menyatakan bahwa sebuah reference tidak menunjuk ke object mana pun.
+  - *English:* **null** is a value that indicates that a reference does not point to any object.
 - **NullReferenceException** adalah error saat program mencoba mengakses anggota dari reference yang bernilai `null`.
+  - *English:* A **NullReferenceException** is an error thrown when a program tries to access a member through a `null` reference.
 
 ---
 

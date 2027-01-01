@@ -48,7 +48,9 @@ void Bagi(int a, int b, out int hasil, out int sisa)
 ## Definisi (untuk interview)
 
 - **ref** adalah kata kunci C# untuk mengirim variable by reference. Variable-nya harus sudah diisi sebelum dikirim.
+  - *English:* **ref** is a C# keyword for passing a variable by reference. The variable must be initialized before it is passed.
 - **out** juga mengirim by reference, tetapi variable-nya tidak perlu diisi dulu, dan method wajib mengisinya sebelum selesai.
+  - *English:* **out** also passes by reference, but the variable does not need to be initialized first, and the method must assign it before returning.
 
 ---
 

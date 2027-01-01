@@ -42,7 +42,9 @@ Gaya x64 disebut **CISC**, gaya ARM disebut **RISC**. Di dalamnya, CPU x64 moder
 ## Definisi (untuk interview)
 
 - **Instruction encoding** adalah cara menyusun opcode dan operand menjadi pola bit.
+  - *English:* **Instruction encoding** is the way opcodes and operands are arranged into bit patterns.
 - **CISC** adalah rancangan dengan banyak instruksi yang bisa kompleks, umumnya berpanjang berubah-ubah (misalnya x64). **RISC** adalah rancangan dengan instruksi sederhana, umumnya berpanjang tetap (misalnya ARM64).
+  - *English:* **CISC** is a design with many, possibly complex instructions, usually of variable length (such as x64). **RISC** is a design with simple instructions, usually of fixed length (such as ARM64).
 
 ---
 

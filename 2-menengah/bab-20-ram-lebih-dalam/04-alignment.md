@@ -41,6 +41,7 @@ Di x64 umumnya tetap jalan, tetapi bisa lebih lambat. Di beberapa CPU lain bisa 
 ## Definisi (untuk interview)
 
 - **Data alignment** adalah penempatan data di address yang merupakan kelipatan dari ukuran tertentu, biasanya ukuran datanya, supaya akses CPU efisien.
+  - *English:* **Data alignment** is placing data at addresses that are multiples of a certain size, usually the size of the data, so the CPU can access it efficiently.
 
 ---
 

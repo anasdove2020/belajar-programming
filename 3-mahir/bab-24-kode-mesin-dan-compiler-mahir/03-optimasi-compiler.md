@@ -56,7 +56,9 @@ Kalau hasil hitunganmu tidak dipakai, compiler boleh membuangnya. Kamu lalu meng
 ## Definisi (untuk interview)
 
 - **Compiler optimization** adalah perubahan kode oleh compiler supaya lebih cepat atau kecil, tanpa mengubah hasil yang terlihat.
+  - *English:* **Compiler optimization** is the transformation of code by the compiler to make it faster or smaller without changing its observable behavior.
 - **Inlining** adalah mengganti pemanggilan method dengan isi method-nya. **Dead code elimination** adalah menghapus kode yang hasilnya tidak dipakai. **Constant folding** adalah menghitung nilai tetap saat kompilasi.
+  - *English:* **Inlining** replaces a method call with the method's body. **Dead code elimination** removes code whose result is never used. **Constant folding** computes constant values at compile time.
 
 ---
 

@@ -54,6 +54,7 @@ Jadi 1 byte bisa menyimpan 0 sampai 255.
 ## Definisi (untuk interview)
 
 - **Bilangan biner** (*binary*) adalah sistem bilangan berbasis 2 yang hanya memakai angka 0 dan 1. Nilai setiap posisi adalah pangkat dari 2.
+  - *English:* **Binary** is a base-2 number system that uses only the digits 0 and 1. Each position represents a power of 2.
 
 ---
 

@@ -195,7 +195,9 @@ y[0] = 4;                 // x[0] tetap 1
 ## Definisi (untuk interview)
 
 - **Value type** adalah tipe yang variable-nya langsung berisi datanya. Assignment menyalin seluruh datanya.
+  - *English:* A **value type** is a type whose variable directly contains its data. Assignment copies all of the data.
 - **Reference type** adalah tipe yang variable-nya berisi reference ke object. Assignment hanya menyalin reference-nya, sehingga dua variable bisa menunjuk ke object yang sama.
+  - *English:* A **reference type** is a type whose variable contains a reference to an object. Assignment copies only the reference, so two variables can refer to the same object.
 
 ---
 

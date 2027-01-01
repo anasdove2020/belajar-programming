@@ -47,7 +47,9 @@ Seperti menyusun kartu di tangan. Setiap kartu baru disisipkan di antara yang su
 ## Definisi (untuk interview)
 
 - **Sorting** adalah menyusun data menurut urutan tertentu.
+  - *English:* **Sorting** is arranging data in a particular order.
 - **Bubble sort** menukar elemen bersebelahan yang salah urut secara berulang. **Selection sort** mencari yang terkecil dari sisa data di setiap putaran. **Insertion sort** menyisipkan setiap elemen ke bagian yang sudah terurut. Ketiganya O(n²) pada kasus rata-rata.
+  - *English:* **Bubble sort** repeatedly swaps adjacent elements that are out of order. **Selection sort** finds the smallest remaining element in each pass. **Insertion sort** inserts each element into the already sorted part. All three are O(n²) on average.
 
 ---
 

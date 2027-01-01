@@ -42,7 +42,9 @@ Paling aman: pakai yang sudah jadi, seperti ASP.NET Core Identity.
 ## Definisi (untuk interview)
 
 - **Authentication** adalah memastikan siapa penggunanya. **Authorization** adalah menentukan apa yang boleh dilakukannya.
+  - *English:* **Authentication** verifies who the user is. **Authorization** determines what the user is allowed to do.
 - **Hashing** adalah mengubah data menjadi nilai berukuran tetap yang tidak dirancang untuk dikembalikan. **Encryption** adalah menyandikan data yang bisa dibuka lagi dengan kunci.
+  - *English:* **Hashing** converts data into a fixed-size value that is not designed to be reversed. **Encryption** encodes data so that it can be recovered with a key.
 
 ---
 

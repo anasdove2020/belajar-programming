@@ -46,7 +46,9 @@ Console.WriteLine(ketikan + 1);   // 251, karena tulisan disambung
 ## Definisi (untuk interview)
 
 - **Input** adalah data yang masuk ke program, dan **output** adalah data yang dikeluarkannya.
+  - *English:* **Input** is data that goes into a program, and **output** is data that comes out of it.
 - **Standard input/output** (stdin/stdout) adalah jalur teks bawaan sebuah program, biasanya terhubung ke keyboard dan layar terminal.
+  - *English:* **Standard input/output** (stdin/stdout) are a program's default text streams, usually connected to the keyboard and the terminal screen.
 
 ---
 

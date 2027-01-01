@@ -30,7 +30,9 @@ Saat membuka program besar, tidak semuanya langsung masuk RAM. Bagian yang disen
 ## Definisi (untuk interview)
 
 - **Page fault** adalah exception dari CPU saat program mengakses page yang belum tersedia di memori fisik atau melanggar izinnya, lalu ditangani sistem operasi.
+  - *English:* A **page fault** is a CPU exception raised when a program accesses a page that is not available in physical memory or violates its permissions, and it is handled by the operating system.
 - **Pagefile** (*swap*) adalah ruang di disk untuk menampung page yang dipindahkan dari RAM.
+  - *English:* A **pagefile** (swap) is disk space that holds pages moved out of RAM.
 
 ---
 

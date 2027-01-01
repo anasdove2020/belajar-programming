@@ -35,6 +35,7 @@ Process terpisah lebih **aman**. Browser memisahkan tab ke beberapa process, sup
 ## Definisi (untuk interview)
 
 - **IPC** (*Inter-Process Communication*) adalah mekanisme bagi process yang terpisah untuk bertukar data, misalnya pipe, socket, dan shared memory.
+  - *English:* **IPC** (Inter-Process Communication) is a set of mechanisms that let separate processes exchange data, such as pipes, sockets, and shared memory.
 
 ---
 

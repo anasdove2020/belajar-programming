@@ -51,6 +51,7 @@ static class Hitung
 ## Definisi (untuk interview)
 
 - **static** adalah kata kunci yang membuat anggota menjadi milik tipe itu sendiri, bukan milik object tertentu. Field static hanya ada satu dan dipakai bersama.
+  - *English:* **static** is a keyword that makes a member belong to the type itself rather than to a specific object. There is only one copy of a static field, and it is shared.
 
 ---
 

@@ -43,6 +43,7 @@ Object sebesar **85.000 byte** atau lebih ditaruh di area khusus. Area ini diber
 ## Definisi (untuk interview)
 
 - **Generational garbage collection** adalah strategi GC yang mengelompokkan object berdasarkan umurnya, dengan anggapan bahwa kebanyakan object berumur pendek. Di .NET ada generasi 0, 1, dan 2. Object besar ditaruh di *Large Object Heap*.
+  - *English:* **Generational garbage collection** is a GC strategy that groups objects by age, based on the observation that most objects die young. .NET has generations 0, 1, and 2. Large objects go to the Large Object Heap.
 
 ---
 

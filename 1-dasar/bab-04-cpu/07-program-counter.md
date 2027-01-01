@@ -33,6 +33,7 @@ CPU-nya tidak ke mana-mana. Yang berubah hanya isi penunjuknya.
 ## Definisi (untuk interview)
 
 - **Program counter** (*instruction pointer*) adalah register yang menyimpan address instruksi berikutnya yang akan dijalankan.
+  - *English:* The **program counter** (instruction pointer) is a register that holds the address of the next instruction to be executed.
 
 ---
 

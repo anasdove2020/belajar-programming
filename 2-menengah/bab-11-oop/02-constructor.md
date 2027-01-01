@@ -40,6 +40,7 @@ Tanpa constructor, orang bisa lupa mengisi nama. Dengan constructor, `new Siswa(
 ## Definisi (untuk interview)
 
 - **Constructor** adalah method khusus yang dijalankan saat object dibuat, untuk menyiapkan keadaan awalnya. Namanya sama dengan class-nya dan tidak punya return type.
+  - *English:* A **constructor** is a special method that runs when an object is created, to set up its initial state. It has the same name as the class and no return type.
 
 ---
 

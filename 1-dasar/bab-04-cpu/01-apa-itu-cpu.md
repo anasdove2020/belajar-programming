@@ -42,6 +42,7 @@ Karena CPU **sangat cepat**: miliaran perintah setiap detik. Video yang halus se
 ## Definisi (untuk interview)
 
 - **CPU** (*Central Processing Unit*) adalah komponen komputer yang mengambil, menerjemahkan, dan menjalankan instruksi program, termasuk operasi aritmetika, logika, dan kontrol.
+  - *English:* The **CPU** (Central Processing Unit) is the component that fetches, decodes, and executes program instructions, including arithmetic, logic, and control operations.
 
 ---
 

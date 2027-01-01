@@ -62,7 +62,9 @@ Jadi address dipotong dua: sebagian untuk memilih **baris**, sebagian untuk memi
 ## Definisi (untuk interview)
 
 - **Address bus** adalah jalur yang membawa address dari CPU ke memori. Lebarnya menentukan berapa banyak lokasi yang bisa dituju.
+  - *English:* The **address bus** is the set of lines that carries an address from the CPU to memory. Its width determines how many locations can be addressed.
 - **Address decoder** adalah rangkaian yang mengubah address biner menjadi sinyal untuk memilih satu lokasi memori.
+  - *English:* An **address decoder** is a circuit that converts a binary address into a signal that selects one memory location.
 
 ---
 

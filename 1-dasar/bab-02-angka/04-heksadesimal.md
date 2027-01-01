@@ -98,6 +98,7 @@ Kalau salah satunya angka biasa, ubah ke hex dulu.
 ## Definisi (untuk interview)
 
 - **Heksadesimal** (*hexadecimal*) adalah sistem bilangan berbasis 16 yang memakai simbol 0–9 dan A–F. Satu digitnya mewakili tepat 4 bit, sehingga dipakai sebagai cara ringkas menulis biner.
+  - *English:* **Hexadecimal** is a base-16 number system that uses the symbols 0–9 and A–F. Each digit represents exactly 4 bits, so it is used as a compact way to write binary.
 
 ---
 

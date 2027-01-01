@@ -39,7 +39,9 @@ Mereka tidak berbagi data, tetapi kedua angka biasanya ada di cache line yang sa
 ## Definisi (untuk interview)
 
 - **Cache coherence** adalah jaminan bahwa semua core melihat nilai yang konsisten untuk satu lokasi memori, walaupun masing-masing punya cache sendiri. Contoh protokolnya MESI.
+  - *English:* **Cache coherence** is the guarantee that all cores see a consistent value for a memory location, even though each has its own cache. MESI is an example protocol.
 - **False sharing** adalah penurunan kecepatan karena beberapa core mengubah data berbeda yang berada di cache line yang sama.
+  - *English:* **False sharing** is a slowdown caused by several cores modifying different data that sits on the same cache line.
 
 ---
 

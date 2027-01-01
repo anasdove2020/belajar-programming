@@ -25,8 +25,11 @@ Jadi setiap program tidak perlu mengurus semuanya sendiri. Program cukup meminta
 ## Definisi (untuk interview)
 
 - **Hardware** adalah komponen fisik sebuah komputer.
+  - *English:* **Hardware** is the physical components of a computer.
 - **Software** adalah kumpulan program dan data yang memberi tahu hardware apa yang harus dikerjakan.
+  - *English:* **Software** is the set of programs and data that tells the hardware what to do.
 - **Sistem operasi** (*operating system*) adalah software yang mengelola hardware dan menyediakan layanan untuk program lain.
+  - *English:* An **operating system** is software that manages the hardware and provides services to other programs.
 
 ---
 

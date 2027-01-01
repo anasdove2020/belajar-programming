@@ -32,8 +32,11 @@ Itulah kenapa ketikan yang belum disimpan bisa hilang saat komputer mati. Ketika
 ## Definisi (untuk interview)
 
 - **CPU** (*Central Processing Unit*) adalah komponen yang menjalankan instruksi program.
+  - *English:* The **CPU** (Central Processing Unit) is the component that executes program instructions.
 - **RAM** (*Random Access Memory*) adalah memori utama yang menyimpan data dan instruksi yang sedang dipakai. Sifatnya *volatile*, yaitu isinya hilang saat listrik mati.
+  - *English:* **RAM** (Random Access Memory) is the main memory that holds the data and instructions currently in use. It is volatile, meaning its contents are lost when power is off.
 - **Storage** (disk) adalah penyimpanan *non-volatile*, yaitu datanya tetap ada tanpa listrik.
+  - *English:* **Storage** is non-volatile memory, meaning it keeps data without power.
 
 ---
 

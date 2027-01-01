@@ -129,6 +129,7 @@ Contoh ini disederhanakan. Di komputer asli, stack biasanya bertambah ke arah ad
 ## Definisi (untuk interview)
 
 - **Stack pointer** adalah register CPU yang menyimpan address puncak stack. Alokasi dan pembebasan di stack dilakukan dengan menggeser nilainya.
+  - *English:* The **stack pointer** is a CPU register that holds the address of the top of the stack. Stack space is allocated and freed by moving its value.
 
 ---
 

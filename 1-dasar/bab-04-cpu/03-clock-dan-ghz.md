@@ -32,7 +32,9 @@ Jadi GHz lebih besar **belum tentu** lebih cepat, kalau jenis CPU-nya berbeda.
 ## Definisi (untuk interview)
 
 - **Clock** adalah sinyal berkala yang menyelaraskan kerja rangkaian di dalam CPU.
+  - *English:* The **clock** is a periodic signal that synchronizes the circuits inside the CPU.
 - **Clock speed** adalah jumlah siklus clock per detik. 1 GHz berarti satu miliar siklus per detik. Ini bukan satu-satunya penentu kecepatan, karena jumlah instruksi per siklus juga berpengaruh.
+  - *English:* **Clock speed** is the number of clock cycles per second. 1 GHz means one billion cycles per second. It is not the only factor in performance, because the number of instructions per cycle also matters.
 
 ---
 

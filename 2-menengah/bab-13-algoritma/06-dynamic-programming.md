@@ -58,7 +58,9 @@ Keduanya O(n).
 ## Definisi (untuk interview)
 
 - **Dynamic programming** adalah teknik menyelesaikan masalah dengan memecahnya menjadi submasalah yang berulang, lalu menyimpan hasilnya agar tidak dihitung lagi.
+  - *English:* **Dynamic programming** is a technique that solves a problem by breaking it into overlapping subproblems and storing their results to avoid recomputation.
 - **Memoization** adalah menyimpan hasil pemanggilan (*top-down*). **Tabulation** adalah mengisi tabel dari submasalah terkecil (*bottom-up*).
+  - *English:* **Memoization** caches the results of calls (top-down). **Tabulation** fills a table starting from the smallest subproblems (bottom-up).
 
 ---
 

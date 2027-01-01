@@ -30,6 +30,7 @@ Di laptop biasa, hal ini umumnya tidak perlu dipikirkan.
 ## Definisi (untuk interview)
 
 - **NUMA** (*Non-Uniform Memory Access*) adalah arsitektur multiprosesor yang waktu akses memorinya bergantung pada letak memori terhadap prosesor. Memori lokal lebih cepat daripada memori milik prosesor lain.
+  - *English:* **NUMA** (Non-Uniform Memory Access) is a multiprocessor architecture in which memory access time depends on where the memory is relative to the processor. Local memory is faster than memory attached to another processor.
 
 ---
 

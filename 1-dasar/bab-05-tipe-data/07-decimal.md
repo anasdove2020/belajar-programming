@@ -59,6 +59,7 @@ Huruf `m` memberi tahu compiler bahwa ini `decimal`. Di kode, koma ditulis denga
 ## Definisi (untuk interview)
 
 - **decimal** adalah tipe data C# berukuran 128 bit yang menyimpan angka dalam basis 10, dengan ketelitian 28–29 digit. Cocok untuk uang, karena pecahan desimal seperti 0,1 tersimpan tepat.
+  - *English:* **decimal** is a 128-bit C# data type that stores numbers in base 10 with 28–29 digits of precision. It is suitable for money because decimal fractions such as 0.1 are stored exactly.
 
 ---
 

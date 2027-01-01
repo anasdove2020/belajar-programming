@@ -45,7 +45,9 @@ record Siswa(string Nama, int Umur);
 ## Definisi (untuk interview)
 
 - **JSON** (*JavaScript Object Notation*) adalah format teks untuk pertukaran data, berisi pasangan nama-nilai dan daftar.
+  - *English:* **JSON** (JavaScript Object Notation) is a text format for exchanging data, made of name-value pairs and lists.
 - **Serialization** adalah mengubah object menjadi format yang bisa disimpan atau dikirim. **Deserialization** adalah kebalikannya.
+  - *English:* **Serialization** converts an object into a format that can be stored or transmitted. **Deserialization** is the reverse.
 
 ---
 

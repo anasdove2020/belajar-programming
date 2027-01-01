@@ -58,7 +58,9 @@ Menambah hewan baru cukup dengan membuat class baru. Perulangan di atas **tidak 
 ## Definisi (untuk interview)
 
 - **Polymorphism** adalah prinsip OOP yang memungkinkan object dari tipe berbeda dipakai lewat tipe yang sama, dengan perilakunya masing-masing.
+  - *English:* **Polymorphism** is an OOP principle that lets objects of different types be used through the same type, each with its own behavior.
 - **Overriding** adalah mengganti isi method `virtual` atau `abstract` di class turunan (ditentukan saat program berjalan). **Overloading** adalah beberapa method bernama sama dengan parameter berbeda (ditentukan saat kompilasi).
+  - *English:* **Overriding** replaces a `virtual` or `abstract` method in a derived class (resolved at run time). **Overloading** is having several methods with the same name but different parameters (resolved at compile time).
 
 ---
 

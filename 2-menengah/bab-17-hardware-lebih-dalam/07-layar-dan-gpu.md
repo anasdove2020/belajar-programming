@@ -34,7 +34,9 @@ Hitungan setiap pixel itu mudah dan mirip. Cocok dikerjakan bersamaan oleh banya
 ## Definisi (untuk interview)
 
 - **Pixel** adalah elemen terkecil dari sebuah gambar digital.
+  - *English:* A **pixel** is the smallest element of a digital image.
 - **GPU** (*Graphics Processing Unit*) adalah prosesor dengan banyak unit hitung paralel, awalnya untuk mengolah grafis.
+  - *English:* A **GPU** (Graphics Processing Unit) is a processor with many parallel compute units, originally designed for graphics.
 
 ---
 

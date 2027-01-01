@@ -37,6 +37,7 @@ CPU sekarang punya **miliaran** transistor di chip seukuran kuku. Dulu, saklarny
 ## Definisi (untuk interview)
 
 - **Transistor** adalah komponen semikonduktor yang dapat berfungsi sebagai saklar atau penguat sinyal listrik. Di rangkaian digital, transistor dipakai sebagai saklar.
+  - *English:* A **transistor** is a semiconductor component that can act as a switch or an amplifier for electrical signals. Digital circuits use it as a switch.
 
 ---
 

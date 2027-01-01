@@ -52,7 +52,9 @@ Console.WriteLine((2 + 3) * 4);    // 20
 ## Definisi (untuk interview)
 
 - **Operator** adalah simbol yang melakukan operasi pada satu atau lebih value (*operand*).
+  - *English:* An **operator** is a symbol that performs an operation on one or more values (operands).
 - **Modulo** (`%`) adalah operator yang menghasilkan sisa pembagian.
+  - *English:* **Modulo** (`%`) is an operator that returns the remainder of a division.
 
 ---
 

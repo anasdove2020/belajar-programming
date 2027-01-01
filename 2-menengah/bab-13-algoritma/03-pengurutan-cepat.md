@@ -67,8 +67,11 @@ Pilih satu angka sebagai **pivot**. Yang lebih kecil ke kiri, yang lebih besar k
 ## Definisi (untuk interview)
 
 - **Divide and conquer** adalah teknik memecah masalah menjadi bagian kecil, menyelesaikannya, lalu menggabungkan hasilnya.
+  - *English:* **Divide and conquer** is a technique that splits a problem into smaller parts, solves them, and combines the results.
 - **Merge sort** membagi dua data, mengurutkan keduanya, lalu menggabungkannya, selalu O(n log n).
+  - *English:* **Merge sort** splits the data in half, sorts both halves, and merges them. It is always O(n log n).
 - **Quick sort** membagi data berdasarkan pivot, rata-rata O(n log n) dan terburuk O(n²).
+  - *English:* **Quick sort** partitions the data around a pivot. It is O(n log n) on average and O(n²) in the worst case.
 
 ---
 

@@ -52,7 +52,9 @@ Console.WriteLine(besar.Count());     // 2, bukan 1
 ## Definisi (untuk interview)
 
 - **LINQ** (*Language Integrated Query*) adalah fitur C# untuk menulis query terhadap kumpulan data langsung di dalam bahasa.
+  - *English:* **LINQ** (Language Integrated Query) is a C# feature for writing queries over collections of data directly in the language.
 - **Deferred execution** adalah perilaku ketika query baru dijalankan saat hasilnya dibaca, bukan saat query ditulis.
+  - *English:* **Deferred execution** means a query runs when its results are read, not when it is written.
 
 ---
 

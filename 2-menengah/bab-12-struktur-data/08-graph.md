@@ -46,6 +46,7 @@ Karena ada jalur memutar (A, B, D, C, A), catat node yang sudah dikunjungi. Kala
 ## Definisi (untuk interview)
 
 - **Graph** adalah struktur data yang terdiri dari vertex (node) dan edge (hubungan antar node). Edge-nya bisa berarah atau tidak, dan bisa punya bobot.
+  - *English:* A **graph** is a data structure made of vertices (nodes) and edges (connections between them). Edges can be directed or undirected, and can have weights.
 
 ---
 

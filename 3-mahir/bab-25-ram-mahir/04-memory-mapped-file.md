@@ -42,6 +42,7 @@ Kekurangannya, kesalahan disk muncul di tengah kode yang terlihat seperti membac
 ## Definisi (untuk interview)
 
 - **Memory-mapped file** adalah file yang dipetakan ke ruang address virtual sebuah process, sehingga bisa dibaca dan ditulis seperti memori biasa.
+  - *English:* A **memory-mapped file** is a file mapped into a process's virtual address space, so it can be read and written like ordinary memory.
 
 ---
 

@@ -54,6 +54,7 @@ Dalam praktik, `List` hampir selalu lebih cepat, karena data yang berjejer lebih
 ## Definisi (untuk interview)
 
 - **Linked list** adalah struktur data yang terdiri dari node, dan setiap node berisi data serta reference ke node berikutnya. Menyisipkan di node yang sudah diketahui O(1), sedangkan mencari O(n).
+  - *English:* A **linked list** is a data structure made of nodes, where each node contains data and a reference to the next node. Inserting at a known node is O(1), while searching is O(n).
 
 ---
 

@@ -48,6 +48,7 @@ Array lama dibersihkan garbage collector. Ini cara yang sama dengan `x = new int
 ## Definisi (untuk interview)
 
 - **List** (*dynamic array*) adalah struktur data berbasis array yang ukurannya bisa bertambah otomatis. Akses index O(1), menambah di akhir O(1) secara *amortized*, dan menyisipkan di tengah O(n).
+  - *English:* A **list** (dynamic array) is an array-based data structure that grows automatically. Index access is O(1), adding at the end is amortized O(1), and inserting in the middle is O(n).
 
 ---
 

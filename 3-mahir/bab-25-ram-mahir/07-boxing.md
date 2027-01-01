@@ -49,7 +49,9 @@ long x = (long)o;      // error: isinya int, bukan long
 ## Definisi (untuk interview)
 
 - **Boxing** adalah konversi value type menjadi `object` atau interface, dengan membungkusnya dalam object baru di heap.
+  - *English:* **Boxing** is converting a value type to `object` or an interface by wrapping it in a new object on the heap.
 - **Unboxing** adalah mengambil kembali value type dari object itu dengan cast eksplisit.
+  - *English:* **Unboxing** is extracting the value type from that object with an explicit cast.
 
 ---
 

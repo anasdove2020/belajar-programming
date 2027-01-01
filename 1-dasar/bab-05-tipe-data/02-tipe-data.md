@@ -49,6 +49,7 @@ Selain `string`, ukurannya **selalu tetap**. `int` tetap 4 byte walaupun isinya 
 ## Definisi (untuk interview)
 
 - **Tipe data** (*data type*) adalah penggolongan data yang menentukan value apa yang bisa disimpan, berapa ukurannya, dan operasi apa yang boleh dilakukan.
+  - *English:* A **data type** is a classification of data that determines which values can be stored, how much space they take, and which operations are allowed.
 
 ---
 

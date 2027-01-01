@@ -56,6 +56,7 @@ Di bahasa C, programmer harus membersihkan sendiri. Kalau lupa, memori terpakai 
 ## Definisi (untuk interview)
 
 - **Garbage collector** (GC) adalah mekanisme manajemen memori otomatis yang membebaskan object di heap yang sudah tidak bisa dijangkau (*unreachable*) oleh program.
+  - *English:* The **garbage collector** (GC) is an automatic memory management mechanism that frees heap objects that are no longer reachable by the program.
 
 ---
 

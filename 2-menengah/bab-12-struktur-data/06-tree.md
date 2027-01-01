@@ -71,7 +71,9 @@ Kalau data dimasukkan sudah terurut (1, 2, 3, 4), tree menjadi garis lurus dan p
 ## Definisi (untuk interview)
 
 - **Tree** adalah struktur data bertingkat yang terdiri dari node, dengan satu root dan tanpa siklus.
+  - *English:* A **tree** is a hierarchical data structure made of nodes, with a single root and no cycles.
 - **Binary search tree** adalah binary tree dengan aturan: semua nilai di kiri lebih kecil dan semua nilai di kanan lebih besar dari node-nya. Pencarian O(log n) jika seimbang, terburuk O(n).
+  - *English:* A **binary search tree** is a binary tree in which all values on the left are smaller and all values on the right are larger than the node. Search is O(log n) when balanced and O(n) in the worst case.
 
 ---
 

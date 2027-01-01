@@ -49,6 +49,7 @@ Hanya kalau kalimat "**X adalah Y**" benar.
 ## Definisi (untuk interview)
 
 - **Inheritance** adalah prinsip OOP yang membuat sebuah class (*derived class*) mewarisi anggota dari class lain (*base class*). Hubungannya disebut *is-a*.
+  - *English:* **Inheritance** is an OOP principle in which a class (the derived class) inherits members from another class (the base class). It models an "is-a" relationship.
 
 ---
 

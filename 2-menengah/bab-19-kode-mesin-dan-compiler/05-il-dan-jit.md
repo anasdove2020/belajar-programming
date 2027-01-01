@@ -50,8 +50,11 @@ Pilihan lain: semuanya langsung menjadi kode mesin saat publish. Mulainya lebih 
 ## Definisi (untuk interview)
 
 - **IL** (*Intermediate Language*, juga disebut CIL) adalah kode perantara hasil compiler C# yang tidak bergantung pada jenis CPU.
+  - *English:* **IL** (Intermediate Language, also called CIL) is the CPU-independent intermediate code produced by the C# compiler.
 - **JIT compiler** (*Just-In-Time*) adalah compiler yang menerjemahkan IL menjadi kode mesin saat program berjalan.
+  - *English:* A **JIT compiler** (Just-In-Time) translates IL into machine code while the program is running.
 - **AOT** (*Ahead-Of-Time*) adalah menerjemahkan ke kode mesin sebelum program dijalankan.
+  - *English:* **AOT** (Ahead-Of-Time) compilation translates code into machine code before the program runs.
 
 ---
 

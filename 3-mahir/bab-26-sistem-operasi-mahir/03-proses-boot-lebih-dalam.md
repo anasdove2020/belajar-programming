@@ -31,8 +31,11 @@ Dengan **Secure Boot**, setiap tahap memeriksa **tanda tangan digital** tahap be
 ## Definisi (untuk interview)
 
 - **UEFI** (*Unified Extensible Firmware Interface*) adalah standar antarmuka antara firmware dan sistem operasi, pengganti BIOS.
+  - *English:* **UEFI** (Unified Extensible Firmware Interface) is a standard interface between the firmware and the operating system, and the successor to BIOS.
 - **Bootloader** adalah program kecil yang memuat kernel ke memori.
+  - *English:* A **bootloader** is a small program that loads the kernel into memory.
 - **Secure Boot** adalah fitur UEFI yang hanya menjalankan software boot dengan tanda tangan digital tepercaya.
+  - *English:* **Secure Boot** is a UEFI feature that only runs boot software with a trusted digital signature.
 
 ---
 

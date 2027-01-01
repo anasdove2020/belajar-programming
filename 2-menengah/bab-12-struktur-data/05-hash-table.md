@@ -44,7 +44,9 @@ Console.WriteLine(pernah.Add(4));     // False, sudah ada
 ## Definisi (untuk interview)
 
 - **Hash table** adalah struktur data pasangan key-value yang memakai hash function untuk menentukan tempat penyimpanan. Pencarian rata-rata O(1), terburuk O(n).
+  - *English:* A **hash table** is a key-value data structure that uses a hash function to decide where to store each entry. Lookup is O(1) on average and O(n) in the worst case.
 - **Collision** adalah keadaan ketika dua key berbeda mendapat tempat yang sama.
+  - *English:* A **collision** occurs when two different keys are mapped to the same slot.
 
 ---
 

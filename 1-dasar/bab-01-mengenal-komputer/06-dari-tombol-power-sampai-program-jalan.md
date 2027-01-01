@@ -31,7 +31,9 @@ Jadi program punya dua keadaan: **diam** di disk, dan **berjalan** di RAM.
 ## Definisi (untuk interview)
 
 - **Booting** adalah proses menyalakan komputer, dari inisialisasi hardware oleh firmware sampai sistem operasi dimuat ke RAM dan siap dipakai.
+  - *English:* **Booting** is the process of starting a computer, from hardware initialization by the firmware until the operating system is loaded into RAM and ready to use.
 - **Firmware** adalah software yang tersimpan di memori non-volatile pada hardware dan mengendalikan fungsi dasarnya.
+  - *English:* **Firmware** is software stored in non-volatile memory on a hardware device that controls its basic functions.
 
 ---
 

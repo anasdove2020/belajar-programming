@@ -59,7 +59,9 @@ Tidak menghitung ulang dari awal, cukup menambah satu dan mengurangi satu.
 ## Definisi (untuk interview)
 
 - **Two pointers** adalah teknik memakai dua index yang bergerak menurut aturan tertentu untuk menghindari perulangan bersarang.
+  - *English:* **Two pointers** is a technique that uses two indexes moving according to a rule, to avoid nested loops.
 - **Sliding window** adalah teknik mempertahankan satu rentang elemen berurutan yang digeser sepanjang data, tanpa menghitung ulang dari awal.
+  - *English:* **Sliding window** is a technique that maintains a contiguous range of elements and moves it across the data without recalculating from scratch.
 
 ---
 

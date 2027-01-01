@@ -61,6 +61,7 @@ class Anjing : Hewan { public override string Suara() { return "Guk"; } }
 ## Definisi (untuk interview)
 
 - **Design pattern** adalah solusi umum yang bisa dipakai ulang untuk masalah desain software yang sering muncul. Kelompok klasiknya tiga: *creational*, *structural*, dan *behavioral*.
+  - *English:* A **design pattern** is a general, reusable solution to a common software design problem. The three classic groups are creational, structural, and behavioral.
 
 ---
 

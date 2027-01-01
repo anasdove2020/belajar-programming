@@ -55,8 +55,11 @@ x64 cukup ketat menjaga urutan, sedangkan ARM lebih longgar. Jadi kode yang sala
 ## Definisi (untuk interview)
 
 - **Atomic operation** adalah operasi yang terlihat terjadi sekaligus, tanpa keadaan setengah jadi yang bisa dilihat thread lain.
+  - *English:* An **atomic operation** appears to happen all at once, with no partial state visible to other threads.
 - **Memory ordering** adalah aturan tentang urutan operasi memori yang boleh terlihat oleh thread lain.
+  - *English:* **Memory ordering** is the set of rules about the order in which memory operations may become visible to other threads.
 - **Memory barrier** adalah instruksi yang membatasi penukaran urutan operasi memori.
+  - *English:* A **memory barrier** is an instruction that restricts the reordering of memory operations.
 
 ---
 

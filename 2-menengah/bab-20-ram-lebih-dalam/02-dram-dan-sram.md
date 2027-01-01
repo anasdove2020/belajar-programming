@@ -28,7 +28,9 @@ Jadi dipakai gabungan: **sedikit SRAM yang cepat** di dekat CPU, dan **banyak DR
 ## Definisi (untuk interview)
 
 - **DRAM** (*Dynamic RAM*) menyimpan bit di kapasitor dan perlu refresh. Padat dan murah, sehingga dipakai untuk memori utama.
+  - *English:* **DRAM** (Dynamic RAM) stores bits in capacitors and needs refreshing. It is dense and cheap, so it is used for main memory.
 - **SRAM** (*Static RAM*) menyimpan bit di rangkaian flip-flop dan tidak perlu refresh. Lebih cepat tetapi lebih mahal, sehingga dipakai untuk cache.
+  - *English:* **SRAM** (Static RAM) stores bits in flip-flop circuits and does not need refreshing. It is faster but more expensive, so it is used for caches.
 
 ---
 

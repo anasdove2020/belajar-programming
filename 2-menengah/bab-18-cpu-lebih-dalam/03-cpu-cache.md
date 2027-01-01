@@ -46,7 +46,9 @@ for (int j = 0; j < n; j++)
 ## Definisi (untuk interview)
 
 - **CPU cache** adalah memori kecil dan cepat di dalam prosesor yang menyimpan salinan data dari RAM yang sering atau baru dipakai. Biasanya bertingkat: L1, L2, L3.
+  - *English:* A **CPU cache** is small, fast memory inside the processor that stores copies of frequently or recently used data from RAM. It usually has several levels: L1, L2, and L3.
 - **Locality of reference** adalah kecenderungan program memakai ulang data yang sama (*temporal*) atau data yang berdekatan (*spatial*).
+  - *English:* **Locality of reference** is the tendency of programs to reuse the same data (temporal locality) or nearby data (spatial locality).
 
 ---
 

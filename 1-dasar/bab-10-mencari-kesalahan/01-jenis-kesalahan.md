@@ -36,8 +36,11 @@ Console.WriteLine(rata);         // 3, seharusnya 3.5
 ## Definisi (untuk interview)
 
 - **Compile-time error** adalah kesalahan yang ditemukan compiler sebelum program berjalan.
+  - *English:* A **compile-time error** is an error found by the compiler before the program runs.
 - **Runtime error** adalah kesalahan yang terjadi saat program berjalan.
+  - *English:* A **runtime error** is an error that occurs while the program is running.
 - **Logic error** adalah kesalahan ketika program berjalan tanpa error, tetapi hasilnya salah.
+  - *English:* A **logic error** is a mistake where the program runs without errors but produces the wrong result.
 
 ---
 

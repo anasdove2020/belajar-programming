@@ -33,7 +33,9 @@ Program tidak dijalankan. Perbaiki dulu error-nya. Ini menguntungkan, karena ban
 ## Definisi (untuk interview)
 
 - **Build** adalah proses mengubah source code menjadi hasil yang siap dijalankan, termasuk kompilasi dan pengumpulan dependency.
+  - *English:* A **build** is the process of turning source code into a runnable result, including compilation and gathering dependencies.
 - **Runtime** adalah lingkungan yang menjalankan program. Di .NET namanya CLR (*Common Language Runtime*), yang mengurus antara lain JIT dan garbage collector.
+  - *English:* A **runtime** is the environment that executes a program. In .NET, it is the CLR (Common Language Runtime), which handles JIT compilation and garbage collection, among other things.
 
 ---
 

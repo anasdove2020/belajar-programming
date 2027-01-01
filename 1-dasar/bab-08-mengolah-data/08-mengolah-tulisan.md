@@ -51,7 +51,9 @@ Console.WriteLine(teks.ToString());     // 012
 ## Definisi (untuk interview)
 
 - **String manipulation** adalah pengolahan teks, misalnya memotong, menggabung, mencari, atau mengganti.
+  - *English:* **String manipulation** is the processing of text, such as splitting, joining, searching, or replacing.
 - **StringBuilder** adalah class .NET untuk menyusun teks secara mutable, sehingga tidak membuat string baru di setiap perubahan.
+  - *English:* **StringBuilder** is a mutable .NET class for building text without creating a new string for every change.
 
 ---
 

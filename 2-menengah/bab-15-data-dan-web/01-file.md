@@ -47,7 +47,9 @@ foreach (string b in File.ReadLines("besar.txt"))
 ## Definisi (untuk interview)
 
 - **File I/O** adalah operasi membaca dan menulis data ke file.
+  - *English:* **File I/O** is the reading and writing of data to files.
 - **Stream** adalah abstraksi untuk membaca atau menulis data secara bertahap, tanpa memuat semuanya ke memori.
+  - *English:* A **stream** is an abstraction for reading or writing data gradually, without loading all of it into memory.
 
 ---
 

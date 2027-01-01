@@ -35,7 +35,9 @@ Ini berbahaya: isi memori yang tidak boleh kamu tulis bisa berubah tanpa pernah 
 ## Definisi (untuk interview)
 
 - **ECC memory** (*Error-Correcting Code*) adalah memori dengan bit tambahan untuk mendeteksi dan memperbaiki kesalahan data, umumnya memperbaiki satu bit dan mendeteksi dua bit.
+  - *English:* **ECC memory** (Error-Correcting Code) is memory with extra bits for detecting and correcting data errors, typically correcting one-bit errors and detecting two-bit errors.
 - **Rowhammer** adalah kelemahan DRAM ketika akses berulang pada satu baris dapat membalik bit di baris yang berdekatan.
+  - *English:* **Rowhammer** is a DRAM vulnerability in which repeatedly accessing one row can flip bits in nearby rows.
 
 ---
 

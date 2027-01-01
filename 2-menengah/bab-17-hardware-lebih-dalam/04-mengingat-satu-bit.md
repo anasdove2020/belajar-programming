@@ -43,7 +43,9 @@ Karena yang menjaga isinya adalah listrik yang berputar tadi. Tidak ada listrik,
 ## Definisi (untuk interview)
 
 - **Flip-flop** adalah rangkaian dengan dua keadaan stabil yang menyimpan satu bit dan berubah mengikuti sinyal clock. **Latch** serupa, tetapi berubah selama sinyal pengaktifnya menyala.
+  - *English:* A **flip-flop** is a circuit with two stable states that stores one bit and changes on a clock signal. A **latch** is similar, but it can change for as long as its enable signal is active.
 - **Sequential logic** adalah rangkaian yang output-nya bergantung pada input sekarang dan keadaan sebelumnya.
+  - *English:* **Sequential logic** is a circuit whose output depends on both the current inputs and the previous state.
 
 ---
 

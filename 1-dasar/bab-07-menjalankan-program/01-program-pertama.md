@@ -58,7 +58,9 @@ Di layar muncul `Halo`.
 ## Definisi (untuk interview)
 
 - **Console application** adalah program yang berinteraksi dengan pengguna lewat teks di terminal.
+  - *English:* A **console application** is a program that interacts with the user through text in a terminal.
 - **Entry point** adalah titik awal program dijalankan. Di C#, entry point-nya method `Main`, yang dibuat otomatis oleh compiler jika memakai *top-level statements*.
+  - *English:* The **entry point** is where a program starts executing. In C#, it is the `Main` method, which the compiler generates when you use top-level statements.
 
 ---
 

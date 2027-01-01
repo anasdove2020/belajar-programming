@@ -67,7 +67,9 @@ public decimal Saldo { get; private set; }  // diubah hanya dari dalam
 ## Definisi (untuk interview)
 
 - **Encapsulation** adalah prinsip OOP yang menyatukan data dan perilaku dalam satu unit, serta membatasi akses langsung ke data di dalamnya.
+  - *English:* **Encapsulation** is an OOP principle that bundles data and behavior into one unit and restricts direct access to its internal data.
 - **Access modifier** adalah kata kunci yang menentukan siapa yang boleh mengakses sebuah anggota, misalnya `public`, `private`, dan `protected`.
+  - *English:* An **access modifier** is a keyword that controls who can access a member, such as `public`, `private`, and `protected`.
 
 ---
 

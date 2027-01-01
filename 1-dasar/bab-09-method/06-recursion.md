@@ -48,7 +48,9 @@ Kalau tidak, terjadi [stack overflow](../bab-06-memori-program/15-stack-overflow
 ## Definisi (untuk interview)
 
 - **Recursion** adalah teknik ketika sebuah method memanggil dirinya sendiri untuk menyelesaikan versi masalah yang lebih kecil.
+  - *English:* **Recursion** is a technique in which a method calls itself to solve a smaller version of the same problem.
 - **Base case** adalah kondisi yang menghentikan recursion.
+  - *English:* A **base case** is the condition that stops the recursion.
 
 ---
 

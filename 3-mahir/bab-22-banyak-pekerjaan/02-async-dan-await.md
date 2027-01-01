@@ -48,8 +48,11 @@ Console.WriteLine(jam.ElapsedMilliseconds < 550);     // True, bukan 600
 ## Definisi (untuk interview)
 
 - **Asynchronous programming** adalah cara menulis program supaya operasi yang menunggu, misalnya jaringan, tidak menahan thread.
+  - *English:* **Asynchronous programming** is a way of writing programs so that waiting operations, such as network calls, do not block a thread.
 - **async/await** adalah fitur C# yang membuat method bisa berhenti sementara di `await` dan dilanjutkan saat operasinya selesai.
+  - *English:* **async/await** is a C# feature that lets a method pause at an `await` and resume when the operation completes.
 - **Concurrency** adalah menangani banyak tugas dalam rentang waktu yang sama. **Parallelism** adalah mengerjakan banyak tugas tepat bersamaan.
+  - *English:* **Concurrency** is dealing with many tasks over the same period of time. **Parallelism** is executing many tasks at exactly the same time.
 
 ---
 
