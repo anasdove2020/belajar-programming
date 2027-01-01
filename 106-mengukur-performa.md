@@ -1,0 +1,60 @@
+# 106. Mengukur Performa
+
+Jangan menebak bagian mana yang lambat. **Ukur.**
+
+## Cara sederhana
+
+```csharp
+var jam = System.Diagnostics.Stopwatch.StartNew();
+Kerjakan();
+Console.WriteLine($"{jam.ElapsedMilliseconds} ms");
+```
+
+Cukup untuk gambaran kasar. Tetapi hasilnya berubah-ubah, karena ada JIT, cache, garbage collector, dan program lain.
+
+## Benchmark: membandingkan dua cara
+
+Pakai paket **BenchmarkDotNet**. Kodenya dijalankan berkali-kali, lalu dihitung rata-ratanya.
+
+```csharp
+[MemoryDiagnoser]
+public class Uji
+{
+    [Benchmark]
+    public string Sambung()
+    {
+        string s = "";
+        for (int i = 0; i < 1000; i++) s += "a";
+        return s;
+    }
+
+    [Benchmark]
+    public string Builder()
+    {
+        var sb = new System.Text.StringBuilder();
+        for (int i = 0; i < 1000; i++) sb.Append('a');
+        return sb.ToString();
+    }
+}
+```
+
+Jalankan dalam mode **Release**: `dotnet run -c Release`. Mode Debug tidak dioptimalkan, jadi hasilnya menyesatkan.
+
+## Profiler: mencari bagian yang lambat
+
+Profiler menunjukkan method mana yang memakan waktu atau memori paling banyak. Visual Studio punya, dan ada juga `dotnet-trace` dan `dotnet-counters`.
+
+## Urutan yang benar
+
+1. Pastikan program benar dulu.
+2. Ukur dengan profiler dan temukan bagian terlambat.
+3. Perbaiki **satu** hal.
+4. Ukur lagi. Kalau tidak membaik, kembalikan.
+
+## Yang perlu diingat
+
+- Mengganti O(n²) menjadi O(n) biasanya jauh lebih berarti daripada menghemat detail kecil.
+
+---
+
+[Sebelumnya](105-span.md) | [Daftar isi](daftar-isi.md) | [Berikutnya](107-il-dan-jit.md)
