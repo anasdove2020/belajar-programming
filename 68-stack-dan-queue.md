@@ -1,0 +1,39 @@
+# 68. Stack dan Queue
+
+Dua struktur data yang membatasi urutan keluar masuk.
+
+|&emsp;&emsp; | Aturan&emsp;&emsp; | Ibaratnya |
+|:---|:---|:---|
+| **Stack** | terakhir masuk, pertama keluar | tumpukan piring |
+| **Queue** | pertama masuk, pertama keluar | antrean kasir |
+
+```csharp
+Stack<int> s = new Stack<int>();
+s.Push(1);
+s.Push(2);
+Console.WriteLine(s.Pop());         // 2
+
+Queue<int> q = new Queue<int>();
+q.Enqueue(1);
+q.Enqueue(2);
+Console.WriteLine(q.Dequeue());     // 1
+```
+
+Semua perintah ini O(1).
+
+## Dipakai untuk apa?
+
+- **Stack:** tombol undo, tombol kembali di browser, memeriksa pasangan kurung.
+- **Queue:** antrean cetak, tugas yang dikerjakan berurutan.
+
+## Hubungannya dengan stack di memori
+
+Aturannya sama. Method yang terakhir dipanggil adalah yang pertama selesai. Bedanya, stack di memori diatur CPU dan compiler, sedangkan `Stack<T>` adalah object biasa di heap.
+
+## Yang perlu diingat
+
+- Stack: `Push` dan `Pop`. Queue: `Enqueue` dan `Dequeue`.
+
+---
+
+[Sebelumnya](67-linked-list.md) | [Daftar isi](daftar-isi.md) | [Berikutnya](69-hash-table.md)

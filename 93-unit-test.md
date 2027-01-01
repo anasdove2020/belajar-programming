@@ -1,0 +1,66 @@
+# 93. Unit Test
+
+**Unit test** adalah kode yang memeriksa kode lain secara otomatis.
+
+## Kenapa perlu?
+
+Setiap kali kode diubah, bagian yang tadinya benar bisa rusak. Memeriksa semuanya dengan tangan itu lama dan mudah terlewat.
+
+## Contoh dengan xUnit
+
+```
+dotnet new xunit -o Sekolah.Tests
+```
+
+```csharp
+public class NilaiTests
+{
+    [Fact]
+    public void Nilai_80_lulus()
+    {
+        // siapkan
+        var s = new Siswa { Nilai = 80 };
+
+        // jalankan
+        bool hasil = s.Lulus();
+
+        // periksa
+        Assert.True(hasil);
+    }
+
+    [Theory]
+    [InlineData(70, true)]
+    [InlineData(69, false)]
+    public void Batas_lulus(int nilai, bool harapan)
+    {
+        var s = new Siswa { Nilai = nilai };
+        Assert.Equal(harapan, s.Lulus());
+    }
+}
+
+public class Siswa
+{
+    public int Nilai;
+    public bool Lulus() { return Nilai >= 70; }
+}
+```
+
+Jalankan dengan `dotnet test`.
+
+- `[Fact]`: satu pemeriksaan.
+- `[Theory]`: pemeriksaan yang sama dengan beberapa data.
+
+## Apa yang diuji?
+
+- Kasus biasa.
+- **Batasnya**: 69, 70. Kesalahan paling sering ada di sini.
+- Kasus aneh: kosong, `null`, minus.
+
+## Yang perlu diingat
+
+- Kalau menemukan bug, tulis test-nya dulu, baru perbaiki.
+- Test yang lulus tidak membuktikan tidak ada bug, hanya bahwa kasus yang diuji benar.
+
+---
+
+[Sebelumnya](92-kode-yang-rapi.md) | [Daftar isi](daftar-isi.md) | [Berikutnya](94-solid.md)

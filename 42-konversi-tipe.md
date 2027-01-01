@@ -1,0 +1,66 @@
+# 42. Konversi Tipe
+
+Memindahkan nilai dari satu tipe ke tipe lain.
+
+## Dari kecil ke besar: otomatis
+
+```csharp
+int a = 5;
+long b = a;
+double c = a;
+Console.WriteLine(b + c);     // 10
+```
+
+Aman, karena tempat tujuannya selalu cukup.
+
+## Dari besar ke kecil: harus diminta
+
+```csharp
+double a = 9.7;
+int b = (int)a;
+Console.WriteLine(b);         // 9
+```
+
+`(int)` disebut **cast**. Artinya: "saya tahu ada yang bisa hilang, lakukan saja". Bagian komanya dibuang, bukan dibulatkan. Untuk membulatkan, pakai `Math.Round`.
+
+Kalau nilainya tidak muat, hasilnya salah tanpa peringatan:
+
+```csharp
+int besar = 300;
+byte kecil = (byte)besar;
+Console.WriteLine(kecil);     // 44
+```
+
+300 = `00000001 00101100`. `byte` hanya mengambil 8 bit terakhir, yaitu `00101100` = 44.
+
+## Tulisan dan angka
+
+```csharp
+int a = int.Parse("25");      // tulisan ke angka
+string s = a.ToString();      // angka ke tulisan
+Console.WriteLine(a + 1);     // 26
+Console.WriteLine(s + 1);     // 251
+```
+
+`int.Parse("abc")` membuat program error. Untuk ketikan pengguna, `TryParse` lebih aman:
+
+```csharp
+if (int.TryParse("abc", out int hasil))
+{
+    Console.WriteLine(hasil);
+}
+else
+{
+    Console.WriteLine("bukan angka");
+}
+```
+
+## Yang perlu diingat
+
+- Kecil ke besar: otomatis. Besar ke kecil: pakai cast.
+- Cast `double` ke `int` membuang koma.
+- Untuk tulisan ke angka, pakai `Parse` atau `TryParse`, bukan cast.
+
+---
+
+[Sebelumnya](41-operator-hitung.md) | [Daftar isi](daftar-isi.md) | [Berikutnya](43-else-dan-switch.md)

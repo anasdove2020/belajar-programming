@@ -1,0 +1,42 @@
+# 51. Scope
+
+**Scope** adalah bagian kode tempat sebuah variable bisa dipakai. Biasanya dibatasi oleh `{ }`.
+
+```csharp
+if (true)
+{
+    int a = 1;
+    Console.WriteLine(a);     // boleh
+}
+Console.WriteLine(a);         // error: a tidak dikenal di sini
+```
+
+Aturannya: variable bisa dipakai di dalam `{ }` tempat ia dibuat, termasuk `{ }` yang lebih dalam.
+
+```csharp
+int total = 0;
+
+for (int i = 0; i < 3; i++)
+{
+    total += i;               // boleh, total dibuat di luar
+}
+
+Console.WriteLine(total);     // 3
+```
+
+`i` hanya ada di dalam perulangan. `total` dibuat di luar supaya masih bisa dipakai setelahnya.
+
+## Kenapa dibatasi?
+
+- Nama yang sama bisa dipakai di method lain tanpa bentrok.
+- Lebih mudah mencari siapa yang mengubah sebuah variable.
+- Tempatnya di stack bisa dilepas saat method selesai.
+
+## Yang perlu diingat
+
+- Buat variable sedekat mungkin dengan tempat memakainya.
+- Kalau hasilnya dibutuhkan setelah `{ }`, buat variable-nya di luar.
+
+---
+
+[Sebelumnya](50-return.md) | [Daftar isi](daftar-isi.md) | [Berikutnya](52-ref-dan-out.md)

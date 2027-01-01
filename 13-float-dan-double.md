@@ -1,0 +1,82 @@
+# 13. Float dan Double
+
+Nama `float` berasal dari *floating point*, artinya koma yang bisa berpindah.
+
+## Tiga bagian
+
+```
+Bagian            | float  | double
+------------------|--------|-------
+Tanda             | 1 bit  | 1 bit
+Geseran koma      | 8 bit  | 11 bit
+Angkanya          | 23 bit | 52 bit
+------------------|--------|-------
+Total             | 32 bit | 64 bit
+Geseran ditambah  | 127    | 1023
+```
+
+Cara kerja keduanya sama, hanya ukurannya yang berbeda.
+
+## Contoh lengkap: -9.625 menjadi float
+
+**1. Tentukan tanda.** Minus, jadi `1`. (Plus = 0.)
+
+**2. Ubah ke biner.** 9.625 = `1001.101`
+
+**3. Rapikan.** Geser koma sampai tersisa satu angka 1 di depannya:
+
+```
+1001.101  ->  1.001101     digeser ke kiri 3 kali
+```
+
+**4. Tambah geseran dengan 127.** 3 + 127 = 130 = `10000010`
+
+**5. Ambil yang di belakang koma setelah dirapikan**, lalu tambah 0 di **kanan** sampai 23 bit:
+
+```
+001101 00000000000000000
+```
+
+**6. Sambung, lalu pecah per 8 bit:**
+
+```
+1 | 10000010 | 00110100000000000000000
+
+11000001 00011010 00000000 00000000
+```
+
+## Kenapa begitu?
+
+- **Kenapa angka 1 di depan koma tidak disimpan?** Karena setelah dirapikan pasti selalu 1. CPU menambahkannya kembali saat membaca.
+- **Kenapa ditambah 127?** Supaya geseran minus pun tersimpan sebagai angka plus.
+- **Kenapa nolnya di kanan?** Karena ini angka di belakang koma. 0.5 sama dengan 0.500.
+
+## Arah geseran
+
+```
+Contoh | Dirapikan | Arah           | Geseran
+-------|-----------|----------------|--------
+101.1  | 1.011     | ke kiri 2 kali | 2
+0.1001 | 1.001     | ke kanan 1 kali| -1
+```
+
+## Jangkauan dan ketelitian
+
+```
+Tipe   | Terbesar      | Ketelitian
+-------|---------------|-----------------
+float  | 3,4 x 10^38   | sekitar 7 angka
+double | 1,8 x 10^308  | sekitar 15 angka
+```
+
+`float` bisa sangat besar walaupun hanya 4 byte, karena yang disimpan adalah angka depan dan geserannya, bukan semua digitnya. Akibatnya, sebagian angka terlewati. Contohnya, 16.777.217 tersimpan sebagai 16.777.216.
+
+## Yang perlu diingat
+
+- Bagiannya: tanda, geseran, angkanya.
+- Ambil 23 bit dari biner yang **sudah dirapikan**.
+- `double` adalah `float` dengan tempat lebih besar.
+
+---
+
+[Sebelumnya](12-pecahan-biner.md) | [Daftar isi](daftar-isi.md) | [Berikutnya](14-decimal.md)

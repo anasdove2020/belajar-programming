@@ -1,0 +1,56 @@
+# 88. C# dengan Database
+
+Program C# dan database adalah dua program yang berbeda. C# mengirim SQL, lalu database mengirim hasilnya.
+
+Contoh dengan **SQLite**, database kecil yang isinya hanya satu file. Pasang dulu paketnya:
+
+```
+dotnet add package Microsoft.Data.Sqlite
+```
+
+```csharp
+using Microsoft.Data.Sqlite;
+
+using var koneksi = new SqliteConnection("Data Source=sekolah.db");
+koneksi.Open();
+
+using var cmd = koneksi.CreateCommand();
+cmd.CommandText = "SELECT nama FROM siswa WHERE umur > @umur";
+cmd.Parameters.AddWithValue("@umur", 21);
+
+using var baca = cmd.ExecuteReader();
+while (baca.Read())
+{
+    Console.WriteLine(baca.GetString(0));
+}
+```
+
+`using` menutup koneksinya setelah selesai.
+
+## Jangan menyambung tulisan ke SQL
+
+```csharp
+// SALAH
+cmd.CommandText = "SELECT * FROM siswa WHERE nama = '" + ketikan + "'";
+```
+
+Kalau seseorang mengetik `' OR '1'='1`, syaratnya menjadi selalu benar dan semua data keluar. Ini disebut **SQL injection**. Selalu pakai parameter seperti `@umur`.
+
+## ORM
+
+**ORM** seperti Entity Framework Core mengubah baris tabel menjadi object, dan LINQ menjadi SQL:
+
+```csharp
+var hasil = db.Siswa.Where(s => s.Umur > 21).ToList();
+```
+
+Tetap pelajari SQL dulu, supaya tahu apa yang sebenarnya dikirim.
+
+## Yang perlu diingat
+
+- Buka, pakai, tutup.
+- Data dari pengguna selalu lewat parameter.
+
+---
+
+[Sebelumnya](87-database-dan-sql.md) | [Daftar isi](daftar-isi.md) | [Berikutnya](89-http-dan-api.md)
