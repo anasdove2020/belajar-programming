@@ -1,0 +1,45 @@
+# 2.1 Bit dan Byte
+
+## Kenapa hanya 0 dan 1?
+
+Komputer bekerja dengan **listrik**. Cara paling mudah memakai listrik adalah seperti lampu:
+
+| Lampu&emsp;&emsp; | Ditulis |
+|:---|:---|
+| mati | 0 |
+| nyala | 1 |
+
+Kenapa tidak 10 tingkat terang? Karena sulit dibedakan. Lampu "agak terang" dan "lumayan terang" mudah tertukar. Mati dan nyala hampir tidak mungkin tertukar.
+
+Satu lampu ini namanya **bit**. Isinya 0 atau 1.
+
+## Lebih banyak lampu, lebih banyak pola
+
+Satu lampu hanya punya 2 pola. Kalau ditambah satu lampu lagi, polanya menjadi dua kali lipat:
+
+| Jumlah lampu&emsp;&emsp; | Jumlah pola&emsp;&emsp; | Polanya |
+|:---|:---|:---|
+| 1 | 2 | 0, 1 |
+| 2 | 4 | 00, 01, 10, 11 |
+| 3 | 8 | 000 sampai 111 |
+| 8 | 256 | 00000000 sampai 11111111 |
+
+## Byte
+
+**8 bit = 1 byte.** Seperti 12 buah = 1 lusin. Hanya nama untuk satu kelompok.
+
+## Pola artinya apa?
+
+Tergantung **kesepakatan**. Seperti lampu lalu lintas: merah berarti berhenti karena semua orang sepakat begitu.
+
+Pola `01000001` bisa berarti angka 65, bisa juga huruf A. Komputer harus diberi tahu cara membacanya.
+
+## Yang perlu diingat
+
+- Bit = satu lampu, 0 atau 1.
+- Byte = 8 bit, punya 256 pola.
+- Pola baru punya arti kalau ada kesepakatan.
+
+---
+
+[Sebelumnya](../bab-01-mengenal-komputer/06-dari-tombol-power-sampai-program-jalan.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](02-bilangan-biner.md)

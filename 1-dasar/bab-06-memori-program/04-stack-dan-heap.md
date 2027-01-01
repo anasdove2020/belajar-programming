@@ -1,0 +1,59 @@
+# 6.4 Stack dan Heap
+
+> **Ibaratnya:** Stack seperti tumpukan piring: yang terakhir ditaruh, pertama diambil. Heap seperti gudang besar: barang ditaruh di mana saja yang cukup.
+
+**Stack** dan **heap** adalah dua area di RAM yang dipakai program. Memory location-nya sama saja, yang berbeda hanya cara memakainya.
+
+| &emsp;&emsp; | Stack&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Heap |
+|:---|:---|:---|
+| Isinya | variable di dalam method | isi array, isi string, object |
+| Ukuran datanya | sudah pasti | bebas |
+| Penempatan | berurutan, seperti tumpukan | di mana saja yang free |
+| Dibersihkan | langsung, saat method selesai | nanti, oleh garbage collector |
+
+## Contoh
+
+```csharp
+int umur = 4;
+int[] x = { 1, 2 };
+```
+
+| Yang disimpan&emsp;&emsp;&emsp;&emsp; | Area&emsp;&emsp; | Ukuran |
+|:---|:---|:---|
+| `umur`, isinya 4 | stack | 4 byte |
+| `x`, isinya address | stack | 8 byte |
+| Length, 1, dan 2 | heap | 12 byte |
+
+Jadi `x` ada di **stack**, sedangkan yang ditunjuknya ada di **heap**.
+
+## Siapa yang mengatur?
+
+RAM tidak tahu apa-apa soal stack dan heap. Yang mengatur adalah software:
+
+| Siapa&emsp;&emsp;&emsp;&emsp; | Tugasnya |
+|:---|:---|
+| Sistem operasi | memberi program area memori |
+| .NET | mengelola heap, termasuk garbage collector |
+| Compiler | membuat perintah yang menaruh data di stack atau heap |
+
+## Contoh pembagian RAM
+
+RAM kecil 128 byte, dibagi rata menjadi 4 area (angka buatan):
+
+| Mulai dari&emsp;&emsp; | Ukuran&emsp;&emsp; | Dipakai untuk |
+|:---|:---|:---|
+| `0x00` | 32 byte | sistem operasi |
+| `0x20` | 32 byte | perintah program |
+| `0x40` | 32 byte | stack |
+| `0x60` | 32 byte | heap |
+
+Di komputer asli tidak dibagi rata. Stack di Windows biasanya 1 MB, sedangkan heap membesar sesuai kebutuhan.
+
+## Yang perlu diingat
+
+- Stack untuk variable, heap untuk yang ukurannya bebas.
+- Keduanya hanya pembagian area di RAM yang sama.
+
+---
+
+[Sebelumnya](03-kenapa-array-menyimpan-address.md) | [Daftar isi](../../daftar-isi.md) | [Berikutnya](05-stack-pointer.md)

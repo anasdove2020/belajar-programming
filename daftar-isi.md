@@ -1,184 +1,258 @@
-# Daftar Isi: Dasar Programming
+# Daftar Isi
 
-Baca berurutan dari atas, karena setiap topik memakai topik sebelumnya.
+**Mulai dari Bab 1, topik 1.1**, lalu ikuti nomornya. Di setiap catatan, klik "Berikutnya" untuk lanjut.
 
-Urutan belajar lengkap sampai advanced ada di [kurikulum.md](kurikulum.md).
+Cara membaca nomor: **4.7** artinya Bab 4, topik ke-7. File-nya ada di folder `bab-04-...` dengan nama `07-...`.
 
-## Bagian 1: Angka di dalam komputer
-
-1. [Bit dan byte](01-bit-dan-byte.md)
-2. [Bilangan biner](02-bilangan-biner.md)
-3. [Bilangan minus](03-bilangan-minus.md)
-4. [Heksadesimal](04-heksadesimal.md)
-
-## Bagian 2: Memori dan CPU
-
-5. [RAM dan memory location](05-ram-dan-memory-location.md)
-6. [Kabel alamat dan decoder](06-kabel-alamat-dan-decoder.md)
-7. [Cara CPU bekerja](07-cara-cpu-bekerja.md)
-8. [Variable](08-variable.md)
-
-## Bagian 3: Tipe data
-
-9. [Tipe data](09-tipe-data.md)
-10. [Bilangan bulat](10-bilangan-bulat.md)
-11. [Little-endian](11-little-endian.md)
-12. [Pecahan dalam biner](12-pecahan-biner.md)
-13. [Float dan double](13-float-dan-double.md)
-14. [Decimal](14-decimal.md)
-15. [Memilih float, double, atau decimal](15-memilih-tipe-berkoma.md)
-16. [Char](16-char.md)
-17. [String](17-string.md)
-18. [Bool](18-bool.md)
-
-## Bagian 4: Logika
-
-19. [If](19-if.md)
-
-
-## Bagian 5: Array dan memori program
-
-20. [Array](20-array.md)
-21. [Value type dan reference type](21-value-type-dan-reference-type.md)
-22. [Kenapa array menyimpan address?](22-kenapa-array-menyimpan-address.md)
-23. [Stack dan heap](23-stack-dan-heap.md)
-24. [Stack pointer](24-stack-pointer.md)
-25. [Garbage collector](25-garbage-collector.md)
-
-## Bagian 6: String, class, dan object di memori
-
-26. [Char dan string di memori](26-char-dan-string-di-memori.md)
-27. [Kenapa isi string tidak bisa diubah?](27-string-immutable.md)
-28. [Array string](28-array-string.md)
-29. [Class dan object](29-class-dan-object.md)
-30. [Isi object di memori](30-isi-object-di-memori.md)
-31. [Menyalin object](31-menyalin-object.md)
+Yang sudah dan belum dipelajari ada di [kurikulum](kurikulum.md).
 
 ---
 
-Catatan nomor 34 ke atas **belum dipelajari**. Urutannya mengikuti [kurikulum](kurikulum.md).
+# Tingkat Dasar (TK dan SD)
 
-## Bagian 7: Memori program
+## Bab 1: Mengenal komputer
 
-32. [Null](32-null.md)
-33. [Method dan Memori](33-method-dan-memori.md)
-34. [Stack Overflow](34-stack-overflow.md)
-35. [Struct](35-struct.md)
+Folder: `1-dasar/bab-01-mengenal-komputer`
 
-## Bagian 8: Menjalankan program sendiri
+- **1.1** [Apa Itu Komputer?](1-dasar/bab-01-mengenal-komputer/01-apa-itu-komputer.md)
+- **1.2** [Bagian-Bagian Komputer](1-dasar/bab-01-mengenal-komputer/02-bagian-bagian-komputer.md)
+- **1.3** [Hardware dan Software](1-dasar/bab-01-mengenal-komputer/03-hardware-dan-software.md)
+- **1.4** [Apa Itu Program?](1-dasar/bab-01-mengenal-komputer/04-apa-itu-program.md)
+- **1.5** [Kenapa Ada Bahasa Pemrograman?](1-dasar/bab-01-mengenal-komputer/05-bahasa-pemrograman.md)
+- **1.6** [Dari Tombol Power Sampai Program Jalan](1-dasar/bab-01-mengenal-komputer/06-dari-tombol-power-sampai-program-jalan.md)
 
-36. [Program Pertama](36-program-pertama.md)
-37. [Build dan Run](37-build-dan-run.md)
-38. [Input dan Output](38-input-dan-output.md)
-39. [Membaca Pesan Error](39-membaca-pesan-error.md)
-40. [Membuktikan Materi Memori](40-membuktikan-materi-memori.md)
+## Bab 2: Angka di dalam komputer
 
-## Bagian 9: Mengolah data
+Folder: `1-dasar/bab-02-angka`
 
-41. [Operator Hitung](41-operator-hitung.md)
-42. [Konversi Tipe](42-konversi-tipe.md)
-43. [Else, Else If, dan Switch](43-else-dan-switch.md)
-44. [Logika: Dan, Atau, Bukan](44-logika.md)
-45. [Perulangan](45-perulangan.md)
-46. [Perulangan dan Array](46-perulangan-dan-array.md)
-47. [Mengolah Tulisan](47-mengolah-tulisan.md)
+- **2.1** [Bit dan Byte](1-dasar/bab-02-angka/01-bit-dan-byte.md)
+- **2.2** [Bilangan Biner](1-dasar/bab-02-angka/02-bilangan-biner.md)
+- **2.3** [Bilangan Minus](1-dasar/bab-02-angka/03-bilangan-minus.md)
+- **2.4** [Heksadesimal](1-dasar/bab-02-angka/04-heksadesimal.md)
+- **2.5** [Satuan Ukuran: KB, MB, GB](1-dasar/bab-02-angka/05-satuan-ukuran.md)
 
-## Bagian 10: Method
+## Bab 3: RAM: tempat menyimpan
 
-48. [Method](48-method.md)
-49. [Parameter](49-parameter.md)
-50. [Return](50-return.md)
-51. [Scope](51-scope.md)
-52. [Ref dan Out](52-ref-dan-out.md)
-53. [Recursion](53-recursion.md)
+Folder: `1-dasar/bab-03-ram`
 
-## Bagian 11: Mencari kesalahan
+- **3.1** [RAM dan Memory Location](1-dasar/bab-03-ram/01-ram-dan-memory-location.md)
+- **3.2** [Kabel Alamat dan Decoder](1-dasar/bab-03-ram/02-kabel-alamat-dan-decoder.md)
 
-54. [Jenis Kesalahan](54-jenis-kesalahan.md)
-55. [Debugger](55-debugger.md)
-56. [Exception](56-exception.md)
+## Bab 4: CPU: yang mengerjakan
 
-## Bagian 12: OOP
+Folder: `1-dasar/bab-04-cpu`
 
-57. [Method di Dalam Class](57-method-di-dalam-class.md)
-58. [Constructor](58-constructor.md)
-59. [Static](59-static.md)
-60. [Encapsulation](60-encapsulation.md)
-61. [Inheritance](61-inheritance.md)
-62. [Polymorphism](62-polymorphism.md)
-63. [Abstraction](63-abstraction.md)
-64. [Composition](64-composition.md)
+- **4.1** [Apa Itu CPU?](1-dasar/bab-04-cpu/01-apa-itu-cpu.md)
+- **4.2** [Apa Saja yang Bisa Dikerjakan CPU?](1-dasar/bab-04-cpu/02-yang-bisa-dikerjakan-cpu.md)
+- **4.3** [Clock dan GHz](1-dasar/bab-04-cpu/03-clock-dan-ghz.md)
+- **4.4** [Register](1-dasar/bab-04-cpu/04-register.md)
+- **4.5** [ALU dan Control Unit](1-dasar/bab-04-cpu/05-alu-dan-control-unit.md)
+- **4.6** [Perintah Juga Berupa Bit](1-dasar/bab-04-cpu/06-perintah-juga-bit.md)
+- **4.7** [Program Counter](1-dasar/bab-04-cpu/07-program-counter.md)
+- **4.8** [Fetch, Decode, Execute](1-dasar/bab-04-cpu/08-fetch-decode-execute.md)
+- **4.9** [Cara CPU Memilih (`if`)](1-dasar/bab-04-cpu/09-cara-cpu-memilih.md)
 
-## Bagian 13: Struktur data
+## Bab 5: Variable dan tipe data
 
-65. [Big O](65-big-o.md)
-66. [List](66-list.md)
-67. [Linked List](67-linked-list.md)
-68. [Stack dan Queue](68-stack-dan-queue.md)
-69. [Hash Table](69-hash-table.md)
-70. [Tree dan Binary Search Tree](70-tree.md)
-71. [Heap dan Priority Queue](71-priority-queue.md)
-72. [Graph](72-graph.md)
+Folder: `1-dasar/bab-05-tipe-data`
 
-## Bagian 14: Algoritma
+- **5.1** [Variable](1-dasar/bab-05-tipe-data/01-variable.md)
+- **5.2** [Tipe Data](1-dasar/bab-05-tipe-data/02-tipe-data.md)
+- **5.3** [Bilangan Bulat](1-dasar/bab-05-tipe-data/03-bilangan-bulat.md)
+- **5.4** [Little-Endian](1-dasar/bab-05-tipe-data/04-little-endian.md)
+- **5.5** [Pecahan dalam Biner](1-dasar/bab-05-tipe-data/05-pecahan-biner.md)
+- **5.6** [Float dan Double](1-dasar/bab-05-tipe-data/06-float-dan-double.md)
+- **5.7** [Decimal](1-dasar/bab-05-tipe-data/07-decimal.md)
+- **5.8** [Memilih float, double, atau decimal](1-dasar/bab-05-tipe-data/08-memilih-tipe-berkoma.md)
+- **5.9** [Char](1-dasar/bab-05-tipe-data/09-char.md)
+- **5.10** [String](1-dasar/bab-05-tipe-data/10-string.md)
+- **5.11** [Bool](1-dasar/bab-05-tipe-data/11-bool.md)
 
-73. [Pencarian](73-pencarian.md)
-74. [Pengurutan Sederhana](74-pengurutan-sederhana.md)
-75. [Pengurutan Cepat](75-pengurutan-cepat.md)
-76. [BFS dan DFS](76-bfs-dan-dfs.md)
-77. [Two Pointers dan Sliding Window](77-two-pointers-dan-sliding-window.md)
-78. [Dynamic Programming](78-dynamic-programming.md)
+## Bab 6: Memori saat program berjalan
 
-## Bagian 15: C# untuk pekerjaan nyata
+Folder: `1-dasar/bab-06-memori-program`
 
-79. [Generic](79-generic.md)
-80. [Enum dan Record](80-enum-dan-record.md)
-81. [Delegate dan Lambda](81-delegate-dan-lambda.md)
-82. [Event](82-event.md)
-83. [LINQ](83-linq.md)
-84. [Nullable](84-nullable.md)
+- **6.1** [Array](1-dasar/bab-06-memori-program/01-array.md)
+- **6.2** [Value Type dan Reference Type](1-dasar/bab-06-memori-program/02-value-type-dan-reference-type.md)
+- **6.3** [Kenapa Array Menyimpan Address?](1-dasar/bab-06-memori-program/03-kenapa-array-menyimpan-address.md)
+- **6.4** [Stack dan Heap](1-dasar/bab-06-memori-program/04-stack-dan-heap.md)
+- **6.5** [Stack Pointer](1-dasar/bab-06-memori-program/05-stack-pointer.md)
+- **6.6** [Garbage Collector](1-dasar/bab-06-memori-program/06-garbage-collector.md)
+- **6.7** [Char dan String di Memori](1-dasar/bab-06-memori-program/07-char-dan-string-di-memori.md)
+- **6.8** [Kenapa Isi String Tidak Bisa Diubah?](1-dasar/bab-06-memori-program/08-string-immutable.md)
+- **6.9** [Array String](1-dasar/bab-06-memori-program/09-array-string.md)
+- **6.10** [Class dan Object](1-dasar/bab-06-memori-program/10-class-dan-object.md)
+- **6.11** [Isi Object di Memori](1-dasar/bab-06-memori-program/11-isi-object-di-memori.md)
+- **6.12** [Menyalin Object](1-dasar/bab-06-memori-program/12-menyalin-object.md)
+- **6.13** [Null](1-dasar/bab-06-memori-program/13-null.md)
+- **6.14** [Method dan Memori](1-dasar/bab-06-memori-program/14-method-dan-memori.md)
+- **6.15** [Stack Overflow](1-dasar/bab-06-memori-program/15-stack-overflow.md)
+- **6.16** [Struct](1-dasar/bab-06-memori-program/16-struct.md)
 
-## Bagian 16: Data dan dunia luar
+## Bab 7: Menjalankan program sendiri
 
-85. [Membaca dan Menulis File](85-file.md)
-86. [JSON](86-json.md)
-87. [Database dan SQL](87-database-dan-sql.md)
-88. [C# dengan Database](88-csharp-dengan-database.md)
-89. [HTTP dan API](89-http-dan-api.md)
-90. [Membuat Web API](90-web-api-sederhana.md)
+Folder: `1-dasar/bab-07-menjalankan-program`
 
-## Bagian 17: Kode yang baik
+- **7.1** [Program Pertama](1-dasar/bab-07-menjalankan-program/01-program-pertama.md)
+- **7.2** [Build dan Run](1-dasar/bab-07-menjalankan-program/02-build-dan-run.md)
+- **7.3** [Input dan Output](1-dasar/bab-07-menjalankan-program/03-input-dan-output.md)
+- **7.4** [Membaca Pesan Error](1-dasar/bab-07-menjalankan-program/04-membaca-pesan-error.md)
+- **7.5** [Membuktikan Materi Memori](1-dasar/bab-07-menjalankan-program/05-membuktikan-materi-memori.md)
 
-91. [Git](91-git.md)
-92. [Kode yang Rapi](92-kode-yang-rapi.md)
-93. [Unit Test](93-unit-test.md)
-94. [SOLID](94-solid.md)
-95. [Dependency Injection](95-dependency-injection.md)
-96. [Design Pattern](96-design-pattern.md)
+## Bab 8: Mengolah data
 
-## Bagian 18: Banyak pekerjaan sekaligus
+Folder: `1-dasar/bab-08-mengolah-data`
 
-97. [Process dan Thread](97-process-dan-thread.md)
-98. [Async dan Await](98-async-dan-await.md)
-99. [Race Condition](99-race-condition.md)
-100. [Lock dan Deadlock](100-lock-dan-deadlock.md)
+- **8.1** [If](1-dasar/bab-08-mengolah-data/01-if.md)
+- **8.2** [Operator Hitung](1-dasar/bab-08-mengolah-data/02-operator-hitung.md)
+- **8.3** [Konversi Tipe](1-dasar/bab-08-mengolah-data/03-konversi-tipe.md)
+- **8.4** [Else, Else If, dan Switch](1-dasar/bab-08-mengolah-data/04-else-dan-switch.md)
+- **8.5** [Logika: Dan, Atau, Bukan](1-dasar/bab-08-mengolah-data/05-logika.md)
+- **8.6** [Perulangan](1-dasar/bab-08-mengolah-data/06-perulangan.md)
+- **8.7** [Perulangan dan Array](1-dasar/bab-08-mengolah-data/07-perulangan-dan-array.md)
+- **8.8** [Mengolah Tulisan](1-dasar/bab-08-mengolah-data/08-mengolah-tulisan.md)
 
-## Bagian 19: Performa dan memori
+## Bab 9: Method
 
-101. [CPU Cache](101-cpu-cache.md)
-102. [Boxing dan Unboxing](102-boxing.md)
-103. [Garbage Collector: Generasi](103-gc-generasi.md)
-104. [IDisposable dan Using](104-idisposable-dan-using.md)
-105. [Span](105-span.md)
-106. [Mengukur Performa](106-mengukur-performa.md)
-107. [IL dan JIT](107-il-dan-jit.md)
+Folder: `1-dasar/bab-09-method`
 
-## Bagian 20: Merancang sistem
+- **9.1** [Method](1-dasar/bab-09-method/01-method.md)
+- **9.2** [Parameter](1-dasar/bab-09-method/02-parameter.md)
+- **9.3** [Return](1-dasar/bab-09-method/03-return.md)
+- **9.4** [Scope](1-dasar/bab-09-method/04-scope.md)
+- **9.5** [Ref dan Out](1-dasar/bab-09-method/05-ref-dan-out.md)
+- **9.6** [Recursion](1-dasar/bab-09-method/06-recursion.md)
 
-108. [Arsitektur Aplikasi](108-arsitektur-aplikasi.md)
-109. [Index dan Transaction](109-index-dan-transaction.md)
-110. [Caching](110-caching.md)
-111. [Keamanan](111-keamanan.md)
-112. [Message Queue](112-message-queue.md)
-113. [Sistem untuk Banyak Pengguna](113-sistem-untuk-banyak-pengguna.md)
-114. [Deploy, CI/CD, dan Pemantauan](114-deploy-dan-pemantauan.md)
+## Bab 10: Mencari kesalahan
+
+Folder: `1-dasar/bab-10-mencari-kesalahan`
+
+- **10.1** [Jenis Kesalahan](1-dasar/bab-10-mencari-kesalahan/01-jenis-kesalahan.md)
+- **10.2** [Debugger](1-dasar/bab-10-mencari-kesalahan/02-debugger.md)
+- **10.3** [Exception](1-dasar/bab-10-mencari-kesalahan/03-exception.md)
+
+---
+
+# Tingkat Menengah (SMP dan SMA)
+
+## Bab 11: OOP
+
+Folder: `2-menengah/bab-11-oop`
+
+- **11.1** [Method di Dalam Class](2-menengah/bab-11-oop/01-method-di-dalam-class.md)
+- **11.2** [Constructor](2-menengah/bab-11-oop/02-constructor.md)
+- **11.3** [Static](2-menengah/bab-11-oop/03-static.md)
+- **11.4** [Encapsulation](2-menengah/bab-11-oop/04-encapsulation.md)
+- **11.5** [Inheritance](2-menengah/bab-11-oop/05-inheritance.md)
+- **11.6** [Polymorphism](2-menengah/bab-11-oop/06-polymorphism.md)
+- **11.7** [Abstraction](2-menengah/bab-11-oop/07-abstraction.md)
+- **11.8** [Composition](2-menengah/bab-11-oop/08-composition.md)
+
+## Bab 12: Struktur data
+
+Folder: `2-menengah/bab-12-struktur-data`
+
+- **12.1** [Big O](2-menengah/bab-12-struktur-data/01-big-o.md)
+- **12.2** [List](2-menengah/bab-12-struktur-data/02-list.md)
+- **12.3** [Linked List](2-menengah/bab-12-struktur-data/03-linked-list.md)
+- **12.4** [Stack dan Queue](2-menengah/bab-12-struktur-data/04-stack-dan-queue.md)
+- **12.5** [Hash Table](2-menengah/bab-12-struktur-data/05-hash-table.md)
+- **12.6** [Tree dan Binary Search Tree](2-menengah/bab-12-struktur-data/06-tree.md)
+- **12.7** [Heap dan Priority Queue](2-menengah/bab-12-struktur-data/07-priority-queue.md)
+- **12.8** [Graph](2-menengah/bab-12-struktur-data/08-graph.md)
+
+## Bab 13: Algoritma
+
+Folder: `2-menengah/bab-13-algoritma`
+
+- **13.1** [Pencarian](2-menengah/bab-13-algoritma/01-pencarian.md)
+- **13.2** [Pengurutan Sederhana](2-menengah/bab-13-algoritma/02-pengurutan-sederhana.md)
+- **13.3** [Pengurutan Cepat](2-menengah/bab-13-algoritma/03-pengurutan-cepat.md)
+- **13.4** [BFS dan DFS](2-menengah/bab-13-algoritma/04-bfs-dan-dfs.md)
+- **13.5** [Two Pointers dan Sliding Window](2-menengah/bab-13-algoritma/05-two-pointers-dan-sliding-window.md)
+- **13.6** [Dynamic Programming](2-menengah/bab-13-algoritma/06-dynamic-programming.md)
+
+## Bab 14: C# lanjutan
+
+Folder: `2-menengah/bab-14-csharp-lanjutan`
+
+- **14.1** [Generic](2-menengah/bab-14-csharp-lanjutan/01-generic.md)
+- **14.2** [Enum dan Record](2-menengah/bab-14-csharp-lanjutan/02-enum-dan-record.md)
+- **14.3** [Delegate dan Lambda](2-menengah/bab-14-csharp-lanjutan/03-delegate-dan-lambda.md)
+- **14.4** [Event](2-menengah/bab-14-csharp-lanjutan/04-event.md)
+- **14.5** [LINQ](2-menengah/bab-14-csharp-lanjutan/05-linq.md)
+- **14.6** [Nullable](2-menengah/bab-14-csharp-lanjutan/06-nullable.md)
+
+## Bab 15: Data dan web
+
+Folder: `2-menengah/bab-15-data-dan-web`
+
+- **15.1** [Membaca dan Menulis File](2-menengah/bab-15-data-dan-web/01-file.md)
+- **15.2** [JSON](2-menengah/bab-15-data-dan-web/02-json.md)
+- **15.3** [Database dan SQL](2-menengah/bab-15-data-dan-web/03-database-dan-sql.md)
+- **15.4** [C# dengan Database](2-menengah/bab-15-data-dan-web/04-csharp-dengan-database.md)
+- **15.5** [HTTP dan API](2-menengah/bab-15-data-dan-web/05-http-dan-api.md)
+- **15.6** [Membuat Web API](2-menengah/bab-15-data-dan-web/06-web-api-sederhana.md)
+
+## Bab 16: Kode yang baik
+
+Folder: `2-menengah/bab-16-kode-yang-baik`
+
+- **16.1** [Git](2-menengah/bab-16-kode-yang-baik/01-git.md)
+- **16.2** [Kode yang Rapi](2-menengah/bab-16-kode-yang-baik/02-kode-yang-rapi.md)
+- **16.3** [Unit Test](2-menengah/bab-16-kode-yang-baik/03-unit-test.md)
+- **16.4** [SOLID](2-menengah/bab-16-kode-yang-baik/04-solid.md)
+- **16.5** [Dependency Injection](2-menengah/bab-16-kode-yang-baik/05-dependency-injection.md)
+- **16.6** [Design Pattern](2-menengah/bab-16-kode-yang-baik/06-design-pattern.md)
+
+## Bab 17: CPU lebih dalam
+
+Folder: `2-menengah/bab-17-cpu-lebih-dalam`
+
+- **17.1** [IL dan JIT](2-menengah/bab-17-cpu-lebih-dalam/01-il-dan-jit.md)
+- **17.2** [CPU Cache](2-menengah/bab-17-cpu-lebih-dalam/02-cpu-cache.md)
+
+## Bab 18: RAM lebih dalam
+
+Folder: `2-menengah/bab-18-ram-lebih-dalam`
+
+- **18.1** [Garbage Collector: Generasi](2-menengah/bab-18-ram-lebih-dalam/01-gc-generasi.md)
+
+---
+
+# Tingkat Mahir (S1 dan S2)
+
+## Bab 19: Banyak pekerjaan sekaligus
+
+Folder: `3-mahir/bab-19-banyak-pekerjaan`
+
+- **19.1** [Process dan Thread](3-mahir/bab-19-banyak-pekerjaan/01-process-dan-thread.md)
+- **19.2** [Async dan Await](3-mahir/bab-19-banyak-pekerjaan/02-async-dan-await.md)
+- **19.3** [Race Condition](3-mahir/bab-19-banyak-pekerjaan/03-race-condition.md)
+- **19.4** [Lock dan Deadlock](3-mahir/bab-19-banyak-pekerjaan/04-lock-dan-deadlock.md)
+
+## Bab 20: CPU tingkat mahir
+
+Folder: `3-mahir/bab-20-cpu-mahir`
+
+- **20.1** [Mengukur Performa](3-mahir/bab-20-cpu-mahir/01-mengukur-performa.md)
+
+## Bab 21: RAM tingkat mahir
+
+Folder: `3-mahir/bab-21-ram-mahir`
+
+- **21.1** [Boxing dan Unboxing](3-mahir/bab-21-ram-mahir/01-boxing.md)
+- **21.2** [IDisposable dan Using](3-mahir/bab-21-ram-mahir/02-idisposable-dan-using.md)
+- **21.3** [Span](3-mahir/bab-21-ram-mahir/03-span.md)
+
+## Bab 22: Merancang sistem
+
+Folder: `3-mahir/bab-22-merancang-sistem`
+
+- **22.1** [Arsitektur Aplikasi](3-mahir/bab-22-merancang-sistem/01-arsitektur-aplikasi.md)
+- **22.2** [Index dan Transaction](3-mahir/bab-22-merancang-sistem/02-index-dan-transaction.md)
+- **22.3** [Caching](3-mahir/bab-22-merancang-sistem/03-caching.md)
+- **22.4** [Keamanan](3-mahir/bab-22-merancang-sistem/04-keamanan.md)
+- **22.5** [Message Queue](3-mahir/bab-22-merancang-sistem/05-message-queue.md)
+- **22.6** [Sistem untuk Banyak Pengguna](3-mahir/bab-22-merancang-sistem/06-sistem-untuk-banyak-pengguna.md)
+- **22.7** [Deploy, CI/CD, dan Pemantauan](3-mahir/bab-22-merancang-sistem/07-deploy-dan-pemantauan.md)
