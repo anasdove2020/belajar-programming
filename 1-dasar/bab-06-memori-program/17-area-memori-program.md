@@ -8,8 +8,16 @@ Saat program berjalan, memorinya dibagi menjadi beberapa area:
 |:---|:---|:---|:---|
 | 📕 **kode** | perintah program | buku resep | selama program berjalan |
 | 📗 **static** | variable `static` | papan pengumuman | biasanya selama program berjalan |
-| 📘 **stack** | variable lokal, return address | meja kerja | sampai method selesai |
+| 📘 **stack** | tempat untuk variable lokal dan parameter, return address | meja kerja | sampai method selesai |
 | 📦 **heap** | object, array, string | gudang | sampai tidak dipakai lagi |
+
+## Apa itu umur?
+
+Umur (*lifetime*) adalah berapa lama sebuah tempat di memori dipakai, sampai akhirnya free lagi.
+
+Seperti kursi di perpustakaan: kamu datang dan mendapat kursi, lalu saat kamu pulang, kursinya boleh dipakai orang lain. Selama duduk, kamu boleh berganti buku. Begitu juga variable: value-nya boleh berganti, tempatnya tetap.
+
+"Selama program berjalan" artinya dari aplikasi dibuka sampai aplikasi tertutup. Setelah itu, sistem operasi mengambil kembali semua areanya.
 
 ## Contoh
 
@@ -50,6 +58,10 @@ Karena umur dan aturannya berbeda. Area kode, misalnya, biasanya hanya boleh dib
 
 - **Memory layout** sebuah program adalah pembagian memorinya menjadi beberapa area: kode (*text segment*), data static, heap, dan stack.
   - *English:* A program's **memory layout** is the division of its memory into regions: code (the text segment), static data, the heap, and the stack.
+- **Lifetime** (umur) adalah rentang waktu sejak sebuah variable atau object mendapat tempat di memori sampai tempat itu dibebaskan.
+  - *English:* **Lifetime** is the period from when a variable or object is given space in memory until that space is freed.
+- **Code segment** (*text segment*) adalah area memori yang menyimpan instruksi program. Biasanya hanya boleh dibaca dan dijalankan, tidak boleh ditulisi.
+  - *English:* The **code segment** (text segment) is the region of memory that holds the program's instructions. It is usually read-only and executable.
 
 ---
 

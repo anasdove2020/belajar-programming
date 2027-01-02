@@ -6,7 +6,7 @@ Dimulai dari benar-benar nol, seperti anak TK. Ikuti dari **Bab 1**, lalu Bab 2,
 - 🟡 sudah dijelaskan, tetapi belum lengkap atau belum latihan
 - ⬜ belum
 
-**Posisi sekarang:** Bab 6, topik 6.4 Stack dan Heap (mengulang Bab 6 dari awal)
+**Posisi sekarang:** Bab 6, topik 6.17 Area Memori Sebuah Program
 
 | Bab&emsp;&emsp; | Isi&emsp;&emsp; | Tingkat&emsp;&emsp; | Status |
 |:---|:---|:---|:---|
@@ -99,19 +99,19 @@ Dimulai dari benar-benar nol, seperti anak TK. Ikuti dari **Bab 1**, lalu Bab 2,
 - ✅ **6.1** [Array](1-dasar/bab-06-memori-program/01-array.md)
 - ✅ **6.2** [Value Type dan Reference Type](1-dasar/bab-06-memori-program/02-value-type-dan-reference-type.md)
 - ✅ **6.3** [Kenapa Array Menyimpan Address?](1-dasar/bab-06-memori-program/03-kenapa-array-menyimpan-address.md)
-- 🟡 **6.4** [Stack dan Heap](1-dasar/bab-06-memori-program/04-stack-dan-heap.md)
-- 🟡 **6.5** [Stack Pointer](1-dasar/bab-06-memori-program/05-stack-pointer.md)
-- 🟡 **6.6** [Garbage Collector](1-dasar/bab-06-memori-program/06-garbage-collector.md)
-- 🟡 **6.7** [Char dan String di Memori](1-dasar/bab-06-memori-program/07-char-dan-string-di-memori.md)
-- 🟡 **6.8** [Kenapa Isi String Tidak Bisa Diubah?](1-dasar/bab-06-memori-program/08-string-immutable.md)
-- 🟡 **6.9** [Array String](1-dasar/bab-06-memori-program/09-array-string.md)
-- 🟡 **6.10** [Class dan Object](1-dasar/bab-06-memori-program/10-class-dan-object.md)
-- 🟡 **6.11** [Isi Object di Memori](1-dasar/bab-06-memori-program/11-isi-object-di-memori.md)
-- 🟡 **6.12** [Menyalin Object](1-dasar/bab-06-memori-program/12-menyalin-object.md)
-- 🟡 **6.13** [Null](1-dasar/bab-06-memori-program/13-null.md)
-- 🟡 **6.14** [Method dan Memori](1-dasar/bab-06-memori-program/14-method-dan-memori.md)
-- 🟡 **6.15** [Stack Overflow](1-dasar/bab-06-memori-program/15-stack-overflow.md)
-- 🟡 **6.16** [Struct](1-dasar/bab-06-memori-program/16-struct.md)
+- ✅ **6.4** [Stack dan Heap](1-dasar/bab-06-memori-program/04-stack-dan-heap.md)
+- ✅ **6.5** [Stack Pointer](1-dasar/bab-06-memori-program/05-stack-pointer.md)
+- ✅ **6.6** [Garbage Collector](1-dasar/bab-06-memori-program/06-garbage-collector.md)
+- ✅ **6.7** [Char dan String di Memori](1-dasar/bab-06-memori-program/07-char-dan-string-di-memori.md)
+- ✅ **6.8** [Kenapa Isi String Tidak Bisa Diubah?](1-dasar/bab-06-memori-program/08-string-immutable.md)
+- ✅ **6.9** [Array String](1-dasar/bab-06-memori-program/09-array-string.md)
+- ✅ **6.10** [Class dan Object](1-dasar/bab-06-memori-program/10-class-dan-object.md)
+- ✅ **6.11** [Isi Object di Memori](1-dasar/bab-06-memori-program/11-isi-object-di-memori.md)
+- ✅ **6.12** [Menyalin Object](1-dasar/bab-06-memori-program/12-menyalin-object.md)
+- ✅ **6.13** [Null](1-dasar/bab-06-memori-program/13-null.md)
+- ✅ **6.14** [Method dan Memori](1-dasar/bab-06-memori-program/14-method-dan-memori.md)
+- ✅ **6.15** [Stack Overflow](1-dasar/bab-06-memori-program/15-stack-overflow.md)
+- ✅ **6.16** [Struct](1-dasar/bab-06-memori-program/16-struct.md)
 - ⬜ **6.17** [Area Memori Sebuah Program](1-dasar/bab-06-memori-program/17-area-memori-program.md)
 
 ## Bab 7: Menjalankan program sendiri

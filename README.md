@@ -13,6 +13,7 @@ File ini hanya berisi panduan cara menjelaskan. **Jangan menaruh materi di sini.
 - **Jangan memulai topik baru sebelum bertanya.** Tanya dulu apakah sudah siap, baru jelaskan setelah dijawab.
 - Satu ide setiap kali. Tanya dulu apakah sudah paham, baru beri soal.
 - Pakai istilah asli: memory location, address, value, allocate, free, register. Jangan pakai istilah "rumah".
+- **Jangan bilang "variable ada di stack" atau "stack berisi variable".** Nama variable hanya ada di kode. Tulis "tempat untuk variable `b` ada di stack". Sebutkan pelakunya dengan urut: kode ditulis manusia, compiler menerjemahkannya menjadi perintah, CPU menjalankan perintah itu, RAM menyimpan value-nya.
 
 ## Tabel RAM
 

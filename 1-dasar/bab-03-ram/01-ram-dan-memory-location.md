@@ -55,6 +55,10 @@ Saat listrik mati, semua isinya hilang.
   - *English:* **RAM** (Random Access Memory) is volatile main memory that holds the data and instructions the CPU is currently using. It is called random access because any address can be accessed directly, without reading sequentially from the start.
 - **Memory address** adalah angka yang menunjukkan lokasi tertentu di memori.
   - *English:* A **memory address** is a number that identifies a specific location in memory.
+- **Memory read** adalah operasi ketika CPU mengirim address ke memori, lalu memori mengirim salinan data di address itu. Data aslinya tidak berubah.
+  - *English:* A **memory read** is an operation in which the CPU sends an address to memory, and the memory returns a copy of the data at that address. The original data does not change.
+- **Memory write** adalah operasi ketika CPU mengirim address dan data ke memori, lalu memori menyimpan data itu di sana dan menimpa isi lamanya.
+  - *English:* A **memory write** is an operation in which the CPU sends an address and data to memory, and the memory stores the data there, overwriting the old contents.
 
 ---
 

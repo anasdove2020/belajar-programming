@@ -45,6 +45,12 @@ public void IsiNilai(int nilai)
 }
 ```
 
+## Apa itu member?
+
+Semua yang ditulis di dalam class disebut **member** (anggota). Di contoh tadi ada tiga: field `nama`, field `nilai`, dan method `Lulus`.
+
+Jangan tertukar dengan **element**, yaitu isi sebuah array.
+
 ## Yang perlu diingat
 
 - Method di dalam class bekerja pada data object itu sendiri.
@@ -56,6 +62,8 @@ public void IsiNilai(int nilai)
   - *English:* An **instance method** is a method that is called on an object and works with that object's data.
 - **this** adalah reference ke object yang sedang menjalankan method tersebut.
   - *English:* **this** is a reference to the object on which the method is currently running.
+- **Member** adalah bagian yang dideklarasikan di dalam sebuah tipe, misalnya field, property, method, dan constructor.
+  - *English:* A **member** is something declared inside a type, such as a field, property, method, or constructor.
 
 ---
 

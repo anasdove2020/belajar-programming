@@ -42,6 +42,17 @@ Dibaca dari bawah: hitung `a + 1` dulu, lalu simpan ke `a`. Namanya **syntax tre
 - Apakah `a` sudah dibuat?
 - Apakah tipenya boleh ditambah dengan 1?
 
+Untuk menjawabnya, compiler memegang sebuah daftar. Setiap kali ada nama baru, namanya dicatat, seperti petugas bioskop mencatat siapa duduk di kursi mana. Daftar ini disebut **symbol table**.
+
+| Nama&emsp;&emsp; | Tipe&emsp;&emsp; | Tempatnya |
+|:---|:---|:---|
+| `a` | `int` | byte ke-0 |
+| `b` | `int` | byte ke-4 |
+
+Yang dicatat adalah **jaraknya** dari awal tempat milik method, bukan address pastinya. Address pasti baru diketahui saat program berjalan, dari stack pointer.
+
+(Di C#, pekerjaan ini dibagi dua: compiler C# mencatat nama dan tipenya, lalu JIT menentukan tempatnya.)
+
 ## Tahap 4: membuat hasilnya
 
 Pohon tadi diubah menjadi perintah. Di C#, hasilnya belum kode mesin, tetapi **IL**. Lihat [IL dan JIT](05-il-dan-jit.md).
@@ -77,6 +88,8 @@ Lalu siapa yang menerjemahkan compiler yang pertama? Yang paling awal ditulis de
   - *English:* **Parsing** (syntax analysis) is the stage that arranges tokens into an abstract syntax tree.
 - **Semantic analysis** adalah tahap memeriksa makna, misalnya kecocokan tipe. Setelah itu kode hasil dibuat (*code generation*).
   - *English:* **Semantic analysis** is the stage that checks meaning, such as type compatibility. After that, the output code is produced (code generation).
+- **Symbol table** adalah struktur data milik compiler yang mencatat setiap nama di kode beserta informasinya, misalnya tipe dan scope-nya.
+  - *English:* A **symbol table** is a data structure used by the compiler to record each name in the code along with its information, such as its type and scope.
 
 ---
 

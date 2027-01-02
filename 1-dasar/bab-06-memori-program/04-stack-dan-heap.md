@@ -6,10 +6,23 @@
 
 | &emsp;&emsp; | Stack&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Heap |
 |:---|:---|:---|
-| Isinya | variable di dalam method | isi array, isi string, object |
+| Isinya | tempat untuk variable di dalam method | isi array, isi string, object |
 | Ukuran datanya | sudah pasti | bebas |
 | Penempatan | berurutan, seperti tumpukan | di mana saja yang free |
 | Dibersihkan | langsung, saat method selesai | nanti, oleh garbage collector |
+
+## Nama variable tidak ada di RAM
+
+Nama seperti `umur` hanya ada di kode. Di RAM hanya ada address dan value.
+
+| Urutan&emsp;&emsp; | Siapa&emsp;&emsp; | Yang dikerjakan untuk `int umur = 4;` |
+|:---|:---|:---|
+| 1 | kamu | menulis kode dengan nama `umur` |
+| 2 | compiler | menerjemahkannya menjadi perintah "simpan 4 di tempat ini" |
+| 3 | CPU | menjalankan perintah itu |
+| 4 | RAM | menyimpan value 4 |
+
+Jadi "`umur` ada di stack" adalah cara singkat untuk berkata "**tempat untuk** `umur` ada di stack".
 
 ## Contoh
 
@@ -51,7 +64,7 @@ Di komputer asli tidak dibagi rata. Stack di Windows biasanya 1 MB, sedangkan he
 
 ## Yang perlu diingat
 
-- Stack untuk variable, heap untuk yang ukurannya bebas.
+- Stack berisi tempat untuk variable di dalam method. Heap berisi object, yang ukurannya bebas.
 - Keduanya hanya pembagian area di RAM yang sama.
 
 ## Definisi (untuk interview)
